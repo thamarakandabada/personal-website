@@ -8,7 +8,7 @@ export const getStaticPaths = (async ({paginate}) => {
   const posts = (await getCollection('design'))
     .sort((a, b) => (b.data.pubDate?.valueOf() ?? 0) - (a.data.pubDate?.valueOf() ?? 0));
 
-  return paginate(posts, { pageSize: 24 } );
+  return paginate(posts, { pageSize: 16 } );
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
@@ -35,18 +35,18 @@ const pageTitle = "Design - Thamara Kandabada";
             {page.data.map((post: any) => <Poster pubDate={post.data.pubDate} url={`/design/${post.id}/`} title={post.data.title} category={post.data.category} year={post.data.year} imageUrl={post.data.imageUrl} imageAlt={post.data.imageAlt}/>)}
           </div>
 
-          <div class="pagination-links">
+          <div class="pagination">
             {
               (page.lastPage > 1) && (
               <nav aria-label="Pagination">
-               { page.url.prev && ( <a href={page.url.prev}>Previous Page</a> ) }
+               { page.url.prev && ( <button><a href={page.url.prev}>Previous Page</a></button> ) }
                { pageNumbers.map((num) => (
                  num === page.currentPage
                  ? <span aria-current="page">{num}</span>
-                 : <a href={num === 1 ? '/design/' : `/design/${num}/`} aria-label={`Page ${num}`}>{num}</a>
+                 : <button><a href={num === 1 ? '/notebook/' : `/notebook/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
               ))
               }
-              { page.url.next && ( <a href={page.url.next}>Next Page</a> ) }
+              { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
               </nav>
             )
             }

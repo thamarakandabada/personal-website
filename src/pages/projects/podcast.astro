@@ -17,7 +17,7 @@ const sortedPosts = allPosts.sort((a, b) => Date.parse(b.data.pubDate) - Date.pa
     <p>The podcast was effectively discontinued in 2022, however, Himal and I may continue to record and publish irregularly.</p>
     <p>The podcast’s logo was designed by me.</p>
 
-    <div class="podcast-grid">
+    <div class="grid">
         {sortedPosts.map((post: any) => <PodEpisode pubDate={post.data.pubDate} url={`/projects/podcast/${post.id}/`} title={post.data.title} guest={post.data.guest} episode={post.data.episode} />)}
     </div>
 </div>

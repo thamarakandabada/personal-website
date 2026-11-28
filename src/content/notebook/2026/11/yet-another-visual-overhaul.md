@@ -38,7 +38,7 @@ This was the start of an avalanche of ideas. The new typefaces did not suit the 
 
 I knew that if I were ever to pick a single colour scheme for my site it would have blue and grey tones; subdued, clean, easy on the eyes. At this point I should tip my hat to the personal websites of [James](https://jamesg.blog/) and [Sofie](https://www.sophy.be/), both of which have cool blue tones that I quite like—I took inspiration from them and a number of other modern site designs I've seen over the past months. The following colour scheme was the fruit of my research.
 
-<div class="colour-palette-box">
+<div class="colour-palette-showcase grid">
 
 <div class="primary-bg">
 

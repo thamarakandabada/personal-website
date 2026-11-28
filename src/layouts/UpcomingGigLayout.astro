@@ -18,13 +18,13 @@ const isoDate = frontmatter.date
 <article class="h-entry">
   <a class="p-author h-card" href="https://thamara.co.uk/" hidden>Thamara Kandabada</a>
   <a class="u-url" href={Astro.url.href} hidden>Permalink</a>
-  <div class="blog-header">
-    <p><span class="blog-date"><time class="dt-published" datetime={isoDate}>
+  <div class="post-header-no-img">
+    <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>
 	    {formattedDate}
-	  </time></span>//<span class="blog-category p-category">{frontmatter.label}</span></p>
-    <h1 class="blog-title p-name">{frontmatter.title}</h1>
-      <p class="venue">{frontmatter.venue}, {frontmatter.city}</p>
-      <p class="blog-description p-summary">{frontmatter.support}</p>
+	  </time></span> — <span class="post-category p-category">{frontmatter.label}</span></p>
+    <h1 class="post-title p-name">{frontmatter.title}</h1>
+      <h4 class="p-location">{frontmatter.venue}, {frontmatter.city}</h4>
+      <p class="p-summary">{frontmatter.support}</p>
   </div>
   <p>{frontmatter.description}</p>
   <div class="e-content">

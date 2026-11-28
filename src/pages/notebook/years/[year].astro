@@ -29,7 +29,7 @@ const { posts } = Astro.props;
 ---
 <PageLayout title={`Posts in ${year} - Thamara Kandabada`}>
     <h1>Posts in {year}</h1>
-          <ul class="notebook-post-list">
+          <div class="grid">
             {posts.map((post: any) => <BlogPost pubDate={post.data.pubDate} url={`/notebook/${post.id}/`} title={post.data.title} description={post.data.description} sections={post.data.sections} />)}
-          </ul>
+          </div>
 </PageLayout>

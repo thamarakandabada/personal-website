@@ -21,15 +21,15 @@ const nextPost =
   (previousPost || nextPost) && (
     <nav class="post-nav">
       {previousPost && (
-        <p>
+        <button>
           <a href={`/notebook/${previousPost.id}/`}>Previous</a>
-        </p>
+        </button>
       )}
 
       {nextPost && (
-        <p>
+        <button>
           <a href={`/notebook/${nextPost.id}/`}>Next</a>
-        </p>
+        </button>
       )}
     </nav>
   )

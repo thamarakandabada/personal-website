@@ -9,7 +9,7 @@ export const getStaticPaths = (async ({paginate}) => {
     .sort((a, b) => (b.data.pubDate?.valueOf() ?? 0) - (a.data.pubDate?.valueOf() ?? 0));
   
   const publishedPosts = posts.filter(post => !post.data.draft);
-  return paginate(publishedPosts, { pageSize: 15 } );
+  return paginate(publishedPosts, { pageSize: 20 } );
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
@@ -19,55 +19,41 @@ const pageTitle = "Notebook - Thamara Kandabada";
 <PageLayout title={pageTitle}>
   <div class="h-feed">
     <h1 class="p-name">Notebook</h1>
-    <p>Welcome to my personal blog. Here you can find my uncensored thoughts on <a href="/notebook/sections/life">Life</a>, <a href="/notebook/sections/the-universe">The Universe</a>, and <a href="/notebook/sections/everything-else">Everything</a>. There is also a <a href="/notebook/sections/stream">Stream</a> section for shorter musings and more frequent updates.</p>
-    
-    <div class="notebook-grid">
+      <p>Welcome to my personal blog. Here you can find my uncensored thoughts on <a href="/notebook/sections/life">Life</a>, <a href="/notebook/sections/the-universe">The Universe</a>, and <a href="/notebook/sections/everything-else">Everything</a>. There is also a <a href="/notebook/sections/stream">Stream</a> section for shorter musings and more frequent updates.</p>
       <a class="p-author h-card" href="https://thamara.co.uk/" hidden>Thamara Kandabada</a>
-      <div>
-        <h2>Latest Posts</h2>
-          <ul class="notebook-post-list">
+        <div>
+          <h2>Latest Posts</h2>
+          <div class="grid">
             {page.data.map((post: any) => <BlogPost pubDate={post.data.pubDate} url={`/notebook/${post.id}/`} title={post.data.title} description={post.data.description} sections={post.data.sections} />)}
-          </ul>
+          </div>
 
-          <div class="pagination-links">
+          <div class="pagination">
             {
               (page.lastPage > 1) && (
               <nav aria-label="Pagination">
-               { page.url.prev && ( <a href={page.url.prev}>Previous Page</a> ) }
+               { page.url.prev && ( <button><a href={page.url.prev}>Previous Page</a></button> ) }
                { pageNumbers.map((num) => (
                  num === page.currentPage
                  ? <span aria-current="page">{num}</span>
-                 : <a href={num === 1 ? '/notebook/' : `/notebook/${num}/`} aria-label={`Page ${num}`}>{num}</a>
+                 : <button><a href={num === 1 ? '/notebook/' : `/notebook/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
               ))
               }
-              { page.url.next && ( <a href={page.url.next}>Next Page</a> ) }
+              { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
               </nav>
             )
             }
           </div>
 
       </div>
-
-      <div class="notebook-subgrid">
-        <div>
+        <div class="grid">
+          <div>
           <h2>Subscribe</h2>
-          <p>You can subscribe to this blog via RSS. Go to the <a href=/feeds>/Feeds</a> page for all feed options.</p>
+          <p>To subscribe to this blog via RSS, go to the <a href=/feeds>/Feeds</a> page for all feed options.</p>
         </div>
-
-        <div>
-          <h2>Stats</h2>
-        </div>
-
-        <div>
-          <h2>Search Blog</h2>
-        </div>
-
         <div>
           <h2>Archives</h2>
-          <p>View the full post archives to browse by section, topic, and year.</p>
-          <p><a href="/notebook/archives">Visit the archives</a></p>
+          <p>To browse all posts by section, topic, and year, visit <a href="/notebook/archives">the archives</a>.</p>
+        </div>
         </div>
       </div>
-    </div>
-  </div>
 </PageLayout>

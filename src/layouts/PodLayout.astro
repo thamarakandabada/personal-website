@@ -18,13 +18,15 @@ const isoDate = frontmatter.pubDate
 <article class="h-entry">
 <a class="p-author h-card" href="https://thamara.co.uk/" hidden>Thamara Kandabada</a>
 <a class="u-url" href={Astro.url.href} hidden>Permalink</a>
-<div class="podcast-header">
-  <p><span class="podcast-date"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> // <span class="podcast-ep">Episode {frontmatter.episode}</span></p>
-  <h1 class="podcast-title p-name">{frontmatter.title}</h1>
-  <p class="podcast-guest">{frontmatter.guest}</p>
+<div class="post-header-no-img">
+  <div class="post-meta">
+  <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> — <span class="post-category">Episode {frontmatter.episode}</span></p>
+  <h1 class="p-name">{frontmatter.title}</h1>
+  <p>{frontmatter.guest}</p>
+</div>
 </div>
 
-	  <figure class="blog-hero-image u-photo" hidden>
+	  <figure class="post-image podcast-thumbnail u-photo" hidden>
       <Picture
         src={frontmatter.imageUrl}
 		    formats={['avif', 'webp']}

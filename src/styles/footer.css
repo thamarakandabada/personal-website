@@ -83,7 +83,6 @@
 
 .footer-buttons img:hover {
     transform: var(--img-transform);
-    box-shadow: var(--standard-box-shadow);
     filter: none;
     opacity: 1;
 }

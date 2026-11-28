@@ -22,12 +22,12 @@ const isoDate = frontmatter.date
 <a class="u-url" href={Astro.url.href} hidden>Permalink</a>
 <h1 class="p-name" hidden>Desk Setup - {formattedDate}</h1>
 
-    <div class="blog-header">
-	  <p><span class="blog-date"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span>//<span class="blog-category p-category">{frontmatter.location}</span></p>
+    <div class="post-header">
+	  <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> — <span class="post-category p-category">{frontmatter.location}</span></p>
     </div>
 
-	  <div class="blog-image">
-	  <figure class="blog-hero-image">
+	  <div class="post-image">
+	  <figure>
       <Picture
         src={frontmatter.imageUrl}
 		formats={['avif', 'webp']}

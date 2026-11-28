@@ -27,22 +27,22 @@ const pageTitle = "Desk - Thamara Kandabada";
       {page.data.map((post: any) => <Desk date={post.data.date} description={post.data.description} location={post.data.location} imageUrl={post.data.imageUrl} imageAlt={post.data.imageAlt} />)}
     </div>
     
-    <div class="pagination-links">
-      {
-        (page.lastPage > 1) && (
-        <nav aria-label="Pagination">
-          { page.url.prev && ( <a href={page.url.prev}>Previous Page</a> ) }
-          { pageNumbers.map((num) => (
-            num === page.currentPage
-              ? <span aria-current="page">{num}</span>
-              : <a href={num === 1 ? '/desk/' : `/desk/${num}/`} aria-label={`Page ${num}`}>{num}</a>
-            ))
-          }
-          { page.url.next && ( <a href={page.url.next}>Next Page</a> ) }
-       </nav>
-      )
-      }
-    </div>
+          <div class="pagination">
+            {
+              (page.lastPage > 1) && (
+              <nav aria-label="Pagination">
+               { page.url.prev && ( <button><a href={page.url.prev}>Previous Page</a></button> ) }
+               { pageNumbers.map((num) => (
+                 num === page.currentPage
+                 ? <span aria-current="page">{num}</span>
+                 : <button><a href={num === 1 ? '/notebook/' : `/notebook/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
+              ))
+              }
+              { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
+              </nav>
+            )
+            }
+          </div>
 
   </div>
 </PageLayout>

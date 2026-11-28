@@ -5,13 +5,12 @@ const formattedDate = pubDate
   ? new Date(pubDate).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) 
   : '';
 ---
-<div class="h-entry">
+<div class="h-entry timeline-entry">
   <a class="u-url" href={url}>
-    <div class="podcast-meta">
-      <p class="podcast-date"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></p>
-      <p class="podcast-ep">Episode {episode}</p>
+    <div>
+      <p class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time> — Episode {episode}</p>
     </div>
     <h2 class="p-name">{title}</h2>
-      <p class="podcast-guest">{guest}</p>
+      <h3>{guest}</h3>
   </a>
 </div>

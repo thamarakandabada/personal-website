@@ -28,18 +28,20 @@ const isoDate = frontmatter.pubDate
 >
 <article class="h-entry">
   <a class="u-url" href={Astro.url.href} hidden>Permalink</a>
-    <div class="blog-header">
-	    <p><span class="blog-date"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span>//<span class="blog-category">In {frontmatter.sections?.map((section: string, index: number) => (<><a class="p-category" href={`/notebook/sections/${String(section).toLowerCase().replace(/\s+/g, '-')}/`}>{section}</a></>))}</span></p>
-      <h1 class="blog-title p-name">{frontmatter.title}</h1>
-	    <p class="blog-description p-summary">{frontmatter.description}</p>
-      <p class="blog-author">
+    <div class="post-header">
+      <div class="post-meta">
+	    <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> — <span class="post-category">in {frontmatter.sections?.map((section: string, index: number) => (<><a class="p-category" href={`/notebook/sections/${String(section).toLowerCase().replace(/\s+/g, '-')}/`}>{section}</a></>))}</span></p>
+      <h1 class="p-name">{frontmatter.title}</h1>
+	    <h3 p-summary">{frontmatter.description}</h3>
+      <h4>
         by <span class="p-author h-card">
         {frontmatter.author}
         <data class="u-url" value="https://thamara.co.uk/"></data>
         </span>
-      </p>
+      </h4>
+      </div>
     </div>
-    <figure class="blog-hero-image u-photo">
+    <figure class="post-image u-photo">
       <Picture
         src={frontmatter.imageUrl}
 		    formats={['avif', 'webp']}
@@ -49,8 +51,8 @@ const isoDate = frontmatter.pubDate
     </figure>
 <div class="e-content">
 {showDisclaimer && (
-  <div class="old-post-disclaimer">
-    <p><span class="disclaimer-tag"><strong>Disclaimer:</strong></span> This post was written over {postAge} years ago and may not reflect my current views or opinions. Please take this into consideration when reading.</p>
+  <div class="disclaimer">
+    <p><span><strong>Disclaimer:</strong></span> This post was written over {postAge} years ago and may not reflect my current views or opinions. Please take this into consideration when reading.</p>
   </div>
 )}
 {frontmatter.replyTo && frontmatter.replyToUrl && (
@@ -60,7 +62,6 @@ const isoDate = frontmatter.pubDate
 )}
 <slot />
 </div>  
-    <div class="topics-reference">
     	<div class="topics-list">
 		    <ul>
 		      <li><strong>Topics:</strong></li>
@@ -68,7 +69,6 @@ const isoDate = frontmatter.pubDate
 		    </ul>
 	    </div>
       <PostReference />
-    </div>
     <!-- Discuss comment widget -->
         <div id="discuss-comments"></div>
           <script is:inline src="https://discuss.thamara.co.uk/client.js"></script>

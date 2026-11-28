@@ -1,7 +1,7 @@
 ---
 const { title, url, pubDate, author } = Astro.props;
 ---
-<div class="h-entry grid-box">
+<div class="h-entry timeline-entry">
   <a class="u-url" href={url}>
     <p class="pubdate"><time class="dt-published" datetime={pubDate.toISOString()}>{pubDate.toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'})}</time></p>
     <h2 class="p-name">{title}</h2>

@@ -1,0 +1,54 @@
+/* Style page */
+
+.colour-palette-showcase div {
+    padding: var(--text-box-padding);
+}
+
+.primary-bg {
+    background-color: var(--bg-primary);
+    border: var(--border-muted);
+}
+
+.secondary-bg {
+    background-color: var(--bg-secondary);
+}
+
+.tertiary-bg {
+    background-color: var(--bg-tertiary);
+}
+
+.primary-text {
+    background-color: var(--text-primary);
+}
+
+.primary-text p, .secondary-text p {
+    color: var(--bg-primary);
+}
+
+.primary-text p code, .secondary-text p code {
+    color: var(--text-primary);
+}
+
+.secondary-text {
+    background-color: var(--text-secondary);
+}
+
+.border {
+    background-color: var(--border-color);
+}
+
+.muted-border {
+    background-color: var(--muted-border-color);
+}
+
+.accent {
+    background-color: var(--accent);
+}
+
+.alt-accent {
+    background-color: var(--alt-accent);
+}
+
+.muted-alt-accent {
+    background-color: var(--alt-accent-muted);
+}
