@@ -197,7 +197,7 @@ details:open {
 
 .notice, .see-also-list, .disclaimer, .callout {
     padding: var(--small-text-box-padding);
-    background: var(--bg-secondary);
+    background: var(--alt-accent-muted);
     border: var(--border-alt);
     border-radius: var(--border-radius);
 }
@@ -234,6 +234,7 @@ details:open {
     list-style: none;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: var(--standard-gap);
     padding: 0;
 }

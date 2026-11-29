@@ -25,12 +25,12 @@ const isoDate = frontmatter.pubDate
   <h1 class="p-name" hidden>Streamlet - {formattedDate}</h1>
     <div class="post-header-no-img">
 	  <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> — <span class="post-category">in {frontmatter.sections?.map((section: string, index: number) => (<><a class="p-category" href={`/notebook/sections/${String(section).toLowerCase().replace(/\s+/g, '-')}/`}>{section}</a></>))}</span></p>
-<p>
+<h4>
   by <span class="p-author h-card">
     {frontmatter.author}
     <data class="u-url" value="https://thamara.co.uk/"></data>
   </span>
-</p>
+</h4>
 </div>
     <div class="e-content">
 	  <p class="p-summary">{frontmatter.description}</p>

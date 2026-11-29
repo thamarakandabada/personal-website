@@ -30,6 +30,10 @@
     text-decoration: none;
 }
 
+.grid-box > h2, h3, h4 {
+    margin: 0;
+}
+
 .grid-box:has(> a):hover {
     border-color: var(--accent);
     transform: var(--img-transform);
