@@ -4,7 +4,7 @@
 
 .global-footer {
     padding: calc(var(--standard-gap) * 2) var(--standard-gap);
-    margin-top: calc(var(--standard-gap) * 3);
+    margin: calc(var(--standard-gap) * 3) 0 0 0;
     border-top: 1px solid var(--border-color);
 }
 
@@ -79,6 +79,7 @@
     filter: blur(0.5px) grayscale(100%);
     opacity: 0.75;
     border-radius: 0;
+    box-shadow: none;
 }
 
 .footer-buttons img:hover {
@@ -92,8 +93,7 @@
     position: relative;
     left: 50%;
     right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    margin: 0 -50vw;
     overflow: hidden;
     white-space: nowrap;
     background: var(--accent);

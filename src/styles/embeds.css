@@ -1,7 +1,7 @@
 /* Letterboxd & OWC (on /film page) */
 
 #letterboxd-embed-tc {
-    margin-top: calc(var(--standard-gap) * 2);
+    margin: calc(var(--standard-gap) * 2) 0 0 0;
 }
 
 .letterboxd-embed-tc-diary-entry {

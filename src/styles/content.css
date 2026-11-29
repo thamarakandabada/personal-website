@@ -8,12 +8,36 @@
     transition: var(--standard-transition);
 }
 
+.timeline-entry:has(> a):hover {
+    border-color: var(--accent);
+    transform: var(--img-transform);
+    .content-label-top {
+        border-color: var(--accent);
+    }
+    .content-label-top > p {
+        color: var(--accent);
+    }
+    .content-label {
+        border-color: var(--accent);
+    }
+    .content-label > p {
+        color: var(--accent);
+    }
+    img {
+        border: var(--border-accented);
+    }
+    hr {
+        background-color: var(--accent);
+    }
+}
+
 .timeline-entry a {
     text-decoration: none;
 }
 
 .timeline-entry img {
     margin: var(--standard-gap) 0 0 0;
+    border: var(--border-muted);
 }
 
 .timeline-entry:has(> a):hover {
@@ -29,6 +53,7 @@
     background-color: var(--bg-secondary);
     width: fit-content;
     display: inline-block;
+    transition: var(--standard-transition);
 }
 
 .content-label-top {
@@ -164,8 +189,21 @@
     transition: var(--standard-transition);
 }
 
+.poster-list-item img {
+    border: var(--border-muted);
+}
+
 .poster-list-item:hover {
     transform: var(--img-transform);
+    img {
+        border: var(--border-accented)
+    }
+    .content-label {
+        border: var(--border-accented);
+    }
+    .content-label p {
+        color: var(--accent);
+    }
 }
 
 .poster-list-item a, .poster-list-item a:hover {

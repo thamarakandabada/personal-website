@@ -36,6 +36,10 @@
     .grid, .three-column-grid {
         grid-template-columns: 1fr;
     }
+
+    .resume-intro {
+        flex-direction: column;
+    }
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */

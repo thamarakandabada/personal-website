@@ -8,7 +8,7 @@ export const getStaticPaths = (async ({paginate}) => {
   const posts = (await getCollection('design'))
     .sort((a, b) => (b.data.pubDate?.valueOf() ?? 0) - (a.data.pubDate?.valueOf() ?? 0));
 
-  return paginate(posts, { pageSize: 16 } );
+  return paginate(posts, { pageSize: 15 } );
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;

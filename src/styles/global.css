@@ -21,11 +21,6 @@
   --font-size-h2: 1.75rem;
   --font-size-h3: 1.5rem;
   --font-size-h4: 1.25rem;
-  --margin-h1: 0 0 calc(var(--standard-gap) * 2) 0;
-  --margin-h2: calc(var(--standard-gap) * 1.5) 0 calc(var(--standard-gap) * 1.5) 0;
-  --margin-h3: calc(var(--standard-gap) * 0.5) 0;
-  --margin-h4: calc(var(--standard-gap) * 0.25) 0;
-  --margin-p: calc(var(--standard-gap) * 0.75) 0;
   --standard-line-height: 1.5;
   --border: 1px solid var(--border-color);
   --dotted-border: 2px dotted var(--muted-border-color);
@@ -108,6 +103,7 @@ img {
     display: block;
     border-radius: var(--border-radius);
     box-shadow: var(--standard-box-shadow);
+    transition: var(--standard-transition);
 }
 
 audio {
@@ -132,6 +128,7 @@ hr {
     height: 1px;
     background-color: var(--muted-border-color);
     border: none;
+    transition: var(--standard-transition);
 }
 
 button {
@@ -156,11 +153,71 @@ button:hover {
     color: var(--accent);
 }
 
+details {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: var(--standard-transition);
+    .minus-sign {
+        display: none;
+    }
+}
+
+details > summary {
+    list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+details:hover {
+    color: var(--accent);
+}
+
+details > div {
+    margin: calc(var(--standard-gap) * 1.5) 0;
+}
+
+details:open {
+    .plus-sign {
+        display: none;
+    }
+    .minus-sign {
+        display: inline;
+    }
+}
+
+.plus-sign, .minus-sign {
+    color: var(--accent);
+}
+
 .notice, .see-also-list, .disclaimer, .callout {
     padding: var(--small-text-box-padding);
     background: var(--bg-secondary);
     border: var(--border-alt);
     border-radius: var(--border-radius);
+}
+
+.infobox {
+    padding: var(--text-box-padding);
+    background: var(--alt-accent-muted);
+    border: var(--border-alt);
+    border-radius: var(--border-radius);
+}
+
+.textbox {
+    border: var(--border-muted);
+    border-radius: var(--border-radius);
+    padding: var(--text-box-padding);
+    background-color: var(--bg-tertiary);
+    margin: var(--standard-gap) 0;
+}
+
+.infobox hr {
+    background-color: var(--alt-accent);
 }
 
 .notice ul {

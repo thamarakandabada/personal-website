@@ -2,7 +2,7 @@
     display: grid;
     grid-template-columns: var(--standard-grid-template-columns);
     gap: var(--standard-gap);
-    margin: calc(var(--standard-gap) * 2) 0;
+    margin: var(--standard-gap) 0;
 }
 
 .sub-grid {
@@ -18,21 +18,12 @@
     margin: calc(var(--standard-gap) * 2) 0 0 0;
 }
 
-.grid > p {
-    padding: 0;
-    margin: var(--standard-gap) 0 0 0;
-}
-
 .grid-box {
     border: var(--border-muted);
     border-radius: var(--border-radius);
     padding: var(--text-box-padding);
     background-color: var(--bg-tertiary);
     transition: var(--standard-transition); 
-}
-
-.grid-box > h2 {
-    margin: 0;
 }
 
 .grid-box > a {
