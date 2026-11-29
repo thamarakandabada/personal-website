@@ -34,7 +34,7 @@
   --font-weight-black: 700;
   --page-max-width: 1024px;
   --page-margin: 0 auto;
-  --page-padding: calc(var(--standard-gap) * 3) var(--standard-gap);
+  --page-padding: calc(var(--standard-gap) * 2);
   --standard-transition: all 0.3s ease-in-out;
   --standard-gap: 1rem;
   --standard-box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
@@ -81,6 +81,8 @@ table {
     border-collapse: collapse;
     text-align: left;
     color: var(--text-primary);
+    display: block;
+    overflow-x: scroll;
 }
 
 tr {
@@ -266,4 +268,9 @@ details:open {
 .commit-hash {
     font-family: var(--font-family-code);
     font-size: var(--font-size-small);
+}
+
+.unboxed-paragraph {
+    padding: 0;
+    margin: 0;
 }

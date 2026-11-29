@@ -61,10 +61,6 @@
     flex-direction: row;
 }
 
-.resume-intro p {
-    margin: 0;
-}
-
 .recs > .infobox p:first-child {
     font-family: var(--font-family-body-italic);
 }

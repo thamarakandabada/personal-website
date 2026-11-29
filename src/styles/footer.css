@@ -3,7 +3,7 @@
 }
 
 .global-footer {
-    padding: calc(var(--standard-gap) * 2) var(--standard-gap);
+    padding: calc(var(--standard-gap) * 2);
     margin: calc(var(--standard-gap) * 3) 0 0 0;
     border-top: 1px solid var(--border-color);
 }
@@ -76,7 +76,7 @@
 
 .footer-buttons img {
     transition: var(--standard-transition);
-    filter: blur(0.5px) grayscale(100%);
+    filter: blur(0.025rem) grayscale(100%);
     opacity: 0.75;
     border-radius: 0;
     box-shadow: none;

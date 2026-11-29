@@ -7,7 +7,7 @@
 }
 
 .header > nav {
-    padding: 0 var(--standard-gap);
+    padding: 0 calc(var(--standard-gap) * 2);
 }
 
 .top-nav-links, .top-nav-burger {

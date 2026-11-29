@@ -17,7 +17,8 @@ const isoDate = frontmatter.pubDate
 <article class="h-entry">
 <a class="p-author h-card" href="https://thamara.co.uk/" hidden>Thamara Kandabada</a>
 <a class="u-url" href={Astro.url.href} hidden>Permalink</a>
-    <div class="poster-page-flex">
+<div class="e-content">    
+<div class="poster-page-flex">
 	  <div class="poster-image u-photo">
 		<Picture src={frontmatter.imageUrl} formats={['avif', 'webp']} alt={frontmatter.imageAlt} />
 	  </div>
@@ -29,15 +30,15 @@ const isoDate = frontmatter.pubDate
 		<p class="poster-customer">{frontmatter.customer}</p>
 		<p class="poster-description p-summary">{frontmatter.description}</p>
     <hr>
-		<div class="e-content">
       <slot />
-	  </div>
   <div class="permalink">
   <p><strong>Permalink:</strong> <textarea>{Astro.url.href}</textarea></p>
   </div>
 
+
 	  </div>
 	</div>
+  </div>
   <div class="content-nav">
   <PosterNavPrevNext />
   </div>

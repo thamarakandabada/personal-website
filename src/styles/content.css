@@ -215,13 +215,13 @@
     gap: calc(var(--standard-gap) * 2);
 }
 
-.poster-image {
-    flex: 60%;
-}
-
 .poster-image img {
     position: sticky;
-    top: 8rem;
+    top: calc(var(--standard-gap) * 6.5);
+}
+
+.poster-image {
+    flex: 60%;
 }
 
 .poster-details {

@@ -37,9 +37,18 @@
         grid-template-columns: 1fr;
     }
 
-    .resume-intro {
+    .resume-intro, .notice ul, .see-also-list ul, .poster-page-flex {
+        flex-direction: column;
+        li {
+            line-height: 1;
+        }
+    }
+
+    .header > nav > p {
+        display: flex;
         flex-direction: column;
     }
+
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */
@@ -83,6 +92,13 @@
 
     .three-column-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resume-intro, .notice ul, .see-also-list ul {
+        flex-direction: column;
+        li {
+            line-height: 1;
+        }
     }
 }
 
