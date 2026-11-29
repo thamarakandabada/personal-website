@@ -74,6 +74,10 @@
     transition: var(--standard-transition);
 }
 
+.content-label-top + h3, h4 {
+    margin: var(--standard-gap) 0;
+}
+
 .featured-photo img {
     aspect-ratio: 16 / 9;
     object-fit: cover;
@@ -106,6 +110,8 @@
 
 .tag:hover {
     border-color: var(--accent);
+    box-shadow: 4px 4px var(--alt-accent);
+    transform: var(--img-transform);
 }
 
 .tag a {

@@ -23,7 +23,7 @@
     border-radius: var(--border-radius);
     padding: var(--text-box-padding);
     background-color: var(--bg-tertiary);
-    transition: var(--standard-transition); 
+    transition: var(--standard-transition);
 }
 
 .grid-box > a {
@@ -37,6 +37,7 @@
 .grid-box:has(> a):hover {
     border-color: var(--accent);
     transform: var(--img-transform);
+    box-shadow: 4px 4px var(--alt-accent);
     .content-label-top {
         border-color: var(--accent);
     }

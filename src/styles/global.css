@@ -152,7 +152,8 @@ button > a, button > a:hover {
 button:hover {
     border: 1px solid var(--accent);
     color: var(--accent);
-}
+    box-shadow: 4px 4px var(--alt-accent);
+    transform: var(--img-transform);}
 
 details {
     font-family: var(--font-family-body);
