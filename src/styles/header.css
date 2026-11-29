@@ -21,13 +21,13 @@
 .site-title {
     font-family: var(--font-family-heading);
     font-weight: var(--font-weight-bold);
-    font-size: var(--font-size-h2);
+    font-size: var(--font-size-h3);
     color: var(--text-primary);
 }
 
 .site-tagline {
     font-weight: var(--font-weight-medium);
-    font-size: var(--font-size-base);
+    font-size: var(--font-size-h4);
     font-family: var(--font-family-heading-italic);
     color: var(--text-secondary);
 }
