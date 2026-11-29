@@ -3,7 +3,7 @@ form {
 }
 
 form input, form textarea {
-    border: var(--border);
+    border: var(--border-muted);
     border-radius: var(--border-radius);
     font-family: var(--font-family-body);
     color: var(--text-secondary);

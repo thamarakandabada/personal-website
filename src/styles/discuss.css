@@ -6,11 +6,11 @@
     --surface-base: var(--bg-primary);
     --surface-inset: var(--bg-secondary);
     --surface-overlay: var(--bg-tertiary);
-    --border-default: var(--border-color);
-    --border-subtle: var(--border-color);
-    --border-control: var(--border-color);
-    --border-button: var(--border-color);
-    --border-strong: var(--border-color);
+    --border-default: var(--border-muted);
+    --border-subtle: var(--border-muted);
+    --border-control: var(--border-muted);
+    --border-button: var(--border-muted);
+    --border-strong: var(--border-muted);
     --accent-fg: var(--accent);
     --accent-surface: var(--accent);
     --focus-ring: var(--accent);
@@ -253,8 +253,7 @@
 .discuss-btn-secondary {
     background: var(--surface-base);
     color: var(--text-secondary);
-    border-color:
-    var(--border-button);
+    border-color: var(--border-button);
     transition: var(--standard-transition);
 }
 
