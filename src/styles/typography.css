@@ -92,7 +92,7 @@ ul:has(+ hr), ol:has(+ hr) {
 }
 
 a {
-    text-decoration: underline 1px var(--border-color);
+    text-decoration: underline 1px var(--accent);
     text-underline-offset: 4px;
     overflow-wrap: break-word;
     word-break: break-word;
@@ -102,7 +102,11 @@ a {
 
 a:hover {
     color: var(--accent);
-    text-decoration: underline 1px var(--accent);
+    text-decoration: none;
+    background-color: var(--alt-accent-muted);
+    padding: 0 calc(var(--standard-gap) * 0.4);
+    border-radius: var(--border-radius);
+    box-shadow: 4px 4px var(--alt-accent);
 }
 
 code {
