@@ -49,6 +49,14 @@
         flex-direction: column;
     }
 
+    .global-footer, .page-content {
+        padding: calc(var(--standard-gap) * 2) var(--standard-gap);
+    }
+
+    .header > nav {
+        padding: 0 var(--standard-gap);
+    }
+
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */
