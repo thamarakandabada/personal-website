@@ -11,6 +11,7 @@
 .timeline-entry:has(> a):hover {
     border-color: var(--accent);
     transform: var(--img-transform);
+    box-shadow: 4px 4px var(--alt-accent);
     .content-label-top {
         border-color: var(--accent);
     }
