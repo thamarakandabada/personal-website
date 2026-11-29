@@ -4,6 +4,7 @@ import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from "@vercel/speed-insights/astro";
 import Navigation from "../components/TopNavigation.astro";
 import GlobalFooter from "../components/GlobalFooter.astro";
+import { ClientRouter } from "astro:transitions";
 
 interface Props {
     title: string;
@@ -54,6 +55,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://thamara.
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
         
+      <ClientRouter />
       <Analytics/>
       <SpeedInsights/>
     </head>
