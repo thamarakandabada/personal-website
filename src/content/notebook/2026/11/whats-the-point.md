@@ -1,6 +1,6 @@
 ---
 title: What's the point?
-pubDate: 2026-11-26T01:00:00+01:00
+pubDate: 2026-11-30T23:00:00+01:00
 description: My thoughts on caring about the open web
 author: Thamara Kandabada
 imageUrl: ''
