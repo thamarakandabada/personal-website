@@ -25,10 +25,6 @@
     margin: calc(var(--standard-gap) * 2) 0 0 0;
 }
 
-.five-column-grid + h3, .three-column-grid + h3, .grid + h3 {
-    margin: calc(var(--standard-gap) * 2) 0 0;
-}
-
 .grid-box {
     border: var(--border-muted);
     border-radius: var(--border-radius);
@@ -41,7 +37,7 @@
     text-decoration: none;
 }
 
-.grid-box > h2, h3, h4 {
+.grid-box > h2, .grid-box > h3, .grid-box > h4 {
     margin: 0;
 }
 
@@ -49,6 +45,7 @@
     border-color: var(--accent);
     transform: var(--img-transform);
     box-shadow: 4px 4px var(--alt-accent);
+    background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-secondary) 100%);  
     .content-label-top {
         border-color: var(--accent);
     }

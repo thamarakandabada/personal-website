@@ -11,6 +11,16 @@
     }
 }
 
+.homepage-gridbox:has(.slash):hover {
+    .slash {
+        color: var(--accent);
+    }
+}
+
+.slash {
+    transition: var(--standard-transition);
+}
+
 /* Style page */
 
 .colour-palette-showcase div {
