@@ -45,7 +45,7 @@
     border-color: var(--accent);
     transform: var(--img-transform);
     box-shadow: 4px 4px var(--alt-accent);
-    background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-secondary) 100%);  
+    background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-tertiary) 100%);  
     .content-label-top {
         border-color: var(--accent);
     }

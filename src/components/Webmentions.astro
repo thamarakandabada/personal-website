@@ -62,8 +62,8 @@ const publishedOn = (m: Mention): Date | null => {
     {reactions.length > 0 && (
       <div class="grid">
         {reactions.map(({ singular, plural, items }) => (
-          <div class="grid-box">
-            <div class="content-label-top">
+          <div class="webmention-grid-box">
+            <div class="webmention-label">
               <p>{items.length} {items.length === 1 ? singular : plural}</p>
             </div>
             <ul class="avatar-list">
@@ -91,8 +91,8 @@ const publishedOn = (m: Mention): Date | null => {
           const text = excerpt(m);
 
           return (
-            <article class="grid-box">
-              <div class="content-label-top">
+            <article class="webmention-grid-box">
+              <div class="webmention-label">
                 <p>{m['wm-property'] === 'in-reply-to' ? 'Reply' : 'Mention'}</p>
               </div>
               <div class="mention-author">
