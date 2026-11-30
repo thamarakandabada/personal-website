@@ -1,0 +1,73 @@
+.webmentions .grid-box {
+    min-width: 0;
+}
+
+.webmentions .avatar {
+    box-sizing: border-box;
+    width: calc(var(--standard-gap) * 2);
+    height: calc(var(--standard-gap) * 2);
+    flex-shrink: 0;
+    border: var(--border-muted);
+    border-radius: 50%;
+    box-shadow: none;
+    object-fit: cover;
+}
+
+.webmentions .avatar-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-family: var(--font-family-heading);
+    font-weight: var(--font-weight-bold);
+    transition: var(--standard-transition);
+}
+
+.webmentions .avatar-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--standard-gap) * 0.5);
+    list-style: none;
+    margin: var(--standard-gap) 0 0;
+    padding: 0;
+}
+
+.webmentions .avatar-list a {
+    display: block;
+    text-decoration: none;
+}
+
+.webmentions .avatar-list a:hover .avatar {
+    border-color: var(--accent);
+    transform: var(--img-transform);
+}
+
+.webmentions .avatar-list a:hover .avatar-fallback {
+    color: var(--accent);
+}
+
+.webmentions .mention-author {
+    display: flex;
+    align-items: center;
+    gap: var(--standard-gap);
+    margin: var(--standard-gap) 0 0;
+}
+
+.webmentions .mention-author > div {
+    min-width: 0;
+}
+
+.webmentions .mention-author p {
+    margin: 0;
+    line-height: var(--standard-line-height);
+}
+
+.webmentions .mention-text {
+    margin: var(--standard-gap) 0 0;
+}
+
+.webmentions .mention-source {
+    margin: var(--standard-gap) 0 0;
+    font-size: var(--font-size-small);
+}

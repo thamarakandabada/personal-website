@@ -1,74 +1,122 @@
 ---
-import { getDomainWebmentions } from '../utils/webmentions.js';
+import { getDomainWebmentions, normalizeTarget, safeUrl } from '../utils/webmentions.js';
 
 interface Props {
   targetUrl?: string;
 }
 
-const { targetUrl = Astro.url.href } = Astro.props;
+type Mention = Record<string, any>;
 
-// 1. Fetch all mentions instantly from the local cache
-const allMentions = await getDomainWebmentions();
-
-// 2. Filter them locally to match this specific page, ignoring trailing slashes
-const cleanTarget = targetUrl.replace(/\/$/, "");
-const mentions = allMentions.filter(m => {
-  const mentionTarget = (m['wm-target'] || '').replace(/\/$/, "");
-  return mentionTarget === cleanTarget;
-});
-
-const likes = mentions.filter(m => m['wm-property'] === 'like-of');
-const reposts = mentions.filter(m => m['wm-property'] === 'repost-of');
-const replies = mentions.filter(m => m['wm-property'] === 'in-reply-to' || m['wm-property'] === 'mention-of');
+// Same address the layouts build for the page. Falls back to this if no targetUrl is passed.
+const { targetUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://thamara.co.uk').href } = Astro.props;
 
 const MAX_LENGTH = 200;
+
+// 1. Fetch all mentions instantly from the local cache
+const allMentions: Mention[] = await getDomainWebmentions();
+
+// 2. Filter them locally to match this specific page. normalizeTarget() ignores
+//    http/https, "www.", queries, #fragments, trailing slashes and old redirected URLs.
+const target = normalizeTarget(targetUrl);
+const mentions = target
+  ? allMentions.filter((m) => normalizeTarget(m['wm-target']) === target)
+  : [];
+
+const ofType = (...types: string[]) => mentions.filter((m) => types.includes(m['wm-property']));
+const likes = ofType('like-of');
+const reposts = ofType('repost-of');
+const replies = ofType('in-reply-to', 'mention-of');
+
+// Likes and reposts share one layout: a box of avatars
+const reactions = [
+  { singular: 'Like', plural: 'Likes', items: likes },
+  { singular: 'Repost', plural: 'Reposts', items: reposts },
+].filter(({ items }) => items.length > 0);
+
+const authorName = (m: Mention): string => m.author?.name || 'Anonymous';
+const authorLink = (m: Mention) => safeUrl(m.author?.url) || safeUrl(m.url);
+const authorPhoto = (m: Mention) => safeUrl(m.author?.photo);
+
+const excerpt = (m: Mention): string => {
+  const text = String(m.content?.text || m.name || '').trim();
+  const characters = [...text]; // count characters, not UTF-16 units, so an emoji isn't cut in half
+  return characters.length > MAX_LENGTH
+    ? characters.slice(0, MAX_LENGTH).join('').trim() + '…'
+    : text;
+};
+
+// The date the author gave, or failing that the date webmention.io received it
+const publishedOn = (m: Mention): Date | null => {
+  for (const value of [m.published, m['wm-received']]) {
+    const date = new Date(value);
+    if (value && !Number.isNaN(date.getTime())) return date;
+  }
+  return null;
+};
 ---
 
-{mentions.length > 0 && (
-  <section class="webmentions-section">
-    <h3>Webmentions</h3>
+{(reactions.length > 0 || replies.length > 0) && (
+  <section class="webmentions" aria-labelledby="webmentions-title">
+    <h3 id="webmentions-title">Webmentions</h3>
 
-    {(likes.length > 0 || reposts.length > 0) && (
-      <div class="mention-icons">
-        <p>{likes.length} Likes & {reposts.length} Reposts</p>
-        <div class="avatar-list not-a">
-          {likes.concat(reposts).map(mention => (
-            <a href={mention.author?.url || mention.url} target="_blank" rel="noopener noreferrer" title={mention.author?.name}>
-              {mention.author?.photo && (
-                <img src={mention.author.photo} alt={mention.author.name} width="32" height="32" class="avatar" />
-              )}
-            </a>
-          ))}
-        </div>
+    {reactions.length > 0 && (
+      <div class="grid">
+        {reactions.map(({ singular, plural, items }) => (
+          <div class="grid-box">
+            <div class="content-label-top">
+              <p>{items.length} {items.length === 1 ? singular : plural}</p>
+            </div>
+            <ul class="avatar-list">
+              {items.map((m) => (
+                <li>
+                  <a href={authorLink(m)} target="_blank" rel="noopener noreferrer" title={authorName(m)} aria-label={authorName(m)}>
+                    {authorPhoto(m)
+                      ? <img class="avatar" src={authorPhoto(m)} alt="" width="40" height="40" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                      : <span class="avatar avatar-fallback" aria-hidden="true">{authorName(m).charAt(0).toUpperCase()}</span>}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     )}
 
     {replies.length > 0 && (
-      <div class="mention-threads">
-        <h4>Replies & Mentions</h4>
-        <ul>
-          {replies.map(mention => {
-            const rawText = mention.content?.text || '';
-            const truncatedText = rawText.length > MAX_LENGTH 
-              ? rawText.slice(0, MAX_LENGTH).trim() + '…' 
-              : rawText;
+      <div class="grid">
+        {replies.map((m) => {
+          const name = authorName(m);
+          const photo = authorPhoto(m);
+          const date = publishedOn(m);
+          const text = excerpt(m);
 
-            return (
-              <li class="mention-card">
-                <div class="mention-author">
-                  {mention.author?.photo && (
-                    <img src={mention.author.photo} alt="" width="40" height="40" class="avatar" />
+          return (
+            <article class="grid-box">
+              <div class="content-label-top">
+                <p>{m['wm-property'] === 'in-reply-to' ? 'Reply' : 'Mention'}</p>
+              </div>
+              <div class="mention-author">
+                {photo
+                  ? <img class="avatar" src={photo} alt="" width="40" height="40" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                  : <span class="avatar avatar-fallback" aria-hidden="true">{name.charAt(0).toUpperCase()}</span>}
+                <div>
+                  <p class="mention-name">
+                    <a href={authorLink(m)} target="_blank" rel="noopener noreferrer"><strong>{name}</strong></a>
+                  </p>
+                  {date && (
+                    <p class="pubdate">
+                      <time datetime={date.toISOString()}>{date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</time>
+                    </p>
                   )}
-                  <a href={mention.author?.url || mention.url} target="_blank" rel="noopener noreferrer">
-                    <strong>{mention.author?.name || 'Anonymous'}</strong>
-                  </a>
                 </div>
-                <p>{truncatedText}</p>
-                <a href={mention.url} target="_blank" rel="noopener noreferrer">Original response</a>
-              </li>
-            );
-          })}
-        </ul>
+              </div>
+              {text && <p class="mention-text">{text}</p>}
+              <p class="mention-source">
+                <a href={safeUrl(m.url)} target="_blank" rel="noopener noreferrer">Original response</a>
+              </p>
+            </article>
+          );
+        })}
       </div>
     )}
   </section>
