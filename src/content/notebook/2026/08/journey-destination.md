@@ -34,4 +34,4 @@ But finding the [joy](https://indieweb.org/joy) in what I *can* do with my limit
 
 ***
 
-<i><a class="u-syndication" href="https://news.indieweb.org/en">Also posted on IndieNews</a></i>
+<a class="u-syndication" href="https://news.indieweb.org/en">Also posted on IndieNews</a>

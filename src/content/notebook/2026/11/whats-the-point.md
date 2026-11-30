@@ -38,4 +38,4 @@ So, the point, for me, has always been making something because I can. Putting t
 
 ***
 
-[Also posted on IndieNews](https://news.indieweb.org/en)
+<a class="u-syndication" href="https://news.indieweb.org/en">Also posted on IndieNews</a>
