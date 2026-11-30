@@ -91,24 +91,6 @@ ul:has(+ hr), ol:has(+ hr) {
     margin: 0 0 calc(var(--standard-gap) * 2) 0;
 }
 
-a {
-    text-decoration: underline 1px var(--accent);
-    text-underline-offset: 4px;
-    overflow-wrap: break-word;
-    word-break: break-word;
-    color: var(--text-secondary);
-    transition: var(--standard-transition);
-}
-
-a:hover {
-    color: var(--accent);
-    text-decoration: none;
-    background-color: var(--alt-accent-muted);
-    padding: 0 calc(var(--standard-gap) * 0.4);
-    border-radius: var(--border-radius);
-    box-shadow: 4px 4px var(--alt-accent);
-}
-
 code {
     font-family: var(--font-family-code);
     font-size: var(--font-size-small);

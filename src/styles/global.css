@@ -132,6 +132,24 @@ hr {
     transition: var(--standard-transition);
 }
 
+a {
+    text-decoration: underline 1px var(--accent);
+    text-underline-offset: 4px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    color: var(--text-secondary);
+    transition: var(--standard-transition);
+}
+
+a:hover {
+    color: var(--accent);
+    text-decoration: none;
+    background-color: var(--alt-accent-muted);
+    padding: 0 calc(var(--standard-gap) * 0.4);
+    border-radius: var(--border-radius);
+    box-shadow: 4px 4px var(--alt-accent);
+}
+
 button {
     background-color: var(--bg-tertiary);
     border: var(--border-muted);
@@ -144,16 +162,20 @@ button {
     transition: var(--standard-transition);
 }
 
-button > a, button > a:hover {
+button > a, a:hover {
     text-decoration: none;
-    font-weight: var(--font-weight-normal);
+    background-color: transparent;
+    padding: 0;
+    border-radius: none;
+    box-shadow: none;
 }
 
 button:hover {
     border: 1px solid var(--accent);
     color: var(--accent);
     box-shadow: 4px 4px var(--alt-accent);
-    transform: var(--img-transform);}
+    transform: var(--img-transform);
+}
 
 details {
     font-family: var(--font-family-body);

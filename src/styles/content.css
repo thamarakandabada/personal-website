@@ -46,6 +46,14 @@
     transform: var(--img-transform);
 }
 
+.timeline-entry > a, a:hover {
+    text-decoration: none;
+    background-color: transparent;
+    padding: 0;
+    border-radius: none;
+    box-shadow: none;
+}
+
 .content-label {
     margin: calc(var(--standard-gap) * -1) 0 0 var(--standard-gap);
     padding: var(--button-padding);
