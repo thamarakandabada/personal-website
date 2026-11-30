@@ -60,19 +60,21 @@ h1 i, h1 em, h2 i, h2 em, h3 i, h3 em, h4 i, h4 em {
 }
 
 blockquote {
-    font-size: var(--font-size-h3);
+    font-size: var(--font-size-h4);
     color: var(--text-secondary);
     font-family: var(--font-family-heading-italic);
-    font-weight: var(--font-weight-normal);
-    padding: calc(var(--standard-gap) * 0.5) 0 calc(var(--standard-gap) * 0.5) calc(var(--standard-gap) * 1.5);
+    font-weight: var(--font-weight-medium);
+    padding: calc(var(--standard-gap) * 0.75) 0 calc(var(--standard-gap) * 0.75) calc(var(--standard-gap) * 1.25);
     border-left: 1px solid var(--accent);
+    margin: calc(var(--standard-gap) * 2) 0;
+    background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-primary) 100%);
 }
 
 blockquote p {
-    font-size: var(--font-size-h3);
+    font-size: var(--font-size-h4);
     color: var(--text-secondary);
     font-family: var(--font-family-heading-italic);
-    font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-medium);
     margin: 0;
 }
 
