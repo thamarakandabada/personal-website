@@ -22,13 +22,13 @@ const nextGig =
     <nav>
       {previousGig && (
         <button>
-          <a href={`/gigs/${previousGig.id}/`}>Previous</a>
+          <a href={`/gigs/${previousGig.id}/`}><span class="highlight"><i class="bi bi-chevron-left"></i></span> Previous</a>
         </button>
       )}
 
       {nextGig && (
         <button>
-          <a href={`/gigs/${nextGig.id}/`}>Next</a>
+          <a href={`/gigs/${nextGig.id}/`}>Next <span class="highlight"><i class="bi bi-chevron-right"></i></span></a>
         </button>
       )}
     </nav>

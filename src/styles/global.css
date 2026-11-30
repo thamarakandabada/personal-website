@@ -164,10 +164,15 @@ button > a, button > a:hover {
 
 button:hover {
     border: 1px solid var(--accent);
-    color: var(--accent);
     box-shadow: 4px 4px var(--alt-accent);
     transform: var(--img-transform);
     background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-tertiary) 100%);
+}
+
+button:has(> a):hover {
+    a {
+        color: var(--accent);
+    }
 }
 
 details {
@@ -289,4 +294,8 @@ details:open {
 .unboxed-paragraph {
     padding: 0;
     margin: 0;
+}
+
+.highlight {
+    transition: var(--standard-transition);
 }

@@ -52,4 +52,7 @@
     .content-label-top > p {
         color: var(--accent);
     }
+    .highlight {
+        color: var(--accent);
+    }
 }

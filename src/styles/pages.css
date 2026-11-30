@@ -11,14 +11,10 @@
     }
 }
 
-.homepage-gridbox:has(.slash):hover {
-    .slash {
+.homepage-gridbox:has(.highlight):hover {
+    .highlight {
         color: var(--accent);
     }
-}
-
-.slash {
-    transition: var(--standard-transition);
 }
 
 /* Style page */
