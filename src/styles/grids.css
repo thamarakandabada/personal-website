@@ -18,6 +18,17 @@
     margin: calc(var(--standard-gap) * 2) 0 0 0;
 }
 
+.five-column-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--standard-gap);
+    margin: calc(var(--standard-gap) * 2) 0 0 0;
+}
+
+.five-column-grid + h3, .three-column-grid + h3, .grid + h3 {
+    margin: calc(var(--standard-gap) * 2) 0 0;
+}
+
 .grid-box {
     border: var(--border-muted);
     border-radius: var(--border-radius);

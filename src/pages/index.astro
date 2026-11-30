@@ -3,12 +3,13 @@ import PageLayout from '../layouts/PageLayout.astro';
 import { Picture } from 'astro:assets';
 import coverImage from '../assets/images/main/thamara-kandabada.jpg';
 import { getCollection } from 'astro:content';
+import BlogPostAlt from '../components/BlogPostAlt.astro';
 
 const posts = (await getCollection('notebook'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .filter(post => !post.data.draft)
   .filter(post => !post.data.sections?.includes('Stream'))
-  .slice(0,6);
+  .slice(0,5);
 const pageTitle = "Thamara Kandabada - Generalist. Tinkerer.";
 const slashpageImage = "/featured-images/homepage.png";
 ---
@@ -75,55 +76,100 @@ const slashpageImage = "/featured-images/homepage.png";
   </div>
 
 <h2>Explore my digital garden</h2>
-  <div class="three-column-grid">
-    <div class="grid-box">   
-      <h3>At a glance</h3>
-        <p>Here are some of the many pages on this website to get you started. There are some Easter Eggs, too. Let me know if you find them.</p>
-        <ul class="unstyled-links">
-          <li><a href="/resume">Resume</a></li>
-          <li><a href="/now">What I'm up to</a></li>
-          <li><a href="/uses">What I'm using</a></li>
-          <li><a href="/gigs">Gigs I've been to</a></li>
-          <li><a href="https://physicalmedia.thamara.co.uk">Blu-ray collection</a></li>
-          <li><a href="/hello">Say hello</a></li>
-          <li><strong><a href="/slashpages">All pages</a></strong></li>
-        </ul>
+  <h3>At a glance</h3>
+    <p>Here are some of the many pages on this website to get you started. There are some Easter Eggs, too. Let me know if you find them.</p>
+
+  <div class="five-column-grid">
+    <div class="grid-box homepage-gridbox">
+      <a href="/now">
+        <p><strong>/Now</strong></p>
+        <p><small>What I'm up to</small></p>
+      </a>
+    </div>
+    <div class="grid-box homepage-gridbox">
+      <a href="/uses">
+        <p><strong>/Uses</strong></p>
+        <p><small>What I'm using</small></p>
+      </a>
+    </div>
+    <div class="grid-box homepage-gridbox">
+      <a href="/gigs">
+        <p><strong>/Gigs</strong></p>
+        <p><small>Gigs I've been to</small></p>
+      </a>
+    </div>
+    <div class="grid-box homepage-gridbox">
+      <a href="/blogroll">
+        <p><strong>/Blogroll</strong></p>
+        <p><small>Blogs I enjoy</small></p>
+      </a>
+    </div>
+    <div class="grid-box homepage-gridbox">
+      <a href="/film">
+        <p><strong>/Film</strong></p>
+        <p><small>My film hub</small></p>
+      </a>
+    </div>
+    <div class="grid-box homepage-gridbox">
+      <a href="/hello">
+        <p><strong>/Hello</strong></p>
+        <p><small>Get in touch</small></p>
+      </a>
     </div>
     <div class="grid-box">
-      <h3>From the notebook</h3>
-      <p>These are the latest posts from my blog. You can follow my RSS feeds on the <a href="/feeds">Feeds</a> page.</p>
-        <ul class="unstyled-links">
-          {posts.map(post => (
-          <li><a href={`/notebook/${post.id}`}>{post.data.title}</a></li>
-          ))}
-          <li><strong><a href="/notebook">All posts</a></strong></li>
-        </ul>
-    </div>
-    <div class="grid-box">
-      <h3>Neighbourhood</h3>
-        <p>This website is part of many webrings. You can traverse them using the links below.</p>
-        <ul class="flex-links">
-          <li><a href="https://xn--sr8hvo.ws/previous">Previous</a></li>
-          <li><a href="https://xn--sr8hvo.ws">IndieWeb</a></li>
-          <li><a href="https://xn--sr8hvo.ws/next">Next</a></li>
-        </ul>
-        <ul class="flex-links">
-          <li><a href="https://webwriterscollective.com/webring/previous/thamara.co.uk/">Previous</a></li>
-          <li><a href="https://webwriterscollective.com/webring/">WWC</a></li>
-          <li><a href="https://webwriterscollective.com/webring/next/thamara.co.uk">Next</a></li>
-        </ul>
-        <ul class="flex-links">
-          <li><a href="https://zacharykai.net/lists/starwars?action=prev">Previous</a></li>
-          <li><a href="https://zacharykai.net/lists/starwars">Star Wars</a></li>
-          <li><a href="https://zacharykai.net/lists/starwars?action=next">Next</a></li>
-        </ul>
-        <ul class="flex-links">
-          <li><a href="https://webri.ng/webring/cssjoy/previous?via=https://thamara.co.uk">Previous</a></li>
-          <li><a href="https://cs.sjoy.lol/">CSS Joy</a></li>
-          <li><a href="https://webri.ng/webring/cssjoy/next?via=https://thamara.co.uk">Next</a></li>
-        </ul>
+      <a href="/slashpages">
+        <p><strong>All pages ></strong></p>
+      </a>
     </div>
   </div>
+  
+<h3>From the notebook</h3>
+<p>These are the latest posts from my blog. You can follow my RSS feeds on the <a href="/feeds">Feeds</a> page.</p>
+  <div class="three-column-grid">
+    {posts.map((post: any) => <BlogPostAlt pubDate={post.data.pubDate} url={`/notebook/${post.id}/`} title={post.data.title} description={post.data.description} sections={post.data.sections} />)}
+        <div class="grid-box">
+      <a href="/notebook">
+        <p><strong>All posts ></strong></p>
+      </a>
+    </div>
+  </div>
+  
+<h3>Neighbourhood</h3>
+  <p>This website is part of many webrings. You can traverse them using the links below.</p>
+  <div class="grid"> 
+    <div>
+  <h4>IndieWeb</h4>  
+  <div class="flex-buttons">
+          <button><a href="https://xn--sr8hvo.ws/previous">Previous site</a></button>
+          <button><a href="https://xn--sr8hvo.ws">Directory</a></button>
+          <button><a href="https://xn--sr8hvo.ws/next">Next site</a></button>
+  </div>
+  </div>
+  <div>
+  <h4>Web Writers' Collective</h4>
+        <div class="flex-buttons">
+          <button><a href="https://webwriterscollective.com/webring/previous/thamara.co.uk/">Previous site</a></button>
+          <button><a href="https://webwriterscollective.com/webring/">Directory</a></button>
+          <button><a href="https://webwriterscollective.com/webring/next/thamara.co.uk">Next site</a></button>
+        </div>
+        </div>
+        <div>
+          <h4>Star Wars</h4>
+        <div class="flex-buttons">
+          <button><a href="https://zacharykai.net/lists/starwars?action=prev">Previous site</a></button>
+          <button><a href="https://zacharykai.net/lists/starwars">Directory</a></button>
+          <button><a href="https://zacharykai.net/lists/starwars?action=next">Next site</a></button>
+        </div>
+        </div>
+        <div>
+            <h4>CSS Joy</h4>
+        <div class="flex-buttons">
+          <button><a href="https://webri.ng/webring/cssjoy/previous?via=https://thamara.co.uk">Previous site</a></button>
+          <button><a href="https://cs.sjoy.lol/">Directory</a></button>
+          <button><a href="https://webri.ng/webring/cssjoy/next?via=https://thamara.co.uk">Next site</a></button>
+        </div>
+        </div>
+</div> 
 
 <script is:inline>
   document.getElementById("day").innerText = "Happy " + ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"].at(new Date().getDay() - 1);

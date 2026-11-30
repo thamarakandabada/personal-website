@@ -37,6 +37,10 @@
         grid-template-columns: 1fr;
     }
 
+    .five-column-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .resume-intro, .notice ul, .poster-page-flex {
         flex-direction: column;
         li {
@@ -102,6 +106,10 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .five-column-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     .resume-intro, .notice ul, .see-also-list ul {
         flex-direction: column;
         li {
@@ -147,6 +155,10 @@
 
     .three-column-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .five-column-grid {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 

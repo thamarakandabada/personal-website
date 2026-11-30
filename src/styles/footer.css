@@ -65,10 +65,6 @@
 
 .footer-nav-links a:hover {
     color: var(--accent);
-    background-color: var(--alt-accent-muted);
-    padding: 0 calc(var(--standard-gap) * 0.4);
-    border-radius: var(--border-radius);
-    box-shadow: 4px 4px var(--alt-accent);
 }
 
 .footer-buttons {

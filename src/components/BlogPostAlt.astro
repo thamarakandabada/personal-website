@@ -1,0 +1,16 @@
+---
+const { title, url, pubDate, sections } = Astro.props;
+---
+<div class="timeline-entry blog-post-tile h-entry homepage-gridbox">
+  <a class="u-url" href={url}>
+    <div class="content-label-top">
+      <p class="p-category">{sections}</p>
+    </div>
+    <p class="pubdate">
+      <time class="dt-published" datetime={pubDate.toISOString()}>
+        {pubDate.toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'})}
+      </time>
+    </p>
+    <p class="p-name"><strong>{title}</strong></p>
+  </a>
+</div>

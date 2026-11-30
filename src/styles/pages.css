@@ -1,3 +1,16 @@
+/* Homepage */
+
+.homepage-gridbox p {
+    margin: 0;
+    padding: 0;
+}
+
+.homepage-gridbox:has(.pubdate) {
+    .pubdate {
+        padding: calc(var(--standard-gap) * 0.5 ) 0 0;
+    }
+}
+
 /* Style page */
 
 .colour-palette-showcase div {

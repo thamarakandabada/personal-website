@@ -41,7 +41,7 @@
   --standard-grid-template-columns: repeat(2, 1fr);
   --img-transform: translateY(-4px);
   --button-padding: calc(var(--standard-gap) * 0.25) calc(var(--standard-gap) * 0.5);
-  --text-box-padding: var(--standard-gap) calc(var(--standard-gap) * 2);
+  --text-box-padding: var(--standard-gap) calc(var(--standard-gap) * 1.75);
   --small-text-box-padding: calc(var(--standard-gap) * 0.1) var(--standard-gap);
 
 }
@@ -144,10 +144,6 @@ a {
 a:hover {
     color: var(--accent);
     text-decoration: none;
-    background-color: var(--alt-accent-muted);
-    padding: 0 calc(var(--standard-gap) * 0.4);
-    border-radius: var(--border-radius);
-    box-shadow: 4px 4px var(--alt-accent);
 }
 
 button {
@@ -164,10 +160,6 @@ button {
 
 button > a, a:hover {
     text-decoration: none;
-    background-color: transparent;
-    padding: 0;
-    border-radius: none;
-    box-shadow: none;
 }
 
 button:hover {
@@ -281,7 +273,7 @@ details:open {
     padding: 0;
 }
 
-.flex-links {
+.flex-links, .flex-buttons {
     list-style: none;
     padding: 0;
     display: flex;
