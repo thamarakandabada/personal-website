@@ -58,15 +58,15 @@ const isoDate = frontmatter.pubDate
 	    </div>
       <PostReference />
     <!-- Discuss comment widget -->
-        <div id="discuss-comments"></div>
-          <script is:inline src="https://discuss.thamara.co.uk/client.js"></script>
-            <script>
-              new DiscussWidget({
-                container: document.getElementById('discuss-comments'),
-                serverUrl: 'https://discuss.thamara.co.uk',
-	              title: 'Leave a comment',
-              });
-            </script>
+<script is:inline src="https://discuss.thamara.co.uk/client.js"></script>
+<div id="discuss-comments"></div>
+<script>
+  new DiscussWidget({
+    container: document.getElementById('discuss-comments'),
+    serverUrl: 'https://discuss.thamara.co.uk',
+    title: 'Leave a note',
+  });
+</script>
     <Webmentions targetUrl={currentUrl} />
 		<BlogPostNavPrevNext />
 </article>
