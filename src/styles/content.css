@@ -41,11 +41,6 @@
     border: var(--border-muted);
 }
 
-.timeline-entry:has(> a):hover {
-    border-color: var(--accent);
-    transform: var(--img-transform);
-}
-
 .timeline-entry > a, a:hover {
     text-decoration: none;
     background-color: transparent;
