@@ -1,0 +1,157 @@
+pagefind-modal-trigger, pagefind-modal {
+  --pf-background: var(--bg-tertiary);
+  --pf-hover: var(--alt-accent-muted);
+  --pf-skeleton: color-mix(in srgb, var(--text-primary) 10%, var(--bg-tertiary));
+  --pf-skeleton-shine: color-mix(in srgb, var(--text-primary) 18%, var(--bg-tertiary));
+
+  --pf-border: var(--muted-border-color);
+  --pf-border-focus: var(--accent);
+  --pf-outline-focus: var(--accent);
+  --pf-border-radius: var(--border-radius);
+
+  --pf-text: var(--text-primary);
+  --pf-text-secondary: var(--text-secondary);
+  --pf-text-muted: var(--text-secondary);
+  --pf-mark: var(--accent);
+
+  --pf-font: var(--font-family-body);
+  --pf-input-font-size: var(--font-size-base);
+  --pf-result-title-font-size: 1rem;
+  --pf-result-excerpt-font-size: var(--font-size-small);
+  --pf-summary-font-size: var(--font-size-small);
+
+  --pf-shadow-sm: var(--standard-box-shadow);
+  --pf-shadow-md: var(--standard-box-shadow);
+  --pf-shadow-lg: var(--standard-box-shadow);
+  --pf-modal-backdrop: color-mix(in srgb, var(--bg-secondary) 80%, transparent);
+
+  --pf-error-bg: color-mix(in srgb, var(--border-color) 14%, var(--bg-tertiary));
+  --pf-error-border: var(--muted-border-color);
+  --pf-error-text: color-mix(in srgb, var(--border-color) 55%, var(--text-primary));
+  --pf-error-text-secondary: var(--text-secondary);
+}
+
+pagefind-modal-trigger {
+  --pf-text-muted: var(--text-primary);
+}
+
+pagefind-modal {
+  display: contents !important;
+}
+
+.top-nav-links > a {
+  white-space: nowrap;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+@media (min-width: 992px) {
+  .top-nav-links {
+    align-items: center;
+  }
+}
+
+@media (max-width: 991px) {
+  pagefind-modal-trigger {
+    align-self: stretch !important;
+  }
+}
+
+.pf-trigger-btn {
+  font-family: var(--font-family-body) !important;
+  font-size: var(--font-size-base) !important;
+  padding: 0 calc(var(--standard-gap) * 0.75) !important;
+  transition: var(--standard-transition) !important;
+}
+
+.pf-trigger-btn:hover {
+  box-shadow: 4px 4px var(--alt-accent) !important;
+  transform: var(--img-transform) !important;
+  background: linear-gradient(90deg, var(--alt-accent-muted) 0%, var(--bg-tertiary) 100%) !important;
+}
+
+.pf-trigger-shortcut {
+  display: none !important;
+}
+
+@media (min-width: 992px) and (max-width: 1039px) {
+  .pf-trigger-btn {
+    position: relative !important;
+  }
+
+  .pf-trigger-text {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+  }
+}
+
+@media (min-width: 641px) {
+  dialog.pf-modal {
+    border: var(--border-muted) !important;
+    border-radius: var(--border-radius) !important;
+  }
+}
+
+.pf-modal-close,
+.pf-heading-chip {
+  border-radius: var(--border-radius) !important;
+}
+
+.pf-result-card,
+.pf-result-link,
+.pf-heading-chip,
+.pf-heading-link {
+  transition: var(--standard-transition) !important;
+}
+
+.pf-result-title {
+  font-family: var(--font-family-heading) !important;
+  font-weight: var(--font-weight-bold) !important;
+}
+
+.pf-result-link:hover,
+.pf-heading-link:hover {
+  color: var(--accent) !important;
+  text-decoration: none !important;
+}
+
+.pf-result-card:has([data-pf-selected]) {
+  background: var(--pf-hover) !important;
+}
+
+.pf-result-card:has([data-pf-selected]) .pf-result-link,
+.pf-heading-chip:has([data-pf-selected]) .pf-heading-link {
+  color: var(--accent) !important;
+}
+
+.pf-key,
+.pf-trigger-key,
+.pf-modal-footer-key,
+.pf-keyboard-key {
+  font-family: var(--font-family-code) !important;
+}
+
+pagefind-modal-body,
+.pf-modal-body {
+  scrollbar-width: thin !important;
+  scrollbar-color: color-mix(in srgb, var(--text-secondary) 40%, transparent) transparent !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-trigger-btn,
+  .pf-result-card,
+  .pf-result-link,
+  .pf-heading-chip,
+  .pf-heading-link {
+    transition: none !important;
+  }
+
+  .pf-trigger-btn:hover {
+    transform: none !important;
+  }
+}
