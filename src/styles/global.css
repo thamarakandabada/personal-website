@@ -37,7 +37,7 @@
   --page-padding: calc(var(--standard-gap) * 2);
   --standard-transition: all 0.3s ease-in-out;
   --standard-gap: 1rem;
-  --standard-box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  --standard-box-shadow: 4px 4px var(--bg-secondary);
   --standard-grid-template-columns: repeat(2, 1fr);
   --img-transform: translateY(-4px) rotate(1deg);
   --button-padding: calc(var(--standard-gap) * 0.25) calc(var(--standard-gap) * 0.5);
@@ -82,6 +82,7 @@ table {
     text-align: left;
     color: var(--text-primary);
     overflow-x: scroll;
+    box-shadow: var(--standard-box-shadow);
 }
 
 tr {
@@ -157,6 +158,7 @@ button {
     color: var(--text-primary);
     cursor: pointer;
     transition: var(--standard-transition);
+    box-shadow: var(--standard-box-shadow);
 }
 
 button > a, button > a:hover {
@@ -222,6 +224,7 @@ details:open {
     background: var(--alt-accent-muted);
     border: var(--border-alt);
     border-radius: var(--border-radius);
+    box-shadow: var(--standard-box-shadow);
 }
 
 .infobox {
@@ -229,6 +232,7 @@ details:open {
     background: var(--alt-accent-muted);
     border: var(--border-alt);
     border-radius: var(--border-radius);
+    box-shadow: var(--standard-box-shadow);
 }
 
 .textbox {
@@ -237,6 +241,7 @@ details:open {
     padding: var(--text-box-padding);
     background-color: var(--bg-tertiary);
     margin: var(--standard-gap) 0;
+    box-shadow: var(--standard-box-shadow);
 }
 
 .infobox hr {

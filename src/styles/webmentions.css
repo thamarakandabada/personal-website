@@ -15,6 +15,7 @@
     border-radius: 50%;
     box-shadow: none;
     object-fit: cover;
+    box-shadow: var(--standard-box-shadow);
 }
 
 .webmentions .avatar-fallback {
@@ -82,6 +83,7 @@
     padding: var(--text-box-padding);
     background-color: var(--alt-accent-muted);
     transition: var(--standard-transition);
+    box-shadow: var(--standard-box-shadow);
 }
 
 .webmention-label {
@@ -91,7 +93,8 @@
     border-radius: var(--border-radius);
     background-color: var(--bg-secondary);
     width: fit-content;
-    transition: var(--standard-transition);   
+    transition: var(--standard-transition);
+    box-shadow: var(--standard-box-shadow);   
 }
 
 .webmention-label > p {

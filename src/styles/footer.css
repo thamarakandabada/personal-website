@@ -79,7 +79,7 @@
     filter: blur(0.025rem) grayscale(100%);
     opacity: 0.75;
     border-radius: 0;
-    box-shadow: none;
+    box-shadow: var(--standard-box-shadow);
 }
 
 .footer-buttons img:hover {

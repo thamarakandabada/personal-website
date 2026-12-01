@@ -31,6 +31,7 @@
     padding: var(--text-box-padding);
     background-color: var(--bg-tertiary);
     transition: var(--standard-transition);
+    box-shadow: var(--standard-box-shadow);
 }
 
 .grid-box > a {

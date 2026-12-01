@@ -73,6 +73,7 @@
     background: var(--bg-tertiary);
     cursor: pointer;
     text-decoration: none;
+    box-shadow: var(--standard-box-shadow);
 }
 
 .discuss-badge {
@@ -100,6 +101,7 @@
     border: 1px solid var(--border-control);
     border-radius: var(--border-radius);
     overflow: hidden;
+    box-shadow: var(--standard-box-shadow);
 }
 
 .discuss-form-container:focus-within { border-color: var(--accent); }
@@ -124,6 +126,7 @@
     padding: var(--standard-gap);
     background: var(--surface-inset);
     border-top: 1px solid var(--border-subtle);
+    box-shadow: var(--standard-box-shadow);
 }
 .discuss-form-inputs {
     display: flex;
