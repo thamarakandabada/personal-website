@@ -86,7 +86,7 @@ const sortedCities = cities.sort();
                { pageNumbers.map((num) => (
                  num === page.currentPage
                  ? <span aria-current="page">{num}</span>
-                 : <button><a href={num === 1 ? '/notebook/' : `/notebook/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
+                 : <button><a href={num === 1 ? '/gigs/' : `/gigs/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
               ))
               }
               { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
