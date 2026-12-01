@@ -1,22 +1,3 @@
-/* Homepage */
-
-.homepage-gridbox p {
-    margin: 0;
-    padding: 0;
-}
-
-.homepage-gridbox:has(.pubdate) {
-    .pubdate {
-        padding: calc(var(--standard-gap) * 0.5 ) 0 0;
-    }
-}
-
-.homepage-gridbox:has(.highlight):hover {
-    .highlight {
-        color: var(--accent);
-    }
-}
-
 /* Style page */
 
 .colour-palette-showcase div {
@@ -82,4 +63,10 @@
 
 .recs > .infobox p:first-child {
     font-family: var(--font-family-body-italic);
+}
+
+/* Mentions page */
+
+.site-mentions h3 {
+    display: none;
 }

@@ -25,12 +25,14 @@ const mentions = target
 const ofType = (...types: string[]) => mentions.filter((m) => types.includes(m['wm-property']));
 const likes = ofType('like-of');
 const reposts = ofType('repost-of');
+const bookmarks = ofType('bookmark-of');
 const replies = ofType('in-reply-to', 'mention-of');
 
-// Likes and reposts share one layout: a box of avatars
+// Likes, reposts and bookmarks share one layout: a box of avatars
 const reactions = [
   { singular: 'Like', plural: 'Likes', items: likes },
   { singular: 'Repost', plural: 'Reposts', items: reposts },
+  { singular: 'Bookmark', plural: 'Bookmarks', items: bookmarks },
 ].filter(({ items }) => items.length > 0);
 
 const authorName = (m: Mention): string => m.author?.name || 'Anonymous';

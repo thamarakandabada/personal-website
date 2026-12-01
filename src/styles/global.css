@@ -130,6 +130,7 @@ hr {
     background-color: var(--muted-border-color);
     border: none;
     transition: var(--standard-transition);
+    margin: var(--standard-gap) 0;
 }
 
 a {

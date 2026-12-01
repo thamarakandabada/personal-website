@@ -1,4 +1,8 @@
-.webmentions .grid-box {
+.site-mentions {
+    margin: calc(var(--standard-gap) * 3) 0 0 0;
+}
+
+.webmentions .webmention-grid-box {
     min-width: 0;
 }
 

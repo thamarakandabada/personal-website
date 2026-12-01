@@ -1,0 +1,14 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Webmentions from '../components/Webmentions.astro';
+
+const pageTitle = "Mentions - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+    <h1>Mentions</h1>
+    <p>This website supports <a href="https://en.wikipedia.org/wiki/Webmention" target="_blank">webmentions</a>, a simple protocol to notify any URL when a website links to it. When other websites that support the same protocol link to my homepage, they will be listed below.</p>
+    <p>My <a href="/notebook">blogposts</a> and <a href="/guestbook">guestbook</a> also accept and display webmentions.</p>
+    <div class="site-mentions">
+<Webmentions targetUrl="https://thamara.co.uk" />
+</div>
+</PageLayout>

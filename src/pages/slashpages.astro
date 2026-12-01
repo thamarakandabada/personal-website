@@ -2,65 +2,255 @@
 import PageLayout from '../layouts/PageLayout.astro';
 
 const pageTitle = "Slashpages - Thamara Kandabada";
-const slashpageImage = "/featured-images/slashpages.png";
 ---
-<PageLayout title={pageTitle} image={slashpageImage}>
+<PageLayout title={pageTitle}>
   <h1>Slashpages</h1>
-    <p>This website is my <a href="https://indieweb.org/digital_garden" target="_blank">“digital garden“</a>—my corner of the internet where I publish thoughts, showcase various interests, run experiments, and archive things for posterity. I treat it as an extension of my offline self. It is completely non-commercial, built with thought and care, and adheres to the <a href="https://indieweb.org" target="_blank">IndieWeb ethos</a>.</p>
+    <p>This website is my <a href="https://indieweb.org/digital_garden" target="_blank">digital garden</a>—my corner of the internet where I publish thoughts, showcase various interests, run experiments, and archive things for posterity. I treat it as an extension of my offline self. It is completely non-commercial, built with thought and care, and adheres to the <a href="https://indieweb.org" target="_blank">IndieWeb ethos</a>.</p>
     <p>Exploring this digital garden is easy; simply navigate through the various <a href="https://slashpages.net/" target="_blank">slashpages</a>* below. They represent different parts of my personality, interests, and history.</p>
     <p>There are some Easter Eggs, too, for those who dare to explore deeper. If you find any, let me know.</p>
   <h2>About me</h2>
-    <ul>
-      <li><strong><a href="/calendar">/Calendar</a>:</strong> Some dates that I celebrate.</li>
-      <li><strong><a href="/causes">/Causes</a>:</strong> Various causes I support.</li>
-      <li><strong><a href="/codex">/Codex</a>:</strong> The values and beliefs I live by.</li>
-      <li><strong><a href="/now">/Now</a>:</strong> What I am doing now.</li>
-      <li><strong><a href="/resume">/Resume</a>:</strong> My professional background and experience.</li>
-      <li><strong><a href="/verify">/Verify</a>:</strong> Verification of my online identities.</li>
-      <li><strong><a href="/uses">/Uses</a>:</strong> The tools and services I use.</li>
-    </ul>
+  <div class="three-column-grid">
+    <div class="grid-box compact-gridbox">
+      <a href="/calendar">
+        <p><strong><span class="highlight">/</span>Calendar</strong></p>
+        <p><small>Some dates that I celebrate</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/causes">
+        <p><strong><span class="highlight">/</span>Causes</strong></p>
+        <p><small>Various causes I support</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/codex">
+        <p><strong><span class="highlight">/</span>Codex</strong></p>
+        <p><small>The values and beliefs I live by</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/now">
+        <p><strong><span class="highlight">/</span>Now</strong></p>
+        <p><small>What I am doing now</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/resume">
+        <p><strong><span class="highlight">/</span>Resume</strong></p>
+        <p><small>My professional background</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/verify">
+        <p><strong><span class="highlight">/</span>Verify</strong></p>
+        <p><small>Verification of my online identities</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/uses">
+        <p><strong><span class="highlight">/</span>Uses</strong></p>
+        <p><small>The tools and services I use</small></p>
+      </a>
+    </div>
+    </div>
   <h2>Community</h2>
-    <ul>
-      <li><strong><a href="/indieweb">/IndieWeb</a>:</strong> Notes and resources on the IndieWeb movement.</li>
-      <li><strong><a href="/wwc">/WWC</a>:</strong> A page dedicated to the Web Writers' Collective.</li>
-    </ul>
+  <div class="grid">
+    <div class="grid-box compact-gridbox">
+      <a href="/indieweb">
+        <p><strong><span class="highlight">/</span>IndieWeb</strong></p>
+        <p><small>Notes and resources on the IndieWeb movement</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/wwc">
+        <p><strong><span class="highlight">/</span>WWC</strong></p>
+        <p><small>A page dedicated to the Web Writers' Collective</small></p>
+      </a>
+    </div>
+  </div>
   <h2>Feeds & Collections</h2>
-    <ul>
-      <li><strong><a href="/blogroll">/Blogroll</a>:</strong> A list of blogs I follow.</li>
-      <li><strong><a href="/desk">/Desk</a>:</strong> The evolution of my desk setup.</li>
-      <li><strong><a href="/design">/Design</a>:</strong> A showcase of my design work.</li>
-      <li><strong><a href="/experiments">/Experiments</a>:</strong> A testing ground for new features.</li>
-      <li><strong><a href="/feeds">/Feeds</a>:</strong> All my RSS feeds that you can subscribe to.</li>
-      <li><strong><a href="/film">/Film</a>:</strong> A hub for my film-related content.</li>
-      <li><strong><a href="/gigs">/Gigs</a>:</strong> Live performances I've been to.</li>
-      <li><strong><a href="/guitars">/Guitars</a>:</strong> Notes and information about my guitars.</li>
-      <li><strong><a href="/music">/Music</a>:</strong> My favourite music.</li>
-      <li><strong><a href="/notebook">/Notebook</a>:</strong> My personal blog.</li>
-      <li><strong><a href="/podroll">/Podroll</a>:</strong> A list of podcasts I listen to.</li>
-      <li><strong><a href="/projects">/Projects</a>:</strong> A list of projects I am and have been involved in.</li>
-    </ul>
+  <div class="three-column-grid">
+    <div class="grid-box compact-gridbox">
+      <a href="/blogroll">
+        <p><strong><span class="highlight">/</span>Blogroll</strong></p>
+        <p><small>A list of blogs I follow</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/desk">
+        <p><strong><span class="highlight">/</span>Desk</strong></p>
+        <p><small>The evolution of my desk setup</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/design">
+        <p><strong><span class="highlight">/</span>Design</strong></p>
+        <p><small>A showcase of my design work</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/experiments">
+        <p><strong><span class="highlight">/</span>Experiments</strong></p>
+        <p><small>A testing ground for new features</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/feeds">
+        <p><strong><span class="highlight">/</span>Feeds</strong></p>
+        <p><small>All my RSS feeds that you can subscribe to</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/film">
+        <p><strong><span class="highlight">/</span>Film</strong></p>
+        <p><small>A hub for my film-related content</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/gigs">
+        <p><strong><span class="highlight">/</span>Gigs</strong></p>
+        <p><small>Live performances I've been to</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/guitars">
+        <p><strong><span class="highlight">/</span>Guitars</strong></p>
+        <p><small>Notes and information about my guitars</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/mentions">
+        <p><strong><span class="highlight">/</span>Mentions</strong></p>
+        <p><small>Webmentions this site has received</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/music">
+        <p><strong><span class="highlight">/</span>Music</strong></p>
+        <p><small>My favourite music</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/notebook">
+        <p><strong><span class="highlight">/</span>Notebook</strong></p>
+        <p><small>My personal blog</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/podroll">
+        <p><strong><span class="highlight">/</span>Podroll</strong></p>
+        <p><small>A list of podcasts I listen to</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/projects">
+        <p><strong><span class="highlight">/</span>Projects</strong></p>
+        <p><small>Projects I am and have been involved in</small></p>
+      </a>
+    </div>
+  </div>
   <h2>Site info</h2>
-    <ul>
-      <li><strong><a href="/accessibility">/Accessibility</a>:</strong> My accessibility statement.</li>
-      <li><strong><a href="/ai">/AI</a>:</strong> How I am using (and not using) AI.</li>
-      <li><strong><a href="/changelog">/Changelog</a>:</strong> A detailed log of changes made to this website.</li>
-      <li><strong><a href="/changelog-legacy">/Changelog (legacy)</a>:</strong> An older version of the changelog (no longer maintained).</li>
-      <li><strong><a href="/colophon">/Colophon</a>:</strong> Information on how this website is built.</li>
-      <li><strong><a href="/costs">/Costs</a>:</strong> Information on the costs associated with maintaining this website.</li>
-      <li><strong><a href="/credits">/Credits</a>:</strong> A list of tools and resources used making this website.</li>
-      <li><strong><a href="/hello">/Hello</a>:</strong> Get in touch.</li>
-      <li><strong><a href="/guestbook">/Guestbook</a>:</strong> A place for visitors to leave messages.</li>
-      <li><strong><a href="/sitemap-0.xml">/Sitemap</a>:</strong> An XML sitemap of this website.</li>
-      <li><strong><a href="/slashpages">/Slashpages</a>:</strong> This page.</li>
-      <li><strong><a href="/style">/Style</a>:</strong> The style sheet for this website.</li>
-      <li><strong><a href="/subdomains">/Subdomains</a>:</strong> Subdomains associated with this website.</li>
-    </ul>
+  <div class="three-column-grid">
+    <div class="grid-box compact-gridbox">
+      <a href="/accessibility">
+        <p><strong><span class="highlight">/</span>Accessibility</strong></p>
+        <p><small>My accessibility statement</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/ai">
+        <p><strong><span class="highlight">/</span>AI</strong></p>
+        <p><small>How I am using (and not using) AI</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/changelog">
+        <p><strong><span class="highlight">/</span>Changelog</strong></p>
+        <p><small>A log of changes made to this website</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/changelog-legacy">
+        <p><strong><span class="highlight">/</span>Changelog (legacy)</strong></p>
+        <p><small>An older version of the changelog (no longer maintained)</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/colophon">
+        <p><strong><span class="highlight">/</span>Colophon</strong></p>
+        <p><small>Information on how this website is built</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/costs">
+        <p><strong><span class="highlight">/</span>Costs</strong></p>
+        <p><small>Information on the costs associated with maintaining this website</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/credits">
+        <p><strong><span class="highlight">/</span>Credits</strong></p>
+        <p><small>A list of tools and resources used making this website</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/hello">
+        <p><strong><span class="highlight">/</span>Hello</strong></p>
+        <p><small>How to get in touch with me</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/guestbook">
+        <p><strong><span class="highlight">/</span>Guestbook</strong></p>
+        <p><small>A place for visitors to leave messages</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/sitemap-0.xml">
+        <p><strong><span class="highlight">/</span>Sitemap</strong></p>
+        <p><small>An XML sitemap of this website</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/slashpages">
+        <p><strong><span class="highlight">/</span>Slashpages</strong></p>
+        <p><small>This page</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/style">
+        <p><strong><span class="highlight">/</span>Style</strong></p>
+        <p><small>The style sheet for this website</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/subdomains">
+        <p><strong><span class="highlight">/</span>Subdomains</strong></p>
+        <p><small>Subdomains associated with this website</small></p>
+      </a>
+    </div>
+  </div>
   <h2>Other</h2>
-    <ul>
-      <li><strong><a href="/404">/404</a>:</strong> A custom 404 page.</li>
-      <li><strong><a href="/blank">/Blank</a>:</strong> A blank page.</li>
-      <li><strong><a href="/coffee">/Coffee</a>:</strong> A page dedicated to coffee.</li>
-    </ul>
+  <div class="three-column-grid">
+    <div class="grid-box compact-gridbox">
+      <a href="/404">
+        <p><strong><span class="highlight">/</span>404</strong></p>
+        <p><small>A custom 404 page</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/blank">
+        <p><strong><span class="highlight">/</span>Blank</strong></p>
+        <p><small>A blank page</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/coffee">
+        <p><strong><span class="highlight">/</span>Coffee</strong></p>
+        <p><small>A page dedicated to coffee</small></p>
+      </a>
+    </div>
+  </div>
   <hr>
-  <p><em>*Some of these pages are slashpages by my down definition rather than by any widely accepted convention.</em></p>
+  <p><em>*Some of these pages are slashpages by my own definition rather than by any widely accepted convention.</em></p>
 </PageLayout>

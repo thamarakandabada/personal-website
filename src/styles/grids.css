@@ -56,3 +56,20 @@
         color: var(--accent);
     }
 }
+
+.compact-gridbox p {
+    margin: 0;
+    padding: 0;
+}
+
+.compact-gridbox:has(.pubdate) {
+    .pubdate {
+        padding: calc(var(--standard-gap) * 0.5 ) 0 0;
+    }
+}
+
+.compact-gridbox:has(.highlight):hover {
+    .highlight {
+        color: var(--accent);
+    }
+}
