@@ -61,6 +61,10 @@
     .header > nav {
         padding: 0 var(--standard-gap);
     }
+
+    button {
+        font-size: var(--font-size-small);
+    }
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */

@@ -195,6 +195,13 @@
     transition: var(--standard-transition);
 }
 
+.pagination nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--standard-gap);
+    justify-content: center;
+}
+
 .md-table {
     overflow-x: auto;
 }
