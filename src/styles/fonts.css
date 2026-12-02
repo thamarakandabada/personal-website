@@ -1,8 +1,6 @@
 @font-face {
   font-family: 'Erode-Variable';
-  src: url('../fonts/Erode-Variable.woff2') format('woff2'),
-       url('../fonts/Erode-Variable.woff') format('woff'),
-       url('../fonts/Erode-Variable.ttf') format('truetype');
+  src: url('../fonts/Erode-Variable.woff2') format('woff2');
   font-weight: 300 700;
   font-display: swap;
   font-style: normal;
@@ -10,9 +8,7 @@
 
 @font-face {
   font-family: 'Erode-VariableItalic';
-  src: url('../fonts/Erode-VariableItalic.woff2') format('woff2'),
-       url('../fonts/Erode-VariableItalic.woff') format('woff'),
-       url('../fonts/Erode-VariableItalic.ttf') format('truetype');
+  src: url('../fonts/Erode-VariableItalic.woff2') format('woff2');
   font-weight: 300 700;
   font-display: swap;
   font-style: italic;
@@ -20,9 +16,7 @@
 
 @font-face {
   font-family: 'Plein-Variable';
-  src: url('../fonts/Plein-Variable.woff2') format('woff2'),
-       url('../fonts/Plein-Variable.woff') format('woff'),
-       url('../fonts/Plein-Variable.ttf') format('truetype');
+  src: url('../fonts/Plein-Variable.woff2') format('woff2');
   font-weight: 300 900;
   font-display: swap;
   font-style: normal;
@@ -30,9 +24,7 @@
 
 @font-face {
   font-family: 'Plein-VariableItalic';
-  src: url('../fonts/Plein-VariableItalic.woff2') format('woff2'),
-       url('../fonts/Plein-VariableItalic.woff') format('woff'),
-       url('../fonts/Plein-VariableItalic.ttf') format('truetype');
+  src: url('../fonts/Plein-VariableItalic.woff2') format('woff2');
   font-weight: 300 900;
   font-display: swap;
   font-style: italic;
@@ -40,9 +32,7 @@
 
 @font-face {
   font-family: 'JetBrainsMono-Variable';
-  src: url('../fonts/JetBrainsMono-Variable.woff2') format('woff2'),
-       url('../fonts/JetBrainsMono-Variable.woff') format('woff'),
-       url('../fonts/JetBrainsMono-Variable.ttf') format('truetype');
+  src: url('../fonts/JetBrainsMono-Variable.woff2') format('woff2');
   font-weight: 100 800;
   font-display: swap;
   font-style: normal;
@@ -50,9 +40,7 @@
 
 @font-face {
   font-family: 'JetBrainsMono-VariableItalic';
-  src: url('../fonts/JetBrainsMono-VariableItalic.woff2') format('woff2'),
-       url('../fonts/JetBrainsMono-VariableItalic.woff') format('woff'),
-       url('../fonts/JetBrainsMono-VariableItalic.ttf') format('truetype');
+  src: url('../fonts/JetBrainsMono-VariableItalic.woff2') format('woff2');
   font-weight: 100 800;
   font-display: swap;
   font-style: italic;

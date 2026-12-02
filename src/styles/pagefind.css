@@ -155,3 +155,9 @@ pagefind-modal-body,
     transform: none !important;
   }
 }
+
+pagefind-modal-trigger:not(:defined) {
+  display: inline-block;
+  min-width: 98px;
+  min-height: 36px;
+}
