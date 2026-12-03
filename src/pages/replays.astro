@@ -1,0 +1,179 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+
+const pageTitle = "Replays - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+  <h1>Replays</h1>
+    <p>These are my Apple Music replays from each year, going back to 2015.</p>
+      <h2 id="2026">2026</h2>
+        <div class="replay-year grid">
+          <div class="replay-year-artists">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Bob_Dylan_in_Toronto2.jpg" alt="Dylan, onstage and with eyes closed, plays a chord on an electric guitar.">
+                <h3>Top Artists</h3>
+                  <ol class="replay-list">
+                    <li>Bob Dylan</li>
+                    <li>The Rolling Stones</li>
+                    <li>David Bowie</li>
+                    <li>Courtney Barnett</li>
+                    <li>The Beatles</li>
+                    <li>Neil Young</li>
+                    <li>Led Zeppelin</li>
+                    <li>Pink Floyd</li>
+                    <li>Creedence Clearwater Revival</li>
+                    <li>The Cure</li>
+                  </ol>
+          </div>
+          <div class="replay-year-albums">
+            <div>
+              <img src="https://upload.wikimedia.org/wikipedia/en/0/0e/Bob_Dylan_-_Desire.jpg" alt="A profile of Dylan smiling, wearing a hat, coat, and scarves">
+                <h3>Top Albums</h3>
+                  <ol class="replay-list">
+                    <li>Desire (1976) <small>Bob Dylan</small></li>
+                    <li>Live at Sin-é (1993) <small>Jeff Buckley</small></li>
+                    <li>Rock of Ages (Live) (1972) <small>The Band</small></li>
+                    <li>Any Day Now (1968) <small>Joan Baez</small></li>
+                    <li>Here Comes the Sun (1971) <small>Nina Simone</small></li>
+                    <li>4 Ways Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></li>
+                    <li>Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></li>
+                    <li>Train Dreams (Soundtrack from the Netflix Film) (2025) <small>Bryce Dessner</small></li>
+                    <li>The Last Waltz (1978) <small>The Band</small></li>
+                    <li>X, Yeah! & Songs From The Sparkle Lounge: Rarities From The Vault (2021) <small>Def Leppard</small></li>
+                  </ol>
+            </div>
+        </div>
+        <div class="replay-year-songs">
+          <div class="replay-year-image">
+              <h3>Top Songs</h3>
+                <ol class="replay-list">
+                  <li>In My Life <small>The Beatles</small></li>
+                  <li>Yesterday <small>The Beatles</small></li>
+                  <li>Twist and Shout <small>The Beatles</small></li>
+                  <li>A Hard Day's Night <small>The Beatles</small></li>
+                  <li>Help! <small>The Beatles</small></li>
+                  <li>I Want to Hold Your Hand <small>The Beatles</small></li>
+                  <li>Like a Rolling Stone <small>Bob Dylan</small></li>
+                  <li>Lay Lady Lay <small>Bob Dylan</small></li>
+                  <li>You Can't Always Get What You Want <small>The Rolling Stones</small></li>
+                  <li>Harvest Moon <small>Neil Young</small></li>
+                </ol>
+          </div>
+      </div>
+      <div class="sub-grid">
+        <div class="replay-year-genres">
+        <h3>Top Genres</h3>
+          <ol class="replay-list">
+            <li>Rock</li>
+            <li>Arena Rock</li>
+            <li>Pop</li>
+            <li>Pop Rock</li>
+            <li>Folk-Rock</li>
+          </ol>
+          </div>
+          <div class="grid">
+          <div class="replay-year-minutes">
+            <p>Listening Time</p>
+            <p><span class="minutes-count">39,478</span><br>minutes</p>
+          </div>
+          <div class="replay-year-artist-total">
+            <p>Unique Artists</p>
+            <p><span class="artists-count">1,366</span><br>artists</p>
+            </div>
+          </div>
+      </div>
+      </div>
+    <details>
+      <summary>Monthly Breakdown <span class="plus-sign">[+]</span><span class="minus-sign">[-]</span></summary>
+      <div class="replay-months three-column-grid">
+        <div class="grid-box">
+          <h3>January</h3>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> 4 Ways Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></p>
+          <p><strong>Top Song:</strong> In My Life <small>The Beatles</small></p>
+          <hr>
+          <p><strong>5,635</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>February</h3>
+          <p><strong>Top Artist:</strong> Jeff Buckley</p>
+          <p><strong>Top Album:</strong> Live at Sin-é (1993) <small>Jeff Buckley</small></p>
+          <p><strong>Top Song:</strong> A Hard Day's Night <small>The Beatles</small></p>
+          <hr>
+          <p><strong>3,379</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>March</h3>
+          <p><strong>Top Artist:</strong> Joan Baez</p>
+          <p><strong>Top Album:</strong> Any Day Now (1968) <small>Joan Baez</small></p>
+          <p><strong>Top Song:</strong> Who Knows Where the Time Goes <small>Fairport Convention</small></p>
+          <hr>
+          <p><strong>5,776</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>April</h3>
+          <p><strong>Top Artist:</strong> Neil Young & Crazy Horse</p>
+          <p><strong>Top Album:</strong> Live Rust (1979) <small>Neil Young & Crazy Horse</small></p>
+          <p><strong>Top Song:</strong> Too Much of Nothing <small>Fotheringay</small></p>
+          <hr>
+          <p><strong>1,413</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>May</h3>
+          <p><strong>Top Artist:</strong> Def Leppard</p>
+          <p><strong>Top Album:</strong> X, Yeah! & Songs From The Sparkle Lounge: Rarities From The Vault (2021) <small>Def Leppard</small></p>
+          <p><strong>Top Song:</strong> 500 Miles <small>Peter, Paul & Mary</small></p>
+          <hr>
+          <p><strong>3,406</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>June</h3>
+          <p><strong>Top Artist:</strong> Nina Simone</p>
+          <p><strong>Top Album:</strong> Westlife - Greatest Hits (2011) <small>Westlife</small></p>
+          <p><strong>Top Song:</strong> To Love Somebody <small>Nina Simone</small></p>
+          <hr>
+          <p><strong>2,831</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>July</h3>
+          <p><strong>Top Artist:</strong> Rush</p>
+          <p><strong>Top Album:</strong> The Last Waltz (Deluxe Edition) (1978) <small>The Band</small></p>
+          <p><strong>Top Song:</strong> Twist and Shout <small>The Beatles</small></p>
+          <hr>
+          <p><strong>2,046</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>August</h3>
+          <p><strong>Top Artist:</strong> The Cure</p>
+          <p><strong>Top Album:</strong> Quando vuoi scappare (1991–1995) <small>Gli Avvoltoi</small></p>
+          <p><strong>Top Song:</strong> Modern Love <small>David Bowie</small></p>
+          <hr>
+          <p><strong>3,812</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>September</h3>
+          <p><strong>Top Artist:</strong> The Band</p>
+          <p><strong>Top Album:</strong> Rock of Ages (Live) (1972) <small>The Band</small></p>
+          <p><strong>Top Song:</strong> Same Old Scene <small>Roxy Music</small></p>
+          <hr>
+          <p><strong>3,132</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>October</h3>
+          <p><strong>Top Artist:</strong> Courtney Barnett</p>
+          <p><strong>Top Album:</strong> Sometimes I Sit and Think, and Sometimes I Just Sit (2015) <small>Courtney Barnett</small></p>
+          <p><strong>Top Song:</strong> Avant Gardener <small>Courtney Barnett</small></p>
+          <hr>
+          <p><strong>3,601</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <h3>November</h3>
+          <p><strong>Top Artist:</strong> The Rolling Stones</p>
+          <p><strong>Top Album:</strong> The Rolling Thunder Revue 1976: Fort Collins, Colorado, May 23rd (2026) <small>Bob Dylan</small></p>
+          <p><strong>Top Song:</strong> Yesterday <small>The Beatles</small></p>
+          <hr>
+          <p><strong>4,441</strong> minutes</p>
+        </div>
+      </div>
+      </details>
+
+</PageLayout>

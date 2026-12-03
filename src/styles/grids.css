@@ -11,6 +11,10 @@
     gap: var(--standard-gap);
 }
 
+.sub-grid > .grid {
+    margin: 0;
+}
+
 .three-column-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
