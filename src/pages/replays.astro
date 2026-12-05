@@ -5,12 +5,15 @@ const pageTitle = "Replays - Thamara Kandabada";
 ---
 <PageLayout title={pageTitle}>
   <h1>Replays</h1>
-    <p>These are my Apple Music replays from each year, going back to 2015.</p>
+    <p>These are my Apple Music replays from each year, going back to 2015. I should add that I generally have music playing in the background while I work, which, due to the nature of Apple Music's shuffling engine, results in some of the same songs being played on repeat.</p>
+    <p>My Replays every year therefore tend to be somewhat boringly similar.</p>
       <h2 id="2026">2026</h2>
         <div class="replay-year grid">
           <div class="replay-year-artists">
               <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Bob_Dylan_in_Toronto2.jpg" alt="Dylan, onstage and with eyes closed, plays a chord on an electric guitar.">
-                <h3>Top Artists</h3>
+          <div class="content-label-top-alt">
+            <p>Top Artists</p>
+          </div>
                   <ol class="replay-list">
                     <li>Bob Dylan</li>
                     <li>The Rolling Stones</li>
@@ -25,26 +28,29 @@ const pageTitle = "Replays - Thamara Kandabada";
                   </ol>
           </div>
           <div class="replay-year-albums">
-            <div>
               <img src="https://upload.wikimedia.org/wikipedia/en/0/0e/Bob_Dylan_-_Desire.jpg" alt="A profile of Dylan smiling, wearing a hat, coat, and scarves">
-                <h3>Top Albums</h3>
+
+          <div class="content-label-top-alt">
+            <p>Top Albums</p>
+          </div>
                   <ol class="replay-list">
                     <li>Desire (1976) <small>Bob Dylan</small></li>
                     <li>Live at Sin-é (1993) <small>Jeff Buckley</small></li>
                     <li>Rock of Ages (Live) (1972) <small>The Band</small></li>
                     <li>Any Day Now (1968) <small>Joan Baez</small></li>
                     <li>Here Comes the Sun (1971) <small>Nina Simone</small></li>
-                    <li>4 Ways Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></li>
+                    <li>4 Way Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></li>
                     <li>Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></li>
                     <li>Train Dreams (Soundtrack from the Netflix Film) (2025) <small>Bryce Dessner</small></li>
                     <li>The Last Waltz (1978) <small>The Band</small></li>
                     <li>X, Yeah! & Songs From The Sparkle Lounge: Rarities From The Vault (2021) <small>Def Leppard</small></li>
                   </ol>
             </div>
-        </div>
         <div class="replay-year-songs">
           <div class="replay-year-image">
-              <h3>Top Songs</h3>
+          <div class="content-label-top-alt">
+            <p>Top Songs</p>
+          </div>
                 <ol class="replay-list">
                   <li>In My Life <small>The Beatles</small></li>
                   <li>Yesterday <small>The Beatles</small></li>
@@ -57,11 +63,14 @@ const pageTitle = "Replays - Thamara Kandabada";
                   <li>You Can't Always Get What You Want <small>The Rolling Stones</small></li>
                   <li>Harvest Moon <small>Neil Young</small></li>
                 </ol>
+                    <a class="button" href="https://music.apple.com/gb/playlist/replay-2026/pl.rp-E5llu0RP3Xz" target="_blank"><i class="bi bi-music-note-beamed"></i> Playlist <i class="bi bi-chevron-right"></i></a>
           </div>
       </div>
       <div class="sub-grid">
         <div class="replay-year-genres">
-        <h3>Top Genres</h3>
+          <div class="content-label-top-alt">
+            <p>Top Genres</p>
+          </div>
           <ol class="replay-list">
             <li>Rock</li>
             <li>Arena Rock</li>
@@ -72,11 +81,15 @@ const pageTitle = "Replays - Thamara Kandabada";
           </div>
           <div class="grid">
           <div class="replay-year-minutes">
+          <div class="content-label-top-alt">
             <p>Listening Time</p>
+          </div>
             <p><span class="minutes-count">39,478</span><br>minutes</p>
           </div>
           <div class="replay-year-artist-total">
+          <div class="content-label-top-alt">
             <p>Unique Artists</p>
+          </div>
             <p><span class="artists-count">1,366</span><br>artists</p>
             </div>
           </div>
@@ -86,15 +99,19 @@ const pageTitle = "Replays - Thamara Kandabada";
       <summary>Monthly Breakdown <span class="plus-sign">[+]</span><span class="minus-sign">[-]</span></summary>
       <div class="replay-months three-column-grid">
         <div class="grid-box">
-          <h3>January</h3>
+          <div class="content-label-top">
+            <p>January</p>
+          </div>
           <p><strong>Top Artist:</strong> Bob Dylan</p>
-          <p><strong>Top Album:</strong> 4 Ways Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></p>
+          <p><strong>Top Album:</strong> 4 Way Street (Live) (1971) <small>Crosby, Stills, Nash & Young</small></p>
           <p><strong>Top Song:</strong> In My Life <small>The Beatles</small></p>
           <hr>
           <p><strong>5,635</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>February</h3>
+          <div class="content-label-top">
+            <p>February</p>
+          </div>
           <p><strong>Top Artist:</strong> Jeff Buckley</p>
           <p><strong>Top Album:</strong> Live at Sin-é (1993) <small>Jeff Buckley</small></p>
           <p><strong>Top Song:</strong> A Hard Day's Night <small>The Beatles</small></p>
@@ -102,7 +119,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>3,379</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>March</h3>
+          <div class="content-label-top">
+            <p>March</p>
+          </div>
           <p><strong>Top Artist:</strong> Joan Baez</p>
           <p><strong>Top Album:</strong> Any Day Now (1968) <small>Joan Baez</small></p>
           <p><strong>Top Song:</strong> Who Knows Where the Time Goes <small>Fairport Convention</small></p>
@@ -110,7 +129,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>5,776</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>April</h3>
+          <div class="content-label-top">
+            <p>April</p>
+          </div>
           <p><strong>Top Artist:</strong> Neil Young & Crazy Horse</p>
           <p><strong>Top Album:</strong> Live Rust (1979) <small>Neil Young & Crazy Horse</small></p>
           <p><strong>Top Song:</strong> Too Much of Nothing <small>Fotheringay</small></p>
@@ -118,7 +139,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>1,413</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>May</h3>
+          <div class="content-label-top">
+            <p>May</p>
+          </div>
           <p><strong>Top Artist:</strong> Def Leppard</p>
           <p><strong>Top Album:</strong> X, Yeah! & Songs From The Sparkle Lounge: Rarities From The Vault (2021) <small>Def Leppard</small></p>
           <p><strong>Top Song:</strong> 500 Miles <small>Peter, Paul & Mary</small></p>
@@ -126,7 +149,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>3,406</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>June</h3>
+          <div class="content-label-top">
+            <p>June</p>
+          </div>
           <p><strong>Top Artist:</strong> Nina Simone</p>
           <p><strong>Top Album:</strong> Westlife - Greatest Hits (2011) <small>Westlife</small></p>
           <p><strong>Top Song:</strong> To Love Somebody <small>Nina Simone</small></p>
@@ -134,7 +159,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>2,831</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>July</h3>
+          <div class="content-label-top">
+            <p>July</p>
+          </div>
           <p><strong>Top Artist:</strong> Rush</p>
           <p><strong>Top Album:</strong> The Last Waltz (Deluxe Edition) (1978) <small>The Band</small></p>
           <p><strong>Top Song:</strong> Twist and Shout <small>The Beatles</small></p>
@@ -142,7 +169,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>2,046</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>August</h3>
+          <div class="content-label-top">
+            <p>August</p>
+          </div>
           <p><strong>Top Artist:</strong> The Cure</p>
           <p><strong>Top Album:</strong> Quando vuoi scappare (1991–1995) <small>Gli Avvoltoi</small></p>
           <p><strong>Top Song:</strong> Modern Love <small>David Bowie</small></p>
@@ -150,7 +179,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>3,812</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>September</h3>
+          <div class="content-label-top">
+            <p>September</p>
+          </div>
           <p><strong>Top Artist:</strong> The Band</p>
           <p><strong>Top Album:</strong> Rock of Ages (Live) (1972) <small>The Band</small></p>
           <p><strong>Top Song:</strong> Same Old Scene <small>Roxy Music</small></p>
@@ -158,7 +189,9 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>3,132</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>October</h3>
+          <div class="content-label-top">
+            <p>October</p>
+          </div>
           <p><strong>Top Artist:</strong> Courtney Barnett</p>
           <p><strong>Top Album:</strong> Sometimes I Sit and Think, and Sometimes I Just Sit (2015) <small>Courtney Barnett</small></p>
           <p><strong>Top Song:</strong> Avant Gardener <small>Courtney Barnett</small></p>
@@ -166,12 +199,227 @@ const pageTitle = "Replays - Thamara Kandabada";
           <p><strong>3,601</strong> minutes</p>
         </div>
         <div class="grid-box">
-          <h3>November</h3>
+          <div class="content-label-top">
+            <p>November</p>
+          </div>
           <p><strong>Top Artist:</strong> The Rolling Stones</p>
           <p><strong>Top Album:</strong> The Rolling Thunder Revue 1976: Fort Collins, Colorado, May 23rd (2026) <small>Bob Dylan</small></p>
           <p><strong>Top Song:</strong> Yesterday <small>The Beatles</small></p>
           <hr>
           <p><strong>4,441</strong> minutes</p>
+        </div>
+      </div>
+      </details>
+      <h2 id="2025">2025</h2>
+        <div class="replay-year grid">
+          <div class="replay-year-artists">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bob_Dylan_1978.jpg" alt="Dylan, onstage and with eyes closed, plays a chord on an electric guitar.">
+          <div class="content-label-top-alt">
+            <p>Top Artists</p>
+          </div>
+                  <ol class="replay-list">
+                    <li>Bob Dylan</li>
+                    <li>The Rolling Stones</li>
+                    <li>David Bowie</li>
+                    <li>Neil Young</li>
+                    <li>The Band</li>
+                    <li>The Beatles</li>
+                    <li>Led Zeppelin</li>
+                    <li>Pink Floyd</li>
+                    <li>The Who</li>
+                    <li>The Byrds</li>
+                  </ol>
+          </div>
+          <div class="replay-year-albums">
+              <img src="https://upload.wikimedia.org/wikipedia/en/a/aa/LastWaltzCover.jpg" alt="Cover of The Band's 1978 album, The Last Waltz.">
+
+          <div class="content-label-top-alt">
+            <p>Top Albums</p>
+          </div>
+                  <ol class="replay-list">
+                    <li>The Last Waltz (1978) <small>The Band</small></li>
+                    <li>Blood on the Tracks (1975) <small>Bob Dylan</small></li>
+                    <li>Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></li>
+                    <li>Blonde on Blonde (1966) <small>Bob Dylan</small></li>
+                    <li>The Rocky Horror Picture Show: Absolute Treasures (The Complete Soundtrack from the Original Movie) (1975)</li>
+                    <li>Girl from the North Country Original London Cast Recording (2017)</li>
+                    <li>Space Oddity (1969) <small>David Bowie</small></li>
+                    <li>Look At The Moon! (Live Phoenix Festival 97) (2021) <small>David Bowie</small></li>
+                    <li>The Concert for Bangladesh (1971) <small>George Harrison</small></li>
+                    <li>Before the Flood (Live) (1974) <small>Bob Dylan & The Band</small></li>
+                  </ol>
+            </div>
+        <div class="replay-year-songs">
+          <div class="replay-year-image">
+          <div class="content-label-top-alt">
+            <p>Top Songs</p>
+          </div>
+                <ol class="replay-list">
+                  <li>Yesterday <small>The Beatles</small></li>
+                  <li>A Hard Day's Night <small>The Beatles</small></li>
+                  <li>Twist and Shout <small>The Beatles</small></li>
+                  <li>Help! <small>The Beatles</small></li>
+                  <li>In My Life <small>The Beatles</small></li>
+                  <li>I Want to Hold Your Hand <small>The Beatles</small></li>
+                  <li>You Can't Always Get What You Want <small>The Rolling Stones</small></li>
+                  <li>Harvest Moon <small>Neil Young</small></li>
+                  <li>Wild Horses <small>The Rolling Stones</small></li>
+                  <li>Paint It, Black <small>The Rolling Stones</small></li>
+                </ol>
+                    <a class="button" href="https://music.apple.com/gb/playlist/replay-2025/pl.rp-XW3WhkOBye0" target="_blank"><i class="bi bi-music-note-beamed"></i> Playlist <i class="bi bi-chevron-right"></i></a>
+          </div>
+      </div>
+      <div class="sub-grid">
+        <div class="replay-year-genres">
+          <div class="content-label-top-alt">
+            <p>Top Genres</p>
+          </div>
+          <ol class="replay-list">
+            <li>Rock</li>
+            <li>Arena Rock</li>
+            <li>Pop Rock</li>
+            <li>Psychedelic</li>
+            <li>Folk-Rock</li>
+          </ol>
+          </div>
+          <div class="grid">
+          <div class="replay-year-minutes">
+          <div class="content-label-top-alt">
+            <p>Listening Time</p>
+          </div>
+            <p><span class="minutes-count">82,826</span><br>minutes</p>
+          </div>
+          <div class="replay-year-artist-total">
+          <div class="content-label-top-alt">
+            <p>Unique Artists</p>
+          </div>
+            <p><span class="artists-count">2,712</span><br>artists</p>
+            </div>
+          </div>
+      </div>
+      </div>
+    <details>
+      <summary>Monthly Breakdown <span class="plus-sign">[+]</span><span class="minus-sign">[-]</span></summary>
+      <div class="replay-months three-column-grid">
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>January</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> Cat Power Sings Dylan: The 1966 Royal Albert Hall Concert (2023) <small>Cat Power</small></p>
+          <p><strong>Top Song:</strong> Wish You Were Here <small>Pink Floyd</small></p>
+          <hr>
+          <p><strong>4,287</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>February</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> Goodbye and Hello (1967) <small>Tim Buckley</small></p>
+          <p><strong>Top Song:</strong> Oh, Sister <small>Bob Dylan</small></p>
+          <hr>
+          <p><strong>4,057</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>March</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> Carlos, Erasmo (1971) <small>Erasmo Carlos</small></p>
+          <p><strong>Top Song:</strong> It's All Over Now, Baby Blue <small>Bob Dylan</small></p>
+          <hr>
+          <p><strong>7,974</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>April</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> The Concert for Bangladesh (1971) <small>George Harrison</small></p>
+          <p><strong>Top Song:</strong> Yesterday <small>The Beatles</small></p>
+          <hr>
+          <p><strong>9,140</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>May</p>
+          </div>
+          <p><strong>Top Artist:</strong> David Bowie</p>
+          <p><strong>Top Album:</strong> Blonde on Blonde (1966) <small>Bob Dylan</small></p>
+          <p><strong>Top Song:</strong> A Hard Day's Night <small>The Beatles</small></p>
+          <hr>
+          <p><strong>9,997</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>June</p>
+          </div>
+          <p><strong>Top Artist:</strong> David Bowie</p>
+          <p><strong>Top Album:</strong> Blood on the Tracks (1975) <small>Bob Dylan</small></p>
+          <p><strong>Top Song:</strong> You Can't Always Get What You Want <small>The Rolling Stones</small></p>
+          <hr>
+          <p><strong>9,776</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>July</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> The Last Waltz (Deluxe Edition) (1978) <small>The Band</small></p>
+          <p><strong>Top Song:</strong> Idiot Wind <small>Bob Dylan</small></p>
+          <hr>
+          <p><strong>6,972</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>August</p>
+          </div>
+          <p><strong>Top Artist:</strong> The Rolling Stones</p>
+          <p><strong>Top Album:</strong> Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></p>
+          <p><strong>Top Song:</strong> New Dawn Fades <small>Joy Division</small></p>
+          <hr>
+          <p><strong>6,718</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>September</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> The Last Waltz (Deluxe Edition) (1978) <small>The Band</small></p>
+          <p><strong>Top Song:</strong> Farewell Transmission <small>Songs: Ohia</small></p>
+          <hr>
+          <p><strong>8,972</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>October</p>
+          </div>
+          <p><strong>Top Artist:</strong> Larkin Poe</p>
+          <p><strong>Top Album:</strong> Blood on the Tracks (1975) <small>Bob Dylan</small></p>
+          <p><strong>Top Song:</strong> Yesterday <small>The Beatles</small></p>
+          <hr>
+          <p><strong>9,599</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>November</p>
+          </div>
+          <p><strong>Top Artist:</strong> Bob Dylan</p>
+          <p><strong>Top Album:</strong> Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></p>
+          <p><strong>Top Song:</strong> A Hard Day's Night <small>The Beatles</small></p>
+          <hr>
+          <p><strong>3,774</strong> minutes</p>
+        </div>
+        <div class="grid-box">
+          <div class="content-label-top">
+            <p>December</p>
+          </div>
+          <p><strong>Top Artist:</strong> Al Kooper</p>
+          <p><strong>Top Album:</strong> Super Session (1968) <small>Mike Bloomfield, Al Kooper & Stephen Stills</small></p>
+          <p><strong>Top Song:</strong> Stop <small>Mike Bloomfield & Al Kooper</small></p>
+          <hr>
+          <p><strong>1,554</strong> minutes</p>
         </div>
       </div>
       </details>

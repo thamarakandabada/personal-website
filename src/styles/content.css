@@ -85,6 +85,25 @@
     transition: var(--standard-transition);
 }
 
+.content-label-top-alt {
+    margin: calc(var(--standard-gap) * -1.5) 0 0 calc(var(--standard-gap) * -1);
+    padding: var(--button-padding);
+    border: var(--border-alt);
+    border-radius: var(--border-radius);
+    background-color: var(--bg-secondary);
+    width: fit-content;
+    transition: var(--standard-transition);
+    box-shadow: var(--standard-box-shadow);   
+}
+
+.content-label-top-alt > p {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-medium);
+    padding: 0;
+    margin: 0;
+    transition: var(--standard-transition);
+}
+
 .content-label-top + h3, .content-label-top + h4 {
     margin: var(--standard-gap) 0;
 }

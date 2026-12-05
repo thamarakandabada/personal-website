@@ -149,7 +149,7 @@ a:hover {
     text-decoration: none;
 }
 
-button {
+button, .button {
     background-color: var(--bg-tertiary);
     border: var(--border-muted);
     border-radius: var(--border-radius);
@@ -162,11 +162,11 @@ button {
     box-shadow: var(--standard-box-shadow);
 }
 
-button > a, button > a:hover {
+button > a, button > a:hover, .button {
     text-decoration: none;
 }
 
-button:hover {
+button:hover, .button:hover {
     border: 1px solid var(--accent);
     box-shadow: 4px 4px var(--alt-accent);
     transform: var(--img-transform);

@@ -72,19 +72,12 @@
 
 /* Replays page */
 
-.replay-year > .replay-year-artists, .replay-year > .replay-year-albums {
-    margin: calc(var(--standard-gap) * 2) 0 0;
-}
-
 .replay-year-artists, .replay-year-albums, .replay-year-songs, .replay-year-genres, .replay-year-minutes, .replay-year-artist-total {
     border: var(--border-alt);
     background-color: var(--alt-accent-muted);
     border-radius: var(--border-radius);
     padding: var(--text-box-padding);
     box-shadow: var(--standard-box-shadow);
-    h3 {
-        margin: 0;
-    }
 }
 
 .replay-year ol {
@@ -103,12 +96,13 @@
     background-color: var(--alt-accent);
 }
 
-.replay-year img {
+.replay-year-artists img, .replay-year-albums img {
     border: var(--border-alt);
     aspect-ratio: 1/1;
     object-fit: cover;
-    margin: calc(var(--standard-gap) * -3 ) 0 var(--standard-gap) 0;
-    max-width: calc(var(--standard-gap) * 10);
+    margin: calc(var(--standard-gap) * -1.5 ) 0 var(--standard-gap) var(--standard-gap);
+    max-width: calc(var(--standard-gap) * 9);
+    float: right;
 }
 
 .minutes-count, .artists-count {
@@ -119,4 +113,9 @@
 
 details > .three-column-grid {
     margin: var(--standard-gap) 0 0;
+}
+
+.replay-year-songs .button {
+    float: right;
+    margin: var(--standard-gap) 0 calc(var(--standard-gap) * -1.5) 0;
 }
