@@ -33,8 +33,8 @@ const isoDate = frontmatter.pubDate
       <div class="post-meta">
 	    <p><span class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time></span> — <span class="post-category">in {frontmatter.sections?.map((section: string, index: number) => (<><a class="p-category" href={`/notebook/sections/${String(section).toLowerCase().replace(/\s+/g, '-')}/`}>{section}</a></>))}</span></p>
       <h1 class="p-name">{frontmatter.title}</h1>
-	      <h3 class="p-summary">{frontmatter.description}</h3>
-        <h4>by <span class="p-author h-card">{frontmatter.author}<data class="u-url" value="https://thamara.co.uk/"></data></span></h4>
+	      <p class="p-summary subheading">{frontmatter.description}</p>
+        <p hidden>by <span class="p-author h-card">{frontmatter.author}<data class="u-url" value="https://thamara.co.uk/"></data></span></p>
       </div>
       </div>
     <div class="e-content">

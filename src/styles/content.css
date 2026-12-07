@@ -54,6 +54,15 @@
     box-shadow: none;
 }
 
+.timeline-entry h3 + .p-summary {
+    font-family: var(--font-family-body-italic);
+    color: var(--text-secondary);
+}
+
+.timeline-entry h3, .timeline-entry h4 {
+    margin: 0;
+}
+
 .content-label {
     margin: calc(var(--standard-gap) * -1) 0 0 var(--standard-gap);
     padding: var(--button-padding);
@@ -115,7 +124,8 @@
 
 .pubdate, .post-category {
     font-size: var(--font-size-small);
-    color: var(--text-secondary)
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-black);
 }
 
 .content-nav {
@@ -166,19 +176,30 @@
 .post-header {  
     background-color: var(--bg-secondary);
     text-align: center;
-    margin: calc(var(--standard-gap) * -3) -50vw;
-    padding: calc(var(--standard-gap) * 3) 0 calc(var(--standard-gap) * 8);
+    margin: calc(var(--standard-gap) * -3) calc(50% - 50vw);
+    padding: calc(var(--standard-gap) * 3) calc(50% - 50vw) calc(var(--standard-gap) * 8);
 }
 
 .post-header-no-img {  
     background-color: var(--bg-secondary);
     text-align: center;
-    margin: calc(var(--standard-gap) * -3) -50vw calc(var(--standard-gap) * 3);
-    padding: calc(var(--standard-gap) * 3) 0 calc(var(--standard-gap) * 4);
+    margin: calc(var(--standard-gap) * -3) calc(50% - 50vw) calc(var(--standard-gap) * 2);
+    padding: calc(var(--standard-gap) * 3) calc(50% - 50vw) calc(var(--standard-gap) * 4);
+}
+
+.post-header-no-img h1, .post-header h1 {
+    margin: 0;
+}
+
+.subheading {
+    color: var(--text-secondary);
+    font-family: var(--font-family-heading-italic);
+    font-size: var(--font-size-h2);
+    margin: 0;
 }
 
 .post-meta {
-    margin: 0 50vw;
+    margin: 0;
 }
 
 .post-image {
