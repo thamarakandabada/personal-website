@@ -2,7 +2,7 @@
 imageUrl: ''
 imageAlt: ''
 label: 'Music'
-title: 'Smashing Pumpkins'
+title: 'The Smashing Pumpkins'
 support: ''
 description: ''
 venue: 'Ormeau Park'
