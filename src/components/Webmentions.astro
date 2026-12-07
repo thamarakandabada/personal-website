@@ -12,14 +12,31 @@ const { targetUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://thamara.c
 
 const MAX_LENGTH = 200;
 
+// The date the author gave, or failing that the date webmention.io received it
+const publishedOn = (m: Mention): Date | null => {
+  for (const value of [m.published, m['wm-received']]) {
+    const date = new Date(value);
+    if (value && !Number.isNaN(date.getTime())) return date;
+  }
+  return null;
+};
+
+// Newest first, by the date shown on the page. If two share a date (one with no time of day,
+// say), the one webmention.io received later comes first, then the one with the higher id.
+const newestFirst = (a: Mention, b: Mention): number =>
+  (publishedOn(b)?.getTime() ?? 0) - (publishedOn(a)?.getTime() ?? 0) ||
+  (Date.parse(b['wm-received']) || 0) - (Date.parse(a['wm-received']) || 0) ||
+  (b['wm-id'] ?? 0) - (a['wm-id'] ?? 0);
+
 // 1. Fetch all mentions instantly from the local cache
 const allMentions: Mention[] = await getDomainWebmentions();
 
 // 2. Filter them locally to match this specific page. normalizeTarget() ignores
 //    http/https, "www.", queries, #fragments, trailing slashes and old redirected URLs.
+//    Then put them newest first (filter() makes a copy, so the shared cache keeps its order).
 const target = normalizeTarget(targetUrl);
 const mentions = target
-  ? allMentions.filter((m) => normalizeTarget(m['wm-target']) === target)
+  ? allMentions.filter((m) => normalizeTarget(m['wm-target']) === target).sort(newestFirst)
   : [];
 
 const ofType = (...types: string[]) => mentions.filter((m) => types.includes(m['wm-property']));
@@ -45,15 +62,6 @@ const excerpt = (m: Mention): string => {
   return characters.length > MAX_LENGTH
     ? characters.slice(0, MAX_LENGTH).join('').trim() + '…'
     : text;
-};
-
-// The date the author gave, or failing that the date webmention.io received it
-const publishedOn = (m: Mention): Date | null => {
-  for (const value of [m.published, m['wm-received']]) {
-    const date = new Date(value);
-    if (value && !Number.isNaN(date.getTime())) return date;
-  }
-  return null;
 };
 ---
 
