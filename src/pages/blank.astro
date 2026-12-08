@@ -1,1 +1,27 @@
-<p>This page intentionally left blank.</p>
+---
+import "../styles/index.css";
+import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from "@vercel/speed-insights/astro";
+import { ClientRouter } from "astro:transitions";
+
+const year = new Date().getFullYear()
+---
+
+<!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <title>Blank - Thamara Kandabada</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" type="image/svg+xml" href="/tk.png" />
+      <link rel="sitemap" href="/sitemap-index.xml" />
+      <ClientRouter />
+      <Analytics/>
+      <SpeedInsights/>
+    </head>
+    <body>
+      <section class="page-content">
+        <p>This page intentionally left blank.</p>
+      </section>
+    </body>
+</html>
