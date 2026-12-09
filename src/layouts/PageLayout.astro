@@ -9,7 +9,6 @@ import pleinWoff2 from "../fonts/Plein-Variable.woff2?url";
 import erodeWoff2 from "../fonts/Erode-Variable.woff2?url";
 import "bootstrap-icons/font/bootstrap-icons.min.css";
 import biWoff2 from "bootstrap-icons/font/fonts/bootstrap-icons.woff2?url";
-import Snowfall from "astro-snowfall";
 
 interface Props {
     title: string;
@@ -68,20 +67,11 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://thamara.
       <Analytics/>
       <SpeedInsights/>
     </head>
-    <body class="bg-black text-white">
-    <!-- Non-interfering fixed background -->
-    <div style="position:fixed; inset:0; z-0; pointer-events:none">
-      <Snowfall 
-        color="#ffffff"
-        snowflakeCount={60}
-        speed={[0.5, 2.0]}
-        wind={[-0.3, 0.6]}
-      />
-    </div>
+    <body>
 
       <Navigation />
 
-      <section class="page-content relative z-10">
+      <section class="page-content">
         
         <slot />
       </section>   
