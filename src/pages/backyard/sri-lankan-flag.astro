@@ -1,0 +1,120 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import WIP from '../../components/WIP.astro'
+
+const pageTitle = "CSS Sri Lankan Flag - Backyard - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+  <h1>CSS Sri Lankan Flag</h1>
+    <p>This is an attempt to create the Sri Lankan flag in CSS. The flag will not scale down to mobile screens as absolute pixel values are used. Please view on desktop.</p>
+    <WIP />
+      <section class="flag">
+        <div class="border">
+              <div class="box-one"></div>
+              <div class="box-two"></div>
+              <div class="box-three"></div>
+          <div class="box-four">
+            <div class="bo-leaves">
+            <div class="bo-leaves-top">
+                <div class="leaf-tl"></div>
+                <div class="leaf-tr"></div>
+            </div>
+            <div class="bo-leaves-bottom">
+                <div class="leaf-bl"></div>
+                <div class="leaf-br"></div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+</PageLayout>
+
+<style>
+
+    :root{
+        --red: rgb(148, 30, 50);
+        --saffron: rgb(223, 117, 0);
+        --teal: rgb(0, 95, 75);
+        --yellow: rgb(247, 183, 24);
+    }
+
+    .flag {
+        width: 1024px;
+        height: 512px;
+        margin: 2rem 0 4rem;
+    }
+
+    .border {
+        border: var(--yellow) solid 45px;
+        width: 934px;
+        height: 422px;
+        display: flex;
+    }
+
+    .box-one {
+       background-color: var(--teal);
+       width: 130px;
+    }
+
+    .box-two {
+       background-color: var(--saffron);
+       width: 130px;
+    }
+
+    .box-three {
+        background-color: var(--yellow);
+        width: 45px;
+    }
+
+    .box-four {
+        background-color: var(--red);
+        width: 629px;
+    }
+
+    .leaf-tl, .leaf-tr, .leaf-br, .leaf-bl {
+        background-color: var(--yellow);
+        width: 40px;
+        height: 40px;
+        border-radius: 100% 100% 0;
+        box-shadow:
+          1.5px 1.5px black,
+          -1.5px -1.5px black;
+    }
+
+        .leaf-tl:before {
+            content: "";
+            display: inline-block;
+            vertical-align: middle;
+            width: 10px;
+            height: 10px;
+            margin: -12.5px 0 0 2.5px;
+            background-color: var(--yellow);
+        }
+
+    .leaf-tr {
+        transform: rotate(90deg);
+    }
+
+    .leaf-br {
+        transform: rotate(180deg);
+    }
+
+    .leaf-bl {
+        transform: rotate(270deg);
+    }
+
+    .bo-leaves {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+    }
+
+    .bo-leaves-top, .bo-leaves-bottom {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+</style>
