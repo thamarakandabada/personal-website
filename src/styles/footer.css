@@ -74,7 +74,7 @@
     justify-content: center;
 }
 
-.footer-buttons img {
+.footer-buttons img, .footer-buttons svg {
     transition: var(--standard-transition);
     filter: blur(0.025rem) grayscale(100%);
     opacity: 0.75;
@@ -82,7 +82,7 @@
     box-shadow: var(--standard-box-shadow);
 }
 
-.footer-buttons img:hover {
+.footer-buttons img:hover, .footer-buttons svg:hover {
     transform: var(--img-transform);
     filter: none;
     opacity: 1;
