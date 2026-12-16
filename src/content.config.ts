@@ -25,7 +25,7 @@ const notebook = defineCollection({
 });
 
 const debas = defineCollection({
-    loader: glob({ pattern: '**/[^_]*.md', base: "./src/projects/debas" }),
+    loader: glob({ pattern: '**/[^_]*.md', base: "./src/content/projects/debas" }),
     schema: ({ image }) => z.object({
       title: z.string(),
       pubDate: z.date(),
@@ -69,7 +69,7 @@ const desk = defineCollection({
 });
 
 const podcast = defineCollection({
-    loader: glob({ pattern: '**/[^_]*.md', base: "./src/projects/podcast" }),
+    loader: glob({ pattern: '**/[^_]*.md', base: "./src/content/projects/podcast" }),
     schema: ({ image }) => z.object({
       title: z.string(),
       pubDate: z.date(),

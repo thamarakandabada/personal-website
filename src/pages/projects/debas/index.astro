@@ -1,8 +1,8 @@
 ---
-import PageLayout from '../../layouts/PageLayout.astro';
+import PageLayout from '../../../layouts/PageLayout.astro';
 import { Code } from 'astro:components';
 import { getCollection } from "astro:content";
-import DebasPost from '../../components/DebasPost.astro';
+import DebasPost from '../../../components/DebasPost.astro';
 
 const pageTitle = "Debas Archives - Thamara Kandabada";
 const allPosts = await getCollection("debas");
