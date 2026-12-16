@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node src/scripts/og-generation.js",
     "preview": "astro preview",
     "astro": "astro",
     "prune-vercel": "npx vercel rm personal-website --safe --yes"
@@ -24,6 +24,7 @@
     "bootstrap-icons": "^1.13.2",
     "markdown-it": "^15.0.0",
     "mdast-util-to-string": "^4.0.0",
+    "puppeteer": "^26.2.0",
     "sanitize-html": "^2.17.7"
   },
   "devDependencies": {
