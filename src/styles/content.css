@@ -213,6 +213,7 @@
     background-color: var(--bg-tertiary);
     transition: var(--standard-transition);
     margin: calc(var(--standard-gap) * 2) 0 0 0;
+    box-shadow: var(--standard-box-shadow);
 }
 
 #post-footer-list li span {

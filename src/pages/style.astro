@@ -9,6 +9,7 @@ const pageTitle = "Style - Thamara Kandabada";
 <PageLayout title={pageTitle}>
   <h1>Style</h1>
     <p>On this page you can see how different elements are styled on this website. I have not used any pre-packaged themes; all CSS was handwritten from the ground up.</p>
+    <p>I found <a href="https://jaredwhite.com/" target="_blank">Jared White</a>'s <a href="https://www.spicyweb.dev/css-nouveau/" target="_blank">CSS Nouveau</a> principles useful in organising my CSS files.</p>
     <p>While this website is designed to be fully responsive using media queries, it is best viewed on desktop.</p>
     <h2 id="colour-palette">Colour palette</h2>
       <p>I have opted for a simple colour palette that skews dark, without giving the site a stark contrast. There is currently no light mode.</p>
@@ -45,92 +46,111 @@ const pageTitle = "Style - Thamara Kandabada";
           </div>
         </div>
     <h2 id="typography">Typography</h2>
-      <p>This site uses three typefaces from <a href="https://www.indiantypefoundry.com/" target="_blank">Indian Type Foundry</a>.</p>
+      <p>This site uses three typefaces from the <a href="https://www.indiantypefoundry.com/" target="_blank">Indian Type Foundry</a>.</p>
         <ul>
           <li><a href="https://www.fontshare.com/fonts/erode" target="_blank">Erode</a> is used for headings.</li>
           <li><a href="https://www.fontshare.com/fonts/plein" target="_blank">Plein</a> is used for body text.</li>
           <li><a href="https://www.fontshare.com/fonts/jet-brains-mono" target="_blank">JetBrains Mono</a> is used for code blocks and inline code.</li>
         </ul>
-      <p>I am self-hosting these fonts. The variable font weights are used to create variations in text appearance as necessary.</p>
+      <p>I am self-hosting these fonts. Different font weight values are used to create variations in text appearance.</p>
+      <h3>Headings</h3>
+      <div class="grid">
         <div class="grid-box">
-          <h1>Heading 1</h1>
+          <p class="h1-demo">Heading 1</p>
             <p>Level 1 headings are set in Erode and the primary text colour, and have the following properties:</p>
-            <p>Font size: <Code code={`2.8rem`} inline />, Font weight: <Code code={`500`} inline /></p>
-          <h2>Heading 2</h2>
-            <p>Level 2 headings are set in Erode and the secondary text colour, and have the following properties:</p>
-            <p>Font size: <Code code={`1.8rem`} inline />, Font weight: <Code code={`700`} inline /></p>
-            <p>They are also styled with a trailing line that extends the full remaining width of the container and is set in the border colour.</p>
-          <h3>Heading 3</h3>
-            <p>Level 3 headings are set in Erode and the primary text colour, and have the following properties:</p>
-            <p>Font size: <Code code={`1.65rem`} inline />, Font weight: <Code code={`500`} inline /></p>
-          <h4>Heading 4</h4>
-            <p>Level 4 headings are set in Erode and the secondary text colour, and have the following properties:</p>
-            <p>Font size: <Code code={`1.4rem`} inline />, Font weight: <Code code={`400`} inline /></p>
+            <p>Font size: <Code code={`2.8rem`} inline /><br>Font weight: <Code code={`600`} inline /></p>
         </div>
+        <div class="grid-box">
+          <p class="h2-demo">Heading 2</p>
+            <p>Level 2 headings are set in Erode and the secondary text colour, and have the following properties:</p>
+            <p>Font size: <Code code={`2.25rem`} inline /><br>Font weight: <Code code={`600`} inline /></p>
+            <p>They are also styled with a trailing line that extends the full remaining width of the container. This is a dotted line, set in the muted border colour.</p>
+        </div>
+        <div class="grid-box">
+          <p class="h3-demo">Heading 3</p>
+            <p>Level 3 headings are set in Erode and the primary text colour, and have the following properties:</p>
+            <p>Font size: <Code code={`1.75rem`} inline /><br>Font weight: <Code code={`600`} inline /></p>
+        </div>
+        <div class="grid-box">
+          <p class="h4-demo">Heading 4</p>
+            <p>Level 4 headings are set in Erode and the secondary text colour, and have the following properties:</p>
+            <p>Font size: <Code code={`1.5rem`} inline /><br>Font weight: <Code code={`600`} inline /></p>
+        </div>
+      </div>
+
       <p><Code code={`h5`} inline /> and <Code code={`h6`} inline /> titles are not used on this website.</p>
-      <p>Paragraph text is set in Plein at <Code code={`1.1rem`} inline />. List elements share the font size. </p>
-      <p>Inline <Code code={`a`} inline /> elements in the body are set in the secondary text colour. They are decorated with a <Code code={`1px`} inline /> thick underline set in the border colour. On hover, the font weight changes to <Code code={`700`} inline />, while the font colour and the underline colour changes to the accent colour.</p>
-      <p>Navigation links in the header and footer simply transition from the primary text colour to the accent colour on hover and do no have a background.</p>
-      <p>Some linked elements resize using the <Code code={`transform: scale()`} inline /> function on hover. The posts list in the <a href="/notebook">Notebook</a> is an example of this.</p>
-      <p>The monospace font JetBrains Mono is used for all code. It is set at <Code code={`0.9rem`} inline />.</p>
-      <p>Code blocks are also enclosed in a background block with a border radius of <Code code={`4px`} inline /> and <Code code={`1rem`} inline /> padding. Overflow on the x-axis triggers a scrollbar. Syntax highlighting is handled by the built-in <a href="https://shiki.style/" target="_blank">Shiki</a> integration. I'm using the default <em>GitHub Dark</em> theme from Shiki, and this does not currently switch to a light theme when the website theme is toggled.</p>
+      <h3>Body text and links</h3>
+      <p>Paragraph text is set in Plein at <Code code={`1.1rem`} inline />. List elements share the same font size. The standard line height is <Code code={`1.5`} inline />.</p>
+      <p>Inline <Code code={`a`} inline /> elements in the body are set in the secondary text colour. They are decorated with a <Code code={`1px`} inline /> thick underline set in the accent colour, offset by <Code code={`4px`} inline />. On hover, the underline disappears, and the font colour changes to the accent colour.</p>
+      <p>Navigation links in the header and footer simply transition from the primary text colour to the accent colour on hover. They do not have an underline.</p>
+      <h3>Code</h3>
+      <p>Code blocks and inline code snippets are set at a font size of <Code code={`0.9rem`} inline />.</p>
+      <p>Code blocks are also enclosed in a background block with a border radius of <Code code={`4px`} inline /> and <Code code={`1rem`} inline /> padding. Overflow on the x-axis triggers a scrollbar. Syntax highlighting is handled by the built-in <a href="https://shiki.style/" target="_blank">Shiki</a> integration. I'm using the default <em>GitHub Dark</em> theme from Shiki.</p>
       <p>See an example below:</p>
-        <Code lang="css" code={
-          `/*Overriding the width and height specification required by Astro's <Picture /> tag and adding a border radius*/
-            img {
-              max-width: 100%;
-              height: auto;
-              display: block;
-              border-radius: 4px;
-            }`
-          }
-        />
-      <p>Inline code snippets are enclosed in a background block with a border radius of <Code code={`4px`} inline /> and <Code code={`0.15rem 0.25rem`} inline /> padding. They also have a <Code code={`1px`} inline /> dotted border set in the accent colour. Within markdown files, this background block is set in the tertiary background colour, however, within all other pages of the website, the Shiki colour theme takes over.</p>
-      <p>Blockquotes are set in Erode and are italicised. They are <Code code={`1.5rem`} inline /> in font size and styled in the secondary text colour, with a <Code code={`1px`} inline /> left border styled in the accent colour. Blockquotes are only used for quotations rather than as a decorative element. See example below. </p>
+<Code lang="css" code={
+`/*Overriding the width and height specification required by Astro's <Picture /> tag and adding a border radius*/
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--border-radius);
+    box-shadow: var(--standard-box-shadow);
+    transition: var(--standard-transition);
+    background-color: color-mix(in srgb, var(--bg-secondary) 50%, var(--bg-primary) 50%);
+}`
+}
+/>
+      <p>Inline code snippets are enclosed in a background block set in the tertiary background colour. These blocks have a border radius of <Code code={`4px`} inline /> and <Code code={`0.15rem 0.25rem`} inline /> padding. They also have a <Code code={`1px`} inline /> border set in the alternate accent colour.</p>
+      <h3>Quotes</h3>
+      <p>Blockquotes are set in Erode and are italicised. They are <Code code={`1.5rem`} inline /> in font size and styled in the secondary text colour, with a <Code code={`1px`} inline /> thick left border styled in the accent colour. The font weight is <Code code={`500`} inline />. The background is a linear gradient at 90 degrees, with the muted alternate accent colour blending into the primary background colour.</p>
+      <p>Blockquotes are only used for quotations rather than as a decorative element.</p>
+      <p>See an example below:</p>
         <blockquote>
           Arise, arise, Riders of Théoden!<br>Fell deeds awake: fire and slaughter!<br>Spear shall be shaken, shield be splintered,<br>a sword-day, a red day, ere the sun rises!<br>Ride now, ride now! Ride to Gondor!
         </blockquote>
-      <p>Unordered lists use the default <Code code={`disc`} inline /> style and ordered lists use the default <Code code={`decimal`} inline /> style. Font colours are inherited from the parent. This is illustrated below.</p>
-        <div class="grid-box grid">
-          <div>
-            <h3>Meals of the day</h3>
-              <ol>
-                <li>Breakfast</li>
-                <li>Second breakfast</li>
-                <li>Elevenses</li>
-                <li>Luncheon</li>
-                <li>Afternoon Tea</li>
-                <li>Dinner</li>
-                <li>Supper</li>
-              </ol>
+      <h3>Lists</h3>
+      <p>Unordered lists use the default <Code code={`disc`} inline /> style, and ordered lists use the default <Code code={`decimal`} inline /> style. Font colours are inherited from the parent. This is illustrated below.</p>
+      <div class="grid">
+        <div class="grid-box">
+          <h4>Meals of the day</h4>
+            <ol>
+              <li>Breakfast</li>
+              <li>Second breakfast</li>
+              <li>Elevenses</li>
+              <li>Luncheon</li>
+              <li>Afternoon tea</li>
+              <li>Dinner</li>
+              <li>Supper</li>
+            </ol>
           </div>
-          <div>
-            <h3>Ways to prepare taters</h3>
-              <ul>
-                <li>Boil 'em</li>
-                <li>Mash 'em</li>
-                <li>Stick 'em in a stew</li>
+        <div class="grid-box">
+          <h4>Ways to prepare taters</h4>
+            <ul>
+              <li>Boil 'em</li>
+              <li>Mash 'em</li>
+              <li>Stick 'em in a stew</li>
               </ul>
-          </div>
         </div>
-      <p>All text, except blog post titles, is left-aligned. Blog post titles are centre-aligned with a background set in the secondary background colour, on which the hero image (if available) overlaps with a <Code code={`-120px`} inline /> vertical spacing. See an example <a href="/notebook/2026/08/life-in-objects">here</a>.</p>
+      </div>
+      <h3>Posts</h3>
+      <p>All text, except blog post titles and image captions, is left-aligned. Blog post titles are centre-aligned with a background set in the secondary background colour, on which the hero image (if available) overlaps with a <Code code={`-5rem`} inline /> vertical margin. See an example <a href="/notebook/2026/08/life-in-objects">here</a>.</p>
     <h2 id="images">Images</h2>
-      <p>All images are served in AVIF with fallback to WebP, feature a <Code code={`4px`} inline /> border radius, and include alt text. Captions, when used, are right-aligned and italicised. They are set in a font size of <Code code={`1rem`} inline /> and in the secondary text colour.</p>
-      <p>All images have a subtle shadow, set to the values <Code code={`rgba(0, 0, 0, 0.35) 0px 5px 15px`} inline />.</p>
-      <p>See example below.</p>
+      <p>All images are served in AVIF with a fallback to WebP, feature a <Code code={`4px`} inline /> border radius, and include alt text. Captions, when used, are right-aligned and italicised. They are set in Erode, at a font size of <Code code={`1.1rem`} inline />, and in the secondary text colour.</p>
+      <p>Images have a box shadow, set to the values <Code code={`4px 4px var(--bg-secondary)`} inline />.</p>
+      <p>See an example below:</p>
         <figure>
           <Picture
             src={balrogImage}
-            alt="A colourful and stylised drawing of a Balrog, engulfed in flames and wielding a large axe, riding a dragon"
+            alt="A colourful and stylised drawing of a Balrog, engulfed in flames and wielding a large axe, riding a dragon."
             formats={['avif', 'webp']}
           />
           <figcaption>
-            Gothmog, Lord of the Balrogs, riding a dragon. <a href="https://commons.wikimedia.org/wiki/File:GOTHMOG-1_(detail).jpg" target="_blank">Tttom</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank">CC BY-SA 3.0</a>, via Wikimedia Commons
+            Gothmog, Lord of the Balrogs, riding a dragon. <a href="https://commons.wikimedia.org/wiki/File:GOTHMOG-1_(detail).jpg" target="_blank">Tttom</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank">CC BY-SA 3.0</a>, via Wikimedia Commons.
           </figcaption>
         </figure>
-      <p>Linked images, like the 88x31 buttons in the footer, move up by <Code code={`4px`} inline /> on hover using the <Code code={`translateY()`} inline /> function.</p>
+      <p>Linked images, like the 88x31 buttons in the footer, move up by <Code code={`4px`} inline /> on hover using the <Code code={`translateY()`} inline /> function, and subtly rotate by <Code code={`1deg`} inline /> clockwise using the <Code code={`rotate()`} inline /> function.</p>
     <h2 id="tables">Tables</h2>
-      <p>Tables have a <Code code={`1px`} inline /> thick solid border set in the border colour with no border radius. The background of the header row is styled in the secondary background colour, while other rows have a transparent background. All text is left-aligned and vertically aligned to the top.</p>
+      <p>Tables have a <Code code={`1px`} inline /> thick solid border set in the muted border colour with no border radius. The background of the header row is set in the secondary background colour, while other rows have a transparent background. All text is left-aligned and vertically aligned to the top.</p>
       <p>See an example below:</p>
         <h3>Kings of Gondor</h3>
           <table>
@@ -155,27 +175,104 @@ const pageTitle = "Style - Thamara Kandabada";
               </tr>
             </tbody>
           </table>
-    <h2 id="other-components">Other components</h2>
-      <p>Grid elements have a <Code code={`1px`} inline /> thick solid border set in the border colour, with a <Code code={`4px`} inline /> border radius. The background is styled in the tertiary background colour. If the grid element is hyperlinked, the border transitions to the accent colour and the entire element moves up by <Code code={`4px`} inline /> on hover using the <Code code={`translateY()`} inline /> function.</p>
+    <h2 id="grids">Grids</h2>
+      <p>Grid elements have a <Code code={`1px`} inline /> thick solid border set in the muted border colour, with a <Code code={`4px`} inline /> border radius, and the same box shadow as all images.</p>
+      <p>The background is set in the tertiary background colour.</p>
+      <p>If the grid element is hyperlinked, on hover, the border transitions to the accent colour. The entire element moves up by <Code code={`4px`} inline /> using the <Code code={`translateY()`} inline /> function and subtly rotates by <Code code={`1deg`} inline /> clockwise using the <Code code={`rotate()`} inline /> function. The background changes to a linear gradient at 90 degrees, with the muted alternate accent colour resolving to the tertiary background colour.</p>
+      <p>There are three standard grids: two-column (see <a href="/notebook">Notebook</a>), three-column (see <a href="/slashpages">Slashpages</a> directory), and five-column (see <a href="/">homepage</a>). They reorganise responsively based on viewport size.</p>
         <div class="grid">
           <div class="grid-box">
             <p>This is an example of an unlinked grid element. See this in use on the <a href="/uses">Uses</a> page.</p>
           </div>
-          <div class="grid-box">
-            <a></a>
+          <div class="grid-box link-hover-demo">
             <p>This is an example of a linked grid element. See this in use on the <a href="/projects/debas">Debas Archives</a> page.</p>
-
           </div>
         </div>
-      <p><a href="https://indieweb.org/post_footer" target="_blank">Post footers</a> share the above styles (with the exception of the hover effect). On ordered lists inside post footers, numbers are styled in the accent colour. See example below.</p>
+        <h2 id="other-elements">Other elements</h2>
+        <h3>Post footers</h3>
+      <p><a href="https://indieweb.org/post_footer" target="_blank">Post footers</a> share the grid box styles. On ordered lists inside post footers, numbers are styled in the accent colour. See an example below:</p>
         <div class="post-footer">
           <p><strong>Further reading</strong> (courtesy of <a href="https://tolkiengateway.net/wiki/Reading_order" target="_blank">Tolkien Gateway</a>)</p>
             <ol id="post-footer-list">
-              <li><span><em>The Silmarillion:</em> The Silmarillion describes the beginnings of Tolkien's world.</span></li>
-              <li><span><em>The Hobbit:</em> Although directly unrelated to The Silmarillion, it is the next big story.</span></li>  
-              <li><span><em>The Lord of the Rings:</em> The conclusion of the story of The Hobbit as well as things mentioned in The Silmarillion.</span></li>  
+              <li><span><em>The Silmarillion</em>: <em>The Silmarillion</em> describes the beginnings of Tolkien's world.</span></li>
+              <li><span><em>The Hobbit</em>: Although directly unrelated to <em>The Silmarillion</em>, it is the next big story.</span></li>  
+              <li><span><em>The Lord of the Rings</em>: The conclusion of the story of <em>The Hobbit</em> as well as things mentioned in <em>The Silmarillion</em>.</span></li>  
             </ol>
         </div>
+        <h3>Callouts and infoboxes</h3>
+        <p>An alternative box design, with a border set in the alternate accent colour and a background set in the muted alternate accent colour, is sometimes used to draw attention to certain content within blog posts and pages.</p>
+        <p>One use case of this is the disclaimer automatically added to blog posts older than two years (like <a href="/notebook/2017/11/declutter">this one</a>).</p>
+        <p>See an example below:</p>
+        <div class="callout">
+          <p><strong>Important context:</strong> Gondor had no spare forces to send to Rohan during Saruman's attack on the Westfold, as it was fighting its own desperate battles defending Osgiliath and the kingdom's borders.</p>
+        </div>
+        <h3>Content labels</h3>
+        <p>Small content labels are used, generally in various feeds, to identify content categories. The text is set in Plein, with a font weight of <Code code={`500`} inline /> and a font size of <Code code={`0.9rem`} inline />.</p>
+        <p>See an example below:</p>
+        <div class="five-column-grid">
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Maia</p>
+            </div>
+            <p>Gandalf</p>
+          </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Elf</p>
+            </div>
+            <p>Legolas</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Dwarf</p>
+            </div>
+            <p>Gimli</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+
+            <div class="content-label-top">
+              <p>Man</p>
+            </div>
+            <p>Aragorn</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Man</p>
+            </div>
+            <p>Boromir</p>
+            </div>
+          <div class="grid-box compact-gridbox">            
+            <div class="content-label-top">
+              <p>Hobbit</p>
+            </div>
+            <p>Frodo</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Hobbit</p>
+            </div>
+            <p>Sam</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Hobbit</p>
+            </div>
+            <p>Merry</p>
+            </div>
+          <div class="grid-box compact-gridbox">
+            <div class="content-label-top">
+              <p>Hobbit</p>
+            </div>
+            <p>Pippin</p>
+          </div>
+          </div>
+        <h3>Details tags</h3>
+        <p>The <Code code={`<summary>`} inline /> elements of <Code code={`<details>`} inline /> tags are followed by a plus sign enclosed in square brackets to denote collapsibility. This is set in the accent colour, and, when clicked, changes to a minus sign. On hover, the summary text transitions to the accent colour.</p>
+        <p>See an example of this in the footer of this website.</p>
+        <h3>Global values</h3>
+        <p>To make the design process easier and more streamlined, I have defined several global values in my <Code code={`global.css`} inline /> file. These include the colour palette, font sizes, gap sizes, padding values, margins, borders, and transitions.</p>
     <h2 id="not-in-use">Currently not in use</h2>
-      <p>I'm currently not using accordions and definition lists within this website.</p>
+      <p>I'm currently not using definition lists within this website.</p>
+    <h2 id="stylesheet">Stylesheet</h2>
+    <p>You can view the full stylesheet on <a href="https://github.com/thamarakandabada/personal-website/tree/main/src/styles" target="_blank">my GitHub repo</a>.</p>
 </PageLayout>

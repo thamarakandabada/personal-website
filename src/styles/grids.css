@@ -46,7 +46,7 @@
     margin: 0;
 }
 
-.grid-box:has(> a):hover {
+.grid-box:has(> a):hover, .link-hover-demo:hover {
     border-color: var(--accent);
     transform: var(--img-transform);
     box-shadow: 4px 4px var(--alt-accent);
