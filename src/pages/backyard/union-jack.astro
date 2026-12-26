@@ -1,20 +1,99 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
 import WIP from '../../components/WIP.astro'
+import { Code } from 'astro:components';
 
 const pageTitle = "CSS Union Jack - Backyard - Thamara Kandabada";
 ---
 <PageLayout title={pageTitle}>
   <h1>CSS Union Jack</h1>
     <p>This is the flag of the United Kingdom of Great Britain and Northern Ireland, also known as the <a href="https://en.wikipedia.org/wiki/Union_Jack" target="_blank">Union Jack</a>, made in HTML and CSS.</p>
-    <p>This design is made to be scalable, using percentage values, and will display in the correct 3:5 aspect ratio on all screen sizes.</p>
+    <p>This design is made to be scalable, using percentage values, and will display in the correct 5:3 aspect ratio on all screen sizes.</p>
     <WIP />
       <div class="union-jack">
-        <div class="uj-top-left"></div>
-        <div class="uj-top-right"></div>
-        <div class="uj-bottom-left"></div>
-        <div class="uj-bottom-right"></div>
+        <div class="uj-top">
+          <div class="uj-top-left"></div>
+          <div class="uj-top-right"></div>
+        </div>
+        <div class="uj-horizontal"></div>
+        <div class="uj-bottom">
+          <div class="uj-bottom-left"></div>
+          <div class="uj-bottom-right"></div>
+        </div>
     </div>
+    <h2>Code</h2>
+    <h3>HTML</h3>
+<Code lang="html" code={
+`<div class="union-jack">
+  <div class="uj-top">
+    <div class="uj-top-left"></div>
+    <div class="uj-top-right"></div>
+  </div>
+  <div class="uj-horizontal"></div>
+  <div class="uj-bottom">
+    <div class="uj-bottom-left"></div>
+    <div class="uj-bottom-right"></div>
+</div>
+`}/>
+
+<h3>CSS</h3>
+<Code lang="css" code={
+`:root{
+    --blue: rgb(1, 33, 105);
+    --red: rgb(200, 16, 46);
+    --white: rgb(255, 255, 255);
+}
+
+.union-jack {
+    width: 100%;
+    aspect-ratio: 5/3;
+    margin: 2rem 0;
+    background-image: linear-gradient(90deg, var(--white) 44%, var(--red) 44% 56%, var(--white) 56%);
+}
+    
+.uj-horizontal {
+    width: 100%;
+    height: 20%;
+    background-color: var(--red);
+}
+
+.uj-top, .uj-bottom {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 40%;
+}
+
+.uj-bottom {
+    align-items: flex-end;
+}
+   
+.uj-top-left {
+    background-image: linear-gradient(30deg, var(--blue) 31.425%, var(--white) 31.425% 36.425%, var(--red) 36.425% 46.425%, var(--white) 46.425% 61.425%, var(--blue) 61.425%);
+    width: 40%;
+    height: 83.33%;
+}
+
+.uj-top-right {
+    background-image: linear-gradient(150deg, var(--blue) 38.575%, var(--white) 38.575% 43.575%, var(--red) 43.575% 53.757%, var(--white) 53.575% 68.575%, var(--blue) 68.575%);
+    width: 40%;
+    height: 83.33%;
+}
+
+.uj-bottom-left {
+    background-image: linear-gradient(150deg, var(--blue) 31.425%, var(--white) 31.425% 46.425%, var(--red) 46.425% 56.425%, var(--white) 56.425% 61.425%, var(--blue) 61.425%);
+    width: 40%;
+    height: 83.33%;
+}
+
+.uj-bottom-right {
+    background-image: linear-gradient(30deg, var(--blue) 38.575%, var(--white) 38.575% 53.575%, var(--red) 53.575% 63.575%, var(--white) 63.575% 68.575%, var(--blue) 68.575%);
+    width: 40%;
+    height: 83.33%;
+}
+`
+} />
+
 </PageLayout>
 
 <style>
@@ -28,31 +107,48 @@ const pageTitle = "CSS Union Jack - Backyard - Thamara Kandabada";
     .union-jack {
         width: 100%;
         aspect-ratio: 5/3;
-        background-color: var(--blue);
         margin: 2rem 0;
+        background-image: linear-gradient(90deg, var(--white) 44%, var(--red) 44% 56%, var(--white) 56%);
+    }
+    
+    .uj-horizontal {
+        width: 100%;
+        height: 20%;
+        background-color: var(--red);
+    }
+
+    .uj-top, .uj-bottom {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        height: 40%;
+    }
+
+    .uj-bottom {
+        align-items: flex-end;
     }
    
     .uj-top-left {
-        background-image: linear-gradient(45deg, var(--blue) 30%, var(--white) 30% 40%, var(--red) 40% 60%, var(--white) 60% 70%, var(--blue) 70% 100%);
-        width: 50%;
-        height: 50%;
+        background-image: linear-gradient(30deg, var(--blue) 31.425%, var(--white) 31.425% 36.425%, var(--red) 36.425% 46.425%, var(--white) 46.425% 61.425%, var(--blue) 61.425%);
+        width: 40%;
+        height: 83.33%;
     }
 
     .uj-top-right {
-        background-image: linear-gradient(135deg, var(--blue) 30%, var(--white) 30% 40%, var(--red) 40% 60%, var(--white) 60% 70%, var(--blue) 70% 100%);
-        width: 50%;
-        height: 50%;
+        background-image: linear-gradient(150deg, var(--blue) 38.575%, var(--white) 38.575% 43.575%, var(--red) 43.575% 53.757%, var(--white) 53.575% 68.575%, var(--blue) 68.575%);
+        width: 40%;
+        height: 83.33%;
     }
 
     .uj-bottom-left {
-        background-image: linear-gradient(135deg, var(--blue) 30%, var(--white) 30% 40%, var(--red) 40% 60%, var(--white) 60% 70%, var(--blue) 70% 100%);
-        width: 50%;
-        height: 50%;
+        background-image: linear-gradient(150deg, var(--blue) 31.425%, var(--white) 31.425% 46.425%, var(--red) 46.425% 56.425%, var(--white) 56.425% 61.425%, var(--blue) 61.425%);
+        width: 40%;
+        height: 83.33%;
     }
 
     .uj-bottom-right {
-        background-image: linear-gradient(45deg, var(--blue) 30%, var(--white) 30% 40%, var(--red) 40% 60%, var(--white) 60% 70%, var(--blue) 70% 100%);
-        width: 50%;
-        height: 50%;
+        background-image: linear-gradient(30deg, var(--blue) 38.575%, var(--white) 38.575% 53.575%, var(--red) 53.575% 63.575%, var(--white) 63.575% 68.575%, var(--blue) 68.575%);
+        width: 40%;
+        height: 83.33%;
     }
 </style>
