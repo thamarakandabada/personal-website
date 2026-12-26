@@ -1,0 +1,46 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { Code } from 'astro:components';
+
+const pageTitle = "CSS Tricolour - Backyard - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+  <h1>CSS Flag of Ireland</h1>
+    <p>This is the flag of Ireland, also known as <a href="https://en.wikipedia.org/wiki/Union_Jack" target="_blank">The Tricolour (<em>an trídhathach</em>)</a>, made in HTML and CSS.</p>
+    <p>This design is made to be scalable using percentage values, and will display in the correct 2:1 aspect ratio on all screen sizes.</p>
+      <div class="tricolour"></div>
+<h2>Code</h2>
+<h3>HTML</h3>
+<Code lang="html" code={`<div class="tricolour"></div>`}/>
+<h3>CSS</h3>
+<Code lang="css" code={`:root {
+    --green: rgb(22, 155, 98);
+    --white: rgb(255, 255, 255);
+    --orange: rgb(255, 136, 62);
+}
+
+.tricolour {
+    width: 100%;
+    aspect-ratio: 2/1;
+    margin: 2rem 0;
+    background-image: linear-gradient(90deg, var(--green) 33.3%, var(--white) 33.3% 66.6%, var(--orange) 66.6% 100%);
+}
+`}
+/>    
+</PageLayout>
+
+<style>
+
+    :root {
+        --green: rgb(22, 155, 98);
+        --white: rgb(255, 255, 255);
+        --orange: rgb(255, 136, 62);
+    }
+
+    .tricolour {
+        width: 100%;
+        aspect-ratio: 2/1;
+        margin: 2rem 0;
+        background-image: linear-gradient(90deg, var(--green) 33.33%, var(--white) 33.33% 66.66%, var(--orange) 66.66% 100%);
+    }
+</style>

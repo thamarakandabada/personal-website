@@ -1,0 +1,40 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import WIP from '../../components/WIP.astro'
+
+const pageTitle = "CSS Union Jack - Backyard - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+  <h1>CSS Union Jack</h1>
+    <p>This is the flag of the United Kingdom of Great Britain and Northern Ireland, also known as the <a href="https://en.wikipedia.org/wiki/Union_Jack" target="_blank">Union Jack</a>, made in HTML and CSS.</p>
+    <p>This design is made to be scalable, using percentage values, and will display in the correct 3:5 aspect ratio on all screen sizes.</p>
+    <WIP />
+      <div class="union-jack">
+        <div class="uj-horizontal"></div>    
+    </div>
+</PageLayout>
+
+<style>
+
+    :root{
+        --blue: rgb(1, 33, 105);
+        --red: rgb(200, 16, 46);
+        --white: rgb(255, 255, 255);
+    }
+
+    .union-jack {
+        width: 100%;
+        aspect-ratio: 5/3;
+        background-color: var(--blue);
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        margin: 2rem 0;
+    }
+
+    .uj-horizontal {
+        background-image: linear-gradient(180deg, var(--white) 25%, var(--red) 25% 75%, var(--white) 75%);
+        width: 100%;
+        height: 20%;
+    }
+</style>
