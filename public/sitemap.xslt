@@ -15,10 +15,10 @@
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <meta name="referrer" content="unsafe-url" />
       <title>Sitemap for <xsl:value-of select="$hostname"/></title>
-      <link rel="stylesheet" href="https://thamara.co.uk/sitemapstyle.css" />
+      <link rel="stylesheet" href="/sitemapstyle.css" />
     </head>
     <body>
-      <main class="container">
+      <main class="page-content">
         <h1>Sitemap for <em><xsl:value-of select="$hostname"/></em></h1>
         <p>This dynamically generated sitemap includes all pages and posts on this website in alphabetical order.</p>
         <ul>
