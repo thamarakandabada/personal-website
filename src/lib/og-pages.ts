@@ -3,7 +3,10 @@ import { getCollection } from 'astro:content';
 export interface OgCard {
   title: string;
   kicker?: string;
-  photo?: string;      // absolute path to a source image on disk
+  description?: string; // shown below the title
+  year?: string;       // shown beside the title
+  photo?: string;      // absolute path to a source image, shown in a side panel
+  backdrop?: string;   // absolute path to a source image, faded behind the text
   photoOnly?: boolean; // full-bleed photo, no text
 }
 
@@ -40,7 +43,9 @@ async function buildCards() {
   for (const { id, data } of notebook) {
     cards.set(`notebook/${id}`, {
       title: data.title || data.description,
+      description: data.title ? data.description : undefined,
       kicker: `${data.title ? 'Notebook' : 'Streamlet'} · ${formatDate(data.pubDate)}`,
+      backdrop: photoPath(data.imageUrl),
     });
     cards.set(`notebook/years/${data.pubDate.getFullYear()}`, {
       title: `Posts in ${data.pubDate.getFullYear()}`, kicker: 'Notebook',
@@ -54,7 +59,8 @@ async function buildCards() {
   // 3. Design
   for (const { id, data } of await getCollection('design')) {
     cards.set(`design/${id}`, {
-      title: data.title, kicker: ['Design', data.year].filter(Boolean).join(' · '),
+      title: data.title, kicker: 'Design',
+      year: data.year && !data.title.includes(data.year) ? data.year : undefined,
       photo: photoPath(data.imageUrl),
     });
     for (const category of data.category)
