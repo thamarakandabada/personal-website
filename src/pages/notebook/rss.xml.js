@@ -41,8 +41,20 @@ export async function GET(context) {
         return `src="${new URL(src, postUrl).href}"`;
       });
 
-      // 6. Combine and sanitize to ensure valid XML for RSS clients and Webmention.io
-      const fullContent = sanitizeHtml(`${featuredImageHtml}${descriptionHtml}${htmlBody}`, {
+      // 6. Rebuild the sections the page layouts add around the markdown body
+      const topicsHtml = post.data.topics?.length
+        ? `<p><strong>Topics:</strong> ${post.data.topics.map((topic) => {
+            const topicPath = `/notebook/topics/${topic.toLowerCase().replace(/\s+/g, '-')}/`;
+            return `<a href="${new URL(topicPath, siteUrl).href}">${topic}</a>`;
+          }).join(', ')}</p>`
+        : '';
+
+      // Keep this wording in sync with src/components/PostReference.astro
+      const referenceHtml = `<p><strong>Reference this post:</strong> When referencing this post, I prefer to be called Thamara, Thamara Kandabada, or Thamara's Notebook.</p>
+        <p><strong>Permalink:</strong> <a href="${postUrl}">${postUrl}</a></p>`;
+
+      // 7. Combine and sanitize to ensure valid XML for RSS clients and Webmention.io
+      const fullContent = sanitizeHtml(`${featuredImageHtml}${descriptionHtml}${htmlBody}<hr>${topicsHtml}${referenceHtml}`, {
         allowedTags: sanitizeHtml.defaults.allowedTags.concat([ 'img', 'figure', 'figcaption', 'hr', 'div' ]),
         allowedAttributes: {
           ...sanitizeHtml.defaults.allowedAttributes,
@@ -56,6 +68,7 @@ export async function GET(context) {
         pubDate: post.data.pubDate,
         description: post.data.description, // Keeps the snippet visible in the RSS timeline view
         link: `/notebook/${post.id}/`,      // Generates the correct Astro 5 URL
+        categories: post.data.topics,       // Exposes topics as RSS <category> metadata
         content: fullContent,               // Injects the combined HTML into the reading pane
       };
     }),
