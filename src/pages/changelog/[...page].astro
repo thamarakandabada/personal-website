@@ -1,40 +1,47 @@
 ---
-import PageLayout from '../layouts/PageLayout.astro';
+import type { GetStaticPaths } from 'astro';
+import PageLayout from '../../layouts/PageLayout.astro';
 
-let allCommits = [];
-let page = 1;
-let keepFetching = true;
+export const getStaticPaths = (async ({paginate}) => {
+  const token = import.meta.env.GITHUB_TOKEN;
 
-while (keepFetching) {
-  const response = await fetch(`https://api.github.com/repos/thamarakandabada/personal-website/commits?per_page=100&page=${page}`, {
-    headers: {
-      Authorization: `Bearer ${import.meta.env.GITHUB_TOKEN}`
+  async function getCommits(apiPage: number) {
+    const response = await fetch(
+      `https://api.github.com/repos/thamarakandabada/personal-website/commits?per_page=100&page=${apiPage}`,
+      { headers: token ? { Authorization: `Bearer ${token}` } : {} }
+    );
+    if (!response.ok) {
+      throw new Error(`GitHub API: ${response.status} ${response.statusText}`);
     }
-  });
-  
-  const data = await response.json();
-
-  if (data.length === 0) {
-    keepFetching = false;
-  } else {
-    allCommits = allCommits.concat(data);
-    page++;
+    return { commits: await response.json(), link: response.headers.get('link') ?? '' };
   }
-}
 
+  // The first response's Link header gives the page count, so the rest can load in parallel
+  const first = await getCommits(1);
+  const lastPage = Number(first.link.match(/[?&]page=(\d+)[^>]*>; rel="last"/)?.[1] ?? 1);
+  const rest = await Promise.all(
+    Array.from({ length: lastPage - 1 }, (_, i) => getCommits(i + 2))
+  );
+  const allCommits = [first, ...rest].flatMap((result) => result.commits);
+
+  return paginate(allCommits, { pageSize: 100 } );
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const pageNumbers = Array.from({length: page.lastPage}, (_, i) => i + 1);
 const pageTitle = "Changelog - Thamara Kandabada";
 ---
 <PageLayout title={pageTitle}>
   <h1>Changelog</h1>
     <p>This is a detailed changelog for this site, listing all Git commits deployed since launch.</p>
-      <div class="see-also">
+      <div class="see-also-list">
         <ul>
           <li><strong>See also:</strong></li>
           <li><a href="/credits#commit-message-conventions">Commit Message Conventions</a></li>
         </ul>
       </div>
-    <div class="changelog-container" style="margin-top: 3rem;">
-      {allCommits.map((commit) => {
+    <div class="changelog-container">
+      {page.data.map((commit: any) => {
         const date = new Date(commit.commit.author.date).toLocaleDateString('en-GB', { 
           year: 'numeric', 
           month: 'long', 
@@ -44,19 +51,35 @@ const pageTitle = "Changelog - Thamara Kandabada";
         const hash = commit.sha.substring(0, 7);
 
         return (
-          <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
-            <p style="margin: 0; color: var(--text-secondary);">
+          <div>
+            <p>
               <time datetime={commit.commit.author.date}>{date}</time>
             </p>
-            <p style="margin: 0.5rem 0;">
+            <p>
               {commit.commit.message.split('\n')[0]} 
             </p>
-            <p style="margin: 0; font-family: 'Cascadia Mono', monospace; font-size: 0.9rem;">
+            <p>
               <a href={commit.html_url} target="_blank">{hash}</a>
             </p>
           </div>
         );
       })}
     </div>
-</PageLayout>
 
+    <div class="pagination">
+      {
+        (page.lastPage > 1) && (
+        <nav aria-label="Pagination">
+          { page.url.prev && ( <button><a href={page.url.prev}>Previous Page</a></button> ) }
+          { pageNumbers.map((num) => (
+            num === page.currentPage
+            ? <span aria-current="page">{num}</span>
+            : <button><a href={num === 1 ? '/changelog/' : `/changelog/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
+          ))
+          }
+          { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
+        </nav>
+      )
+      }
+    </div>
+</PageLayout>
