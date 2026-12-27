@@ -306,3 +306,7 @@ details:open {
 .highlight {
     transition: var(--standard-transition);
 }
+
+.attribution {
+    margin: calc(var(--standard-gap) * 4) 0 0;
+}

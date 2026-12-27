@@ -2,28 +2,75 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import { Picture } from 'astro:assets';
 import mapImage from '../assets/images/404/mapImage.jpg';
+import largeMapeImage from '../assets/images/404/largeMapImage.jpg'
 
 const pageTitle = "Turn back - Thamara Kandabada";
 ---
 <PageLayout title={pageTitle}>
-  <div class="four-o-four">
-    <h1>Hic Sunt Dracones</h1>
-      <p>You have wandered too far off the map. It's not safe here. Turn back, before it's too late.</p>
-    <figure>
+  <Picture
+    src={largeMapeImage}
+    alt=""
+    aria-hidden="true"
+    class="fof-bg-image"
+  />
+    <h1 class="foftext">Hic Sunt Dracones</h1>
       <Picture
-        src={mapImage} alt="A scarce circular woodblock world map"
+        src={mapImage} alt="a drawing of two dragons facing each other, cropped from an old world map"
+        class="fofimage"
         formats={['avif', 'webp']}
       />
-      <figcaption>
-        <a href="https://commons.wikimedia.org/wiki/File:Medieval_woodblock_T-O_world_map_Altea_Gallery.jpg">AnonymousUnknown author</a>, Public domain, via Wikimedia Commons
-      </figcaption>
-    </figure>
-    <div class="see-also">
-      <ul>
-        <li><a href="/"><i class="bi bi-house-door"></i> Go back home</a></li>
-        <li><a href="/hello"><i class="bi bi-fire"></i> Light a beacon</a></li>
-        <li><a href="/notebook"><i class="bi bi-book"></i> Read the scrolls</a></li>
-      </ul>
+      <p class="foftext">You have wandered too far off the map. It's not safe here. Turn back, before it's too late.</p>
+    <div class="three-column-grid">
+      <div class="grid-box fof-gridbox compact-gridbox">
+        <a href="/">
+        <p class="highlight"><i class="bi bi-house-door"></i></p>
+        <p>Go back home</p>
+        </a>
+      </div>
+      <div class="grid-box fof-gridbox compact-gridbox">
+        <a href="/hello">
+        <p class="highlight"><i class="bi bi-fire"></i></p>
+        <p>Light a beacon</p>
+        </a>
+      </div>
+      <div class="grid-box fof-gridbox compact-gridbox">
+        <a href="/notebook">
+        <p class="highlight"><i class="bi bi-book"></i></p>
+        <p>Read the scrolls</p>
+        </a>
+      </div>
+    </div>
+<h2 class="foftext foftext-h2">Explore more pages</h2>
+  <div class="five-column-grid foftext">
+    <div class="grid-box compact-gridbox">
+      <a href="/now">
+        <p><strong><span class="highlight">/</span>Now</strong></p>
+        <p><small>What I'm up to</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/uses">
+        <p><strong><span class="highlight">/</span>Uses</strong></p>
+        <p><small>What I'm using</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/gigs">
+        <p><strong><span class="highlight">/</span>Gigs</strong></p>
+        <p><small>Gigs I've been to</small></p>
+      </a>
+    </div>
+    <div class="grid-box compact-gridbox">
+      <a href="/blogroll">
+        <p><strong><span class="highlight">/</span>Blogroll</strong></p>
+        <p><small>Blogs I enjoy</small></p>
+      </a>
+    </div>
+    <div class="grid-box">
+      <a href="/slashpages">
+        <p><strong>All pages <span class="highlight"><i class="bi bi-chevron-right"></i></span></strong></p>
+      </a>
     </div>
   </div>
+  <p class="foftext attribution"><strong>Attribution:</strong> Psalter World Map, c.1265, <a href="https://commons.wikimedia.org/wiki/File:Psalter_World_Map,_c.1265.jpg">see page for author</a>, Public domain, via Wikimedia Commons</p>
 </PageLayout>

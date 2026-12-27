@@ -6,6 +6,7 @@
     padding: calc(var(--standard-gap) * 2);
     margin: calc(var(--standard-gap) * 3) 0 0 0;
     border-top: 1px solid var(--border-color);
+    background-color: var(--bg-primary);
 }
 
 .footer-text {

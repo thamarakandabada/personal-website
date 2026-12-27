@@ -65,6 +65,10 @@
     button {
         font-size: var(--font-size-small);
     }
+    
+    .fof-bg-image {
+        top: 7.5rem;
+    }
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */
