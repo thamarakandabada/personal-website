@@ -63,6 +63,11 @@
     .fof-bg-image {
         top: 7.5rem;
     }
+
+    .site-title, .site-tagline {
+        display: flex;
+        align-items: baseline;
+    }
 }
 
 /* Small devices (portrait tablets and large phones, 600px and up) */
