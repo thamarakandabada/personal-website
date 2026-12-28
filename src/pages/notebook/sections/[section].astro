@@ -25,6 +25,7 @@ const { posts, displaySection } = Astro.props;
 ---
 <PageLayout title={`Section: ${displaySection} - Thamara Kandabada`}>
   <h1>Section: <em>{displaySection}</em></h1>
+  <h2 class="visually-hidden">Posts</h2>
   <div class="grid">
   {posts.map((post) => <BlogPost pubDate={post.data.pubDate} url={`/notebook/${post.id}/`} title={post.data.title} description={post.data.description} sections={post.data.sections} />)}
   </div>

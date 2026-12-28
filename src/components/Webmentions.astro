@@ -67,7 +67,7 @@ const excerpt = (m: Mention): string => {
 
 {(reactions.length > 0 || replies.length > 0) && (
   <section class="webmentions" aria-labelledby="webmentions-title">
-    <h3 id="webmentions-title">Webmentions</h3>
+    <h2 id="webmentions-title">Webmentions</h2>
 
     {reactions.length > 0 && (
       <div class="grid">
@@ -76,7 +76,7 @@ const excerpt = (m: Mention): string => {
             <div class="webmention-label">
               <p>{items.length} {items.length === 1 ? singular : plural}</p>
             </div>
-            <ul class="avatar-list">
+            <ul class="avatar-list" role="list">
               {items.map((m) => (
                 <li>
                   <a href={authorLink(m)} target="_blank" rel="noopener noreferrer" title={authorName(m)} aria-label={authorName(m)}>
@@ -111,7 +111,7 @@ const excerpt = (m: Mention): string => {
                   : <span class="avatar avatar-fallback" aria-hidden="true">{name.charAt(0).toUpperCase()}</span>}
                 <div>
                   <p class="mention-name">
-                    <a href={authorLink(m)} target="_blank" rel="noopener noreferrer"><strong>{name}</strong></a>
+                    {authorLink(m) ? <a href={authorLink(m)} target="_blank" rel="noopener noreferrer"><strong>{name}</strong></a> : <strong>{name}</strong>}
                   </p>
                   {date && (
                     <p class="pubdate">
@@ -121,9 +121,11 @@ const excerpt = (m: Mention): string => {
                 </div>
               </div>
               {text && <p class="mention-text">{text}</p>}
-              <p class="mention-source">
-                <a href={safeUrl(m.url)} target="_blank" rel="noopener noreferrer">Original response</a>
-              </p>
+              {safeUrl(m.url) && (
+  <p class="mention-source">
+    <a href={safeUrl(m.url)} target="_blank" rel="noopener noreferrer">Original response<span class="visually-hidden"> from {name} (opens in a new tab)</span></a>
+  </p>
+)}
             </article>
           );
         })}

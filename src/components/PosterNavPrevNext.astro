@@ -15,23 +15,17 @@ const nextPoster =
   currentPostIndex > 0
     ? posts[currentPostIndex - 1]
     : undefined;
-
-const allPosters =
-  currentPostIndex > 0
-    ? posts[currentPostIndex]
-    : undefined;
 ---
 
-{
-  (previousPoster || allPosters || nextPoster) && (
-    <nav>
-      {previousPoster && (
-          <a class="button" href={`/design/${previousPoster.id}/`}><span class="highlight"><i class="bi bi-chevron-left"></i></span> Previous</a>
-      )}
-
-      {nextPoster && (
-          <a class="button" href={`/design/${nextPoster.id}/`}>Next <span class="highlight"><i class="bi bi-chevron-right"></i></span></a>
-      )}
-    </nav>
-  )
-}
+<nav class="post-nav" aria-label="Previous and next posts">
+  {previousPoster && (
+    <a class="button" href={`/design/${previousPoster.id}/`}>
+      <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousPoster.data.title}</span>
+    </a>
+  )}
+  {nextPoster && (
+    <a class="button" href={`/design/${nextPoster.id}/`}>
+      Next<span class="visually-hidden">: {nextPoster.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
+    </a>
+  )}
+</nav>

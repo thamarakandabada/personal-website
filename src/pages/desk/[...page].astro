@@ -31,14 +31,14 @@ const pageTitle = "Desk - Thamara Kandabada";
             {
               (page.lastPage > 1) && (
               <nav aria-label="Pagination">
-               { page.url.prev && ( <button><a href={page.url.prev}>Previous Page</a></button> ) }
+               { page.url.prev && ( <a class="button" href={page.url.prev}>Previous Page</a> ) }
                { pageNumbers.map((num) => (
                  num === page.currentPage
                  ? <span aria-current="page">{num}</span>
-                 : <button><a href={num === 1 ? '/desk/' : `/desk/${num}/`} aria-label={`Page ${num}`}>{num}</a></button>
+                 : <a class="button" href={num === 1 ? '/desk/' : `/desk/${num}/`} aria-label={`Page ${num}`}>{num}</a>
               ))
               }
-              { page.url.next && ( <button><a href={page.url.next}>Next Page</a></button> ) }
+              { page.url.next && ( <a class="button" href={page.url.next}>Next Page</a> ) }
               </nav>
             )
             }

@@ -43,7 +43,7 @@ const isoDate = frontmatter.date
     <slot />
   </div>
   <div class="permalink">
-    <p><strong>Permalink:</strong> <textarea>{Astro.url.href}</textarea></p>
+    <p><strong>Permalink:</strong> <textarea readonly rows="1" aria-label="Permalink">{Astro.url.href}</textarea></p>
   </div>
   <div class="content-nav">
   <GigNavPrevNext />

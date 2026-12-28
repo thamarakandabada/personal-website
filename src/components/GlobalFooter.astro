@@ -1,10 +1,10 @@
 ---
 const year = new Date().getFullYear()
 ---
-
+<footer>
 <div class="global-footer">
   <div class="footer-nav-links">
-    <nav>
+    <nav aria-label="Footer">
       <a href="/">Home</a>
       <a href="/slashpages">Slashpages</a>
       <a href="/colophon">Colophon</a>
@@ -19,7 +19,7 @@ const year = new Date().getFullYear()
       <a href="/feeds"><i role="img" aria-label="Thamara's RSS feed" class="bi bi-rss-fill"></i><svg focusable="false" viewBox="0 0 24 24"></svg></a>
     </div>
     <details>
-      <summary>88x31 Buttons <span class="plus-sign">[+]</span><span class="minus-sign">[-]</span></summary>
+      <summary>88x31 Buttons <span class="plus-sign" aria-hidden="true">[+]</span><span class="minus-sign" aria-hidden="true">[-]</span></summary>
     <div class="footer-buttons">
       <a href="https://indieweb.org/" target="_blank"><img src="https://indieweb.org/images/4/4b/88x31_IndieWeb.png" alt="IndieWeb button" title="IndieWeb"></a>
       <a href="https://indieweb.org/webmention" target="_blank"><img src="https://indieweb.org/images/5/55/88x31_Webmention.png" alt="Webmention button" title="Webmention"></a>
@@ -29,8 +29,8 @@ const year = new Date().getFullYear()
       <a href="https://petrapixel.neocities.org/indiewebdb/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/petracoding/petrapixel.neocities.org@latest/public/assets/img/links/indiewebdb.png" alt="indie web database"></a>
       <script async src="https://joshternet.org/embed/joshternet-button.js"></script>
       <a href="http://validator.w3.org/feed/check.cgi?url=https%3A//thamara.co.uk/notebook/rss.xml" target="_blank"><img src="https://thamara.co.uk/buttons/valid-rss-rogers.png" alt="Valid RSS" title="Validate my RSS feed" /></a>
-      <a><img src="/buttons/button-88x31.gif" alt="made with CSS" title="Made with CSS" /></a>
-      <a><img src="/buttons/button-88x31(1).gif" alt="made with HTML" title="Made with HTML" /></a>
+      <img src="/buttons/button-88x31.gif" alt="made with CSS" title="Made with CSS" />
+      <img src="/buttons/button-88x31(1).gif" alt="made with HTML" title="Made with HTML" />
       <a href="https://people.pledge.party/" target="_blank"><img src="https://thamara.co.uk/buttons/pp.png" alt="People Pledge" title="The People Pledge" /></a>
       <a href="https://ko-fi.com/s/4662b19f61" target="_blank"><img src="https://thamara.co.uk/buttons/HumanContent_03.png" alt="Human Content" title="Human Content" /></a>
       <a href="https://dokode.moe/buttons" target="_blank"><img src="/buttons/bestviewed.gif" alt="Best viewed with a computer" title="Best viewed with a computer" /></a>
@@ -48,6 +48,7 @@ const year = new Date().getFullYear()
     </div>
   </a>
   <div class="footer-text">
-    <p>made by a human with <i class="bi bi-suit-heart"></i> and <i class="bi bi-cup-hot"></i> — <a href="https://github.com/thamarakandabada/personal-website" target="_blank">source code</a></p>
+    <p>made by a human with <i class="bi bi-suit-heart" aria-hidden="true"></i><span class="visually-hidden">love</span> and <i class="bi bi-cup-hot" aria-hidden="true"></i><span class="visually-hidden">coffee</span> — <a href="https://github.com/thamarakandabada/personal-website" target="_blank">source code</a></p>
  </div>
 </div>
+</footer>

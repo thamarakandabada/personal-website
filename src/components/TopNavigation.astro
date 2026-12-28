@@ -2,11 +2,11 @@
 import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
 ---
 <div class="header">
-  <nav>
+  <nav aria-label="Main">
 	<p><a href="/"><span class="site-title">Thamara Kandabada</span><span class="period-header">.</span> <span class="site-tagline">Generalist. Tinkerer.</span></a>
 	</p>
 	<div class="top-nav-links" id="mobile-menu">
-	  <a href="#"><div class="scrim"></div></a>
+	  <a href="#" tabindex="-1" aria-hidden="true"><div class="scrim"></div></a>
 	  <a href="/notebook">Notebook</a>
       <a href="/now">Now</a>
 	  <a href="/uses">Uses</a>
@@ -16,11 +16,11 @@ import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
       <pagefind-modal-trigger></pagefind-modal-trigger>
       <pagefind-modal></pagefind-modal>
 	  <div class="x">
-	    <a href="#"><i class="bi bi-x"></i></a>
+	    <a href="#" aria-label="Close menu"><i class="bi bi-x" aria-hidden="true"></i></a>
 	  </div>
     </div>
 	<div class="top-nav-burger">
-	  <a href="#mobile-menu"><i class="bi bi-list"></i></a>
+	  <a href="#mobile-menu" aria-label="Open menu"><i class="bi bi-list" aria-hidden="true"></i></a>
 	</div>
   </nav>
 </div>

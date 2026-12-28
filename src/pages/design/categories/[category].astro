@@ -25,6 +25,7 @@ const { posts, displayCategory } = Astro.props;
 ---
 <PageLayout title={`Category: ${displayCategory} - Design - Thamara Kandabada`}>
   <h1>Category: <em>{displayCategory}</em></h1>
+  <h2 class="visually-hidden">Posters</h2>
   <div class="poster-list">
   {posts.map((post) => <Poster pubDate={post.data.pubDate} url={`/design/${post.id}/`} title={post.data.title} category={post.data.category} year={post.data.year} imageUrl={post.data.imageUrl} imageAlt={post.data.imageAlt}/>)}
   </div>

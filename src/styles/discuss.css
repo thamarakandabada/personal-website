@@ -112,7 +112,6 @@
     border: none;
     resize: vertical;
     font-size: var(--font-size-small);
-    outline: none;
     background: var(--surface-base);
     color: var(--text-primary);
     margin: 0;
@@ -156,7 +155,6 @@
     background: var(--surface-base);
     color: var(--text-primary);
     font-size: var(--font-size-small);
-    outline: none;
     margin: 0;
 }
 .discuss-form-input:focus { border-color: var(--accent); }
