@@ -2,6 +2,7 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import sanitizeHtml from 'sanitize-html';
 import MarkdownIt from 'markdown-it';
+import { resolveFeedImages } from '../../utils/feed-images.js';
 
 const parser = new MarkdownIt({ html: true });
 
@@ -37,10 +38,7 @@ export async function GET(context) {
       const postUrl = new URL(`/gigs/${post.id}/`, siteUrl).href;
 
       // 2. Convert relative body images (images/...) to absolute URLs
-      htmlBody = htmlBody.replace(/src="([^"]+)"/g, (match, src) => {
-        if (src.startsWith('http')) return match;
-        return `src="${new URL(src, postUrl).href}"`;
-      });
+      htmlBody = resolveFeedImages(htmlBody, post, postUrl);
 
       // 3. Cleanly order everything in sequence, ending with <hr> before the body
       const fullContent = sanitizeHtml(`${featuredImageHtml}${gigMeta}${supportHtml}${descriptionHtml}<hr>${htmlBody}`, {

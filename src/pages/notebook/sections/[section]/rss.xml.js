@@ -2,6 +2,7 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import sanitizeHtml from 'sanitize-html';
 import MarkdownIt from 'markdown-it';
+import { resolveFeedImages } from '../../../../utils/feed-images.js';
 
 const parser = new MarkdownIt({ html: true });
 
@@ -46,7 +47,8 @@ export async function GET(context) {
         ? `<p><em>${post.data.description}</em></p><hr>` 
         : '';
 
-      const htmlBody = parser.render(post.body || '');
+      const postUrl = new URL(`/notebook/${post.id}/`, siteUrl).href;
+      const htmlBody = resolveFeedImages(parser.render(post.body || ''), post, postUrl);
 
       const fullContent = sanitizeHtml(`${featuredImageHtml}${descriptionHtml}${htmlBody}`, {
         allowedTags: sanitizeHtml.defaults.allowedTags.concat([ 'img', 'figure', 'figcaption', 'hr' ]),

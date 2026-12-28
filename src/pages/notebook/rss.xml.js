@@ -2,6 +2,7 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import sanitizeHtml from 'sanitize-html';
 import MarkdownIt from 'markdown-it';
+import { resolveFeedImages } from '../../utils/feed-images.js';
 
 const parser = new MarkdownIt({ html: true });
 
@@ -34,12 +35,7 @@ export async function GET(context) {
       const postUrl = new URL(`/notebook/${post.id}/`, siteUrl).href;
 
       // 5. Convert relative body images (images/...) to absolute URLs
-      htmlBody = htmlBody.replace(/src="([^"]+)"/g, (match, src) => {
-        // Leave external/absolute URLs alone (e.g., Wikimedia links)
-        if (src.startsWith('http')) return match;
-        // Resolve relative paths against the absolute post URL
-        return `src="${new URL(src, postUrl).href}"`;
-      });
+      htmlBody = resolveFeedImages(htmlBody, post, postUrl);
 
       // 6. Rebuild the sections the page layouts add around the markdown body
       const topicsHtml = post.data.topics?.length
