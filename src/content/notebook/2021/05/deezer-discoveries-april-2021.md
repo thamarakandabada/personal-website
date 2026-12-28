@@ -14,7 +14,7 @@ Deezer’s Flow feature has been great for music discovery. For passive listenin
 
 Here are three great albums I discovered this way in April.
 
-### Liege and Lief by Fairport Convention
+## Liege and Lief by Fairport Convention
 
 This was my first introduction to the British folk rock band Fairport Convention. This album, released in 1969, has some great mellow tunes that are well-suited for a Sunday evening listen.
 
@@ -24,7 +24,7 @@ Were I to pick a favourite track from the record, I would go with #2, _Reynardin
 
 [*Apple Music*](https://music.apple.com/lk/album/liege-and-lief-deluxe-edition/1452810021), [*Spotify*](https://open.spotify.com/album/1UzPFQjBLEzHPrATBJu7W3?si=Tic-9BIETga_IuBrOUPhnA)
 
-### The Libertines by The Libertines
+## The Libertines by The Libertines
 
 The Libertines had a short-lived career in the late 90s and early 2000s. This self titled album was released a few months before they disbanded in 2004. The tunes here will have you wallowing in nostalgia for the signature 2000s rock and post-punk sound. Tracks like _Can’t Stand Me Now_, _What Katie Did_, and _What Became of the Likely Lads_ quickly became my favourites.
 
@@ -33,7 +33,7 @@ The Libertines had a short-lived career in the late 90s and early 2000s. This se
 [*Apple Music*](https://music.apple.com/lk/album/the-libertines/260737609), [*Spotify*](https://open.spotify.com/album/026fArxz2P8Vuj8ReXLD6j?si=qwJbWTEDQNCmHyZUyL4J1w)
 
 
-### Grace Slick & The Great Society by Grace Slick, The Great Society
+## Grace Slick & The Great Society by Grace Slick, The Great Society
 
 Before she was headlining with Jefferson Airplane, Grace Slick was the voice of The Great Society, a band that had a very short career (they only ever released one original single). This is a compilation album of a few recordings with the band before she left to join Jefferson Airplane.
 

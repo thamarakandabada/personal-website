@@ -15,7 +15,7 @@ Mahesh Herath read for his degree in physics at the University of Southampton, U
 
 Mahesh is currently reading for his MPhil in planetary astronomy at the University of Colombo.
 
-Mahesh is on Twitter at [@MaheshHerath5](https://twitter.com/MaheshHerath5)[](https://web.archive.org/web/20221129140733/https://thebadtake.com/episode20/).
+Mahesh is on Twitter at [@MaheshHerath5](https://twitter.com/MaheshHerath5).
 
 <iframe src="https://creators.spotify.com/pod/profile/the-bad-take/embed/episodes/19-Planet-Hunting-with-Mahesh-Herath-eaidvr/a-a1cu6qd" width="100%" frameborder="0" scrolling="no"></iframe>
 

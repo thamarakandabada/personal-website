@@ -16,7 +16,7 @@ const { imageUrl, imageAlt, label, title, description, venue, date, support, cit
     <p>{label}</p>
   </div>
   <h3 class="p-name">{title}</h3>
-  <h4>{support}</h4>
+  {support && <h4>{support}</h4>}
   <p class="p-summary">{description}</p>
   <hr>
   <p class="pubdate"><time class="dt-start dt-published" datetime={date.toISOString()}>

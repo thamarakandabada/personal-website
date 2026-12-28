@@ -11,6 +11,6 @@ const formattedDate = pubDate
       <p class="pubdate"><time class="dt-published" datetime={isoDate}>{formattedDate}</time> — Episode {episode}</p>
     </div>
     <h2 class="p-name">{title}</h2>
-      <h3>{guest}</h3>
+    {guest && <h3>{guest}</h3>}
   </a>
 </div>

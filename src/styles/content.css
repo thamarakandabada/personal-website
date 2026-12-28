@@ -49,7 +49,7 @@
     padding: 0;
 }
 
-.timeline-entry h3 + .p-summary {
+.timeline-entry:not(.h-event) h3 + .p-summary, .timeline-entry .pubdate + .p-summary {
     font-family: var(--font-family-body-italic);
     color: var(--text-secondary);
 }
