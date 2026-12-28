@@ -9,10 +9,10 @@
   --accent: #4DA8DA;
   --alt-accent: #533483;
   --alt-accent-muted:  #53348350;
-  --font-family-body: Plein-Variable, sans-serif;
-  --font-family-body-italic: Plein-VariableItalic, sans-serif;
-  --font-family-heading: Erode-Variable, serif;
-  --font-family-heading-italic: Erode-VariableItalic, serif;
+  --font-family-body: Plein-Variable, 'Maname', 'Meera Inimai', sans-serif;
+  --font-family-body-italic: Plein-VariableItalic, 'Maname', 'Meera Inimai', sans-serif;
+  --font-family-heading: Erode-Variable, 'Maname', 'Meera Inimai', serif;
+  --font-family-heading-italic: Erode-VariableItalic, 'Maname', 'Meera Inimai', serif;
   --font-family-code: JetBrainsMono-Variable, monospace;
   --font-size-base: 1.1rem;
   --font-size-small: 0.9rem;

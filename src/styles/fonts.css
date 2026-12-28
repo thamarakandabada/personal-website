@@ -45,3 +45,23 @@
   font-display: swap;
   font-style: italic;
 }
+
+/* Sinhala and Tamil. unicode-range means these only download on pages that use
+   the script. U+200C-200D are the joiners needed for conjuncts like ක්‍ර. */
+@font-face {
+  font-family: 'Maname';
+  src: url('../fonts/Maname-Sinhala.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+  unicode-range: U+0D80-0DFF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Meera Inimai';
+  src: url('../fonts/MeeraInimai-Tamil.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+  unicode-range: U+0B80-0BFF, U+200C-200D, U+25CC;
+}
