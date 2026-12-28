@@ -20,7 +20,7 @@ interface Props {
 const { 
     title,
     description = "Generalist. Tinkerer.",
-    feeds = [{ title: "Notebook - Thamara Kandabada", href: "/rss.xml" }] 
+    feeds = [{ title: "All Updates - Thamara Kandabada", href: "/rss.xml" }] 
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://thamara.co.uk').href;

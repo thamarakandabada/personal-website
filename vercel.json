@@ -2,6 +2,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/notebook/sections/everything/rss.xml",
+      "destination": "/notebook/sections/everything-else/rss.xml",
+      "permanent": true
+    },
+    {
       "source": "/my-last-post-on-wordpress",
       "destination": "/notebook/2026/07/my-last-post-on-wordpress",
       "permanent": true
