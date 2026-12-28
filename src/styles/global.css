@@ -22,7 +22,6 @@
   --font-size-h3: 1.75rem;
   --font-size-h4: 1.5rem;
   --standard-line-height: 1.5;
-  --border: 1px solid var(--border-color);
   --dotted-border: 2px dotted var(--muted-border-color);
   --border-muted: 1px solid var(--muted-border-color);
   --border-accented: 1px solid var(--accent);
@@ -279,11 +278,6 @@ details:open {
     field-sizing: content;
     background-color: var(--bg-tertiary);
     color: var(--text-primary);
-}
-
-.unstyled-links {
-    list-style: none;
-    padding: 0;
 }
 
 .flex-links, .flex-buttons {

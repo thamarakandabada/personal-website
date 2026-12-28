@@ -48,12 +48,6 @@
         }
     }
 
-    .header > nav + p {
-        display: flex;
-        flex-direction: column;
-        line-height: 1;
-    }
-
     .global-footer, .page-content {
         padding: calc(var(--standard-gap) * 2) var(--standard-gap);
     }
@@ -62,7 +56,7 @@
         padding: 0 var(--standard-gap);
     }
 
-    button {
+    button, .button {
         font-size: var(--font-size-small);
     }
     

@@ -26,15 +26,11 @@ const allPosters =
   (previousPoster || allPosters || nextPoster) && (
     <nav>
       {previousPoster && (
-        <button>
-          <a href={`/design/${previousPoster.id}/`}><span class="highlight"><i class="bi bi-chevron-left"></i></span> Previous</a>
-        </button>
+          <a class="button" href={`/design/${previousPoster.id}/`}><span class="highlight"><i class="bi bi-chevron-left"></i></span> Previous</a>
       )}
 
       {nextPoster && (
-        <button>
-          <a href={`/design/${nextPoster.id}/`}>Next <span class="highlight"><i class="bi bi-chevron-right"></i></span></a>
-        </button>
+          <a class="button" href={`/design/${nextPoster.id}/`}>Next <span class="highlight"><i class="bi bi-chevron-right"></i></span></a>
       )}
     </nav>
   )

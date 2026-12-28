@@ -32,9 +32,6 @@
     hr {
         background-color: var(--accent);
     }
-    .highlight {
-        color: var(--accent);
-    }
 }
 
 .timeline-entry a {
@@ -50,8 +47,6 @@
     text-decoration: none;
     background-color: transparent;
     padding: 0;
-    border-radius: none;
-    box-shadow: none;
 }
 
 .timeline-entry h3 + .p-summary {
@@ -292,8 +287,6 @@
     text-decoration: none;
     background-color: transparent;
     padding: 0;
-    border-radius: none;
-    box-shadow: none;
 }
 
 .poster-page-flex {

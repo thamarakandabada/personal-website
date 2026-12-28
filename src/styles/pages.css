@@ -92,10 +92,6 @@
     color: var(--text-secondary);
 }
 
-.replay-year hr {
-    background-color: var(--alt-accent);
-}
-
 .replay-year-artists img, .replay-year-albums img {
     border: var(--border-alt);
     aspect-ratio: 1/1;

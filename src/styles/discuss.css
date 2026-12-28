@@ -14,7 +14,6 @@
     --accent-fg: var(--accent);
     --accent-surface: var(--accent);
     --focus-ring: var(--bg-tertiary);
-    --on-primary: var(--text-primary);
 }
 
 .discuss-comment-row {
@@ -52,7 +51,7 @@
     border-radius: var(--border-radius);
 }
 .discuss-comment-body pre {
-    background: var(--font-family-code);
+    background: var(--bg-tertiary);
     color: var(--text-primary);
     padding: var(--standard-gap);
     border-radius: var(--border-radius);
@@ -67,7 +66,7 @@
     align-items: center;
     padding: var(--button-padding);
     font-size: var(--font-size-small);
-    color: var(--text-muted);
+    color: var(--text-primary);
     border: 1px solid var(--border-button);
     border-radius: 4px;
     background: var(--bg-tertiary);
@@ -183,14 +182,10 @@
 .discuss-hidden { display: none !important; }
 .discuss-flex { display: flex; }
 .discuss-flex-col { flex-direction: column; }
-.discuss-flex-wrap { flex-wrap: wrap; }
-.discuss-flex-1 { flex: 1 1 0%; }
 .discuss-flex-shrink-0 { flex-shrink: 0; }
 .discuss-items-center { align-items: center; }
-.discuss-justify-end { justify-content: flex-end; }
 .discuss-gap-2 { gap: 0.5rem; }
 .discuss-gap-4 { gap: 1rem; }
 .discuss-gap-6 { gap: 1.5rem; }
-.discuss-text-xs { font-size: 0.75rem; }
 .discuss-mb-10 { margin-bottom: 2.5rem; }
 .discuss-text-sm { color: var(--text-secondary) !important;}
