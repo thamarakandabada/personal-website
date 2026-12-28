@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { getNotebook } from '../utils/notebook.js';
 
 export interface OgCard {
   title: string;
@@ -39,7 +40,7 @@ async function buildCards() {
   }
 
   // 2. Notebook
-  const notebook = await getCollection('notebook');
+  const notebook = await getNotebook();
   for (const { id, data } of notebook) {
     cards.set(`notebook/${id}`, {
       title: data.title || data.description,

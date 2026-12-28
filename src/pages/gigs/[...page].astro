@@ -16,13 +16,14 @@ export const getStaticPaths = (async ({paginate}) => {
 const { page } = Astro.props;
 const allGigs = await getCollection("gigs");
 const upcomingGigs = allGigs.filter(post => post.data.upcoming).sort((a, b) => (b.data.date?.valueOf() ?? 0) - (a.data.date?.valueOf() ?? 0));
+const pastGigs = allGigs.filter(post => !post.data.upcoming); // the filter pages only cover past gigs
 const pageNumbers = Array.from({length: page.lastPage}, (_, i) => i + 1);
 const pageTitle = "Gigs - Thamara Kandabada";
-const years = [...new Set(allGigs.map((post) => post.data.date.getFullYear()).flat())]
+const years = [...new Set(pastGigs.map((post) => post.data.date.getFullYear()).flat())]
 const sortedYears = years.sort((a, b) => b - a);
-const labels = [...new Set(allGigs.map((post) => post.data.label).filter(Boolean).flat())]
+const labels = [...new Set(pastGigs.map((post) => post.data.label).filter(Boolean).flat())]
 const sortedLabels = labels.sort();
-const cities = [...new Set(allGigs.map((post) => post.data.city).filter(Boolean).flat())]
+const cities = [...new Set(pastGigs.map((post) => post.data.city).filter(Boolean).flat())]
 const sortedCities = cities.sort();
 ---
 <PageLayout title={pageTitle}>

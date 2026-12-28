@@ -4,6 +4,7 @@ import { Picture } from 'astro:assets';
 import BlogPostNavPrevNext from '../components/BlogPostNavPrevNext.astro';
 import PostReference from '../components/PostReference.astro';
 import Webmentions from '../components/Webmentions.astro';
+import Discuss from '../components/Discuss.astro';
 
 const currentUrl = new URL(Astro.url.pathname, Astro.site || 'https://thamara.co.uk').href;
 const { frontmatter } = Astro.props;
@@ -63,16 +64,7 @@ const isoDate = frontmatter.pubDate
 		    </ul>
 	    </div>
       <PostReference />
-    <!-- Discuss comment widget -->
-<script is:inline src="https://discuss.thamara.co.uk/client.js"></script>
-<div id="discuss-comments"></div>
-<script>
-  new DiscussWidget({
-    container: document.getElementById('discuss-comments'),
-    serverUrl: 'https://discuss.thamara.co.uk',
-    title: 'Comments',
-  });
-</script>
+    <Discuss />
     <Webmentions targetUrl={currentUrl} />
     <BlogPostNavPrevNext />
 </article>

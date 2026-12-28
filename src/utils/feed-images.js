@@ -22,3 +22,16 @@ export function resolveFeedImages(html, post, postUrl) {
     return `src="${new URL(path, postUrl).href}"`;
   });
 }
+
+/**
+ * Make relative and root-relative links absolute, as not every reader resolves them.
+ * @param {string} html Rendered markdown body
+ * @param {string} postUrl Absolute URL of the post
+ */
+export function resolveFeedLinks(html, postUrl) {
+  return html.replace(/href="([^"]+)"/g, (match, href) => {
+    // Leave absolute URLs and mailto: links alone
+    if (/^([a-z][a-z\d+.-]*:|\/\/)/i.test(href) || !URL.canParse(href, postUrl)) return match;
+    return `href="${new URL(href, postUrl).href}"`;
+  });
+}

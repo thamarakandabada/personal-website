@@ -1,11 +1,12 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
+import { getNotebook } from '../../utils/notebook.js';
 import BlogLayoutNoImage from '../../layouts/BlogLayoutNoImage.astro';
 import BlogLayoutwithImage from '../../layouts/BlogLayoutwithImage.astro';
 import StreamLayout from '../../layouts/StreamLayout.astro';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('notebook');
+  const posts = await getNotebook();
   return posts.map(post => ({
     params: { slug: post.id }, props: { post },
   }));

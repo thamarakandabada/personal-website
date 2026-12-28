@@ -1,10 +1,10 @@
 ---
 import PageLayout from '../../../layouts/PageLayout.astro';
 import BlogPost from '../../../components/BlogPost.astro';
-import { getCollection } from "astro:content";
+import { getNotebook } from '../../../utils/notebook.js';
 
 export async function getStaticPaths() {
-  const allPosts = await getCollection('notebook');
+  const allPosts = await getNotebook();
   allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   const postYears = new Map();
 

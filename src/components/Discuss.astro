@@ -1,0 +1,48 @@
+---
+interface Props {
+  title?: string;
+}
+
+const { title = 'Comments' } = Astro.props;
+---
+<!-- Discuss comment widget -->
+<div id="discuss-comments" data-title={title}></div>
+<script>
+  const SERVER = 'https://discuss.thamara.co.uk';
+
+  // client.js defines window.DiscussWidget, so it only needs loading once per visit
+  let client: Promise<void> | undefined;
+  const loadClient = () =>
+    (client ??= new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = `${SERVER}/client.js`;
+      script.onload = () => resolve();
+      script.onerror = () => {
+        client = undefined; // try again on the next page
+        reject(new Error('Could not load the comment widget'));
+      };
+      document.head.append(script);
+    }));
+
+  // <ClientRouter /> runs this script once, then fires astro:page-load on every page
+  document.addEventListener('astro:page-load', async () => {
+    const container = document.getElementById('discuss-comments');
+    if (!container) return;
+
+    try {
+      await loadClient();
+    } catch (error) {
+      console.error(error);
+      return;
+    }
+
+    // The visitor may have moved on while client.js was loading
+    if (!container.isConnected) return;
+
+    new (window as any).DiscussWidget({
+      container,
+      serverUrl: SERVER,
+      title: container.dataset.title,
+    });
+  });
+</script>

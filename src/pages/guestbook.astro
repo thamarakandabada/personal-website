@@ -1,6 +1,7 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
 import Webmentions from '../components/Webmentions.astro';
+import Discuss from '../components/Discuss.astro';
 
 const pageTitle = "Guestbook - Thamara Kandabada";
 const currentUrl = new URL(Astro.url.pathname, Astro.site || 'https://thamara.co.uk').href;
@@ -11,15 +12,6 @@ const currentUrl = new URL(Astro.url.pathname, Astro.site || 'https://thamara.co
     
     <p>If you enjoyed browsing the website, please consider signing my guestbook below. You can also sign by sending me an <a href="mailto:t@thamara.co.uk">email</a> or a <a href="https://webmention.io/thamara.co.uk/webmention" target="_blank">webmention</a>.</p>
 
-<!-- Discuss comment widget -->
-<script is:inline src="https://discuss.thamara.co.uk/client.js"></script>
-<div id="discuss-comments"></div>
-<script>
-  new DiscussWidget({
-    container: document.getElementById('discuss-comments'),
-    serverUrl: 'https://discuss.thamara.co.uk',
-    title: 'Leave a note',
-  });
-</script>
+<Discuss title="Leave a note" />
 <Webmentions targetUrl={currentUrl} />
 </PageLayout>

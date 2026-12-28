@@ -3,23 +3,33 @@
 import { getCollection } from 'astro:content';
 import sanitizeHtml from 'sanitize-html';
 import MarkdownIt from 'markdown-it';
-import { resolveFeedImages } from './feed-images.js';
+import { resolveFeedImages, resolveFeedLinks } from './feed-images.js';
 
 const parser = new MarkdownIt({ html: true });
 
-// Posts that should appear in feeds
-export const getNotebookPosts = () => getCollection('notebook', ({ data }) => !data.draft);
-export const getGigPosts = () => getCollection('gigs', ({ data }) => !data.upcoming);
-export const getDeskPosts = () => getCollection('desk');
-export const getDesignPosts = () => getCollection('design');
+const newestFirst = (posts) => {
+  const dateOf = ({ data }) => (data.pubDate ?? data.date).valueOf();
+  return posts.sort((a, b) => dateOf(b) - dateOf(a));
+};
+
+// Posts that should appear in feeds, newest first
+export const getNotebookPosts = async () =>
+  newestFirst(await getCollection('notebook', ({ data }) => !data.draft));
+export const getGigPosts = async () =>
+  newestFirst(await getCollection('gigs', ({ data }) => !data.upcoming));
+export const getDeskPosts = async () => newestFirst(await getCollection('desk'));
+export const getDesignPosts = async () => newestFirst(await getCollection('design'));
+
+// Double quotes would otherwise end the attribute early
+const escapeAttribute = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 const renderBody = (post, postUrl) =>
-  resolveFeedImages(parser.render(post.body || ''), post, postUrl);
+  resolveFeedLinks(resolveFeedImages(parser.render(post.body || ''), post, postUrl), postUrl);
 
 const renderFeaturedImage = ({ imageUrl, imageAlt, imageCaption }, siteUrl) =>
   imageUrl
     ? `<figure>
-        <img src="${new URL(imageUrl.src, siteUrl).href}" alt="${imageAlt || ''}" />
+        <img src="${new URL(imageUrl.src, siteUrl).href}" alt="${escapeAttribute(imageAlt || '')}" />
         ${imageCaption ? `<figcaption>${imageCaption}</figcaption>` : ''}
       </figure>`
     : '';
