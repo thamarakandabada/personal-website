@@ -17,15 +17,19 @@ const nextPost =
     : undefined;
 ---
 
-<nav class="post-nav" aria-label="Previous and next posts">
-  {previousPost && (
-    <a class="button" href={`/notebook/${previousPost.id}/`}>
-      <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousPost.data.title}</span>
-    </a>
-  )}
-  {nextPost && (
-    <a class="button" href={`/notebook/${nextPost.id}/`}>
-      Next<span class="visually-hidden">: {nextPost.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
-    </a>
-  )}
-</nav>
+{
+  (previousPost || nextPost) && (
+    <nav class="post-nav" aria-label="Previous and next posts">
+      {previousPost && (
+        <a class="button" href={`/notebook/${previousPost.id}/`}>
+          <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousPost.data.title}</span>
+        </a>
+      )}
+      {nextPost && (
+        <a class="button" href={`/notebook/${nextPost.id}/`}>
+          Next<span class="visually-hidden">: {nextPost.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
+        </a>
+      )}
+    </nav>
+  )
+}

@@ -17,15 +17,19 @@ const nextPoster =
     : undefined;
 ---
 
-<nav class="post-nav" aria-label="Previous and next posts">
-  {previousPoster && (
-    <a class="button" href={`/design/${previousPoster.id}/`}>
-      <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousPoster.data.title}</span>
-    </a>
-  )}
-  {nextPoster && (
-    <a class="button" href={`/design/${nextPoster.id}/`}>
-      Next<span class="visually-hidden">: {nextPoster.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
-    </a>
-  )}
-</nav>
+{
+  (previousPoster || nextPoster) && (
+    <nav class="post-nav" aria-label="Previous and next posters">
+      {previousPoster && (
+        <a class="button" href={`/design/${previousPoster.id}/`}>
+          <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousPoster.data.title}</span>
+        </a>
+      )}
+      {nextPoster && (
+        <a class="button" href={`/design/${nextPoster.id}/`}>
+          Next<span class="visually-hidden">: {nextPoster.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
+        </a>
+      )}
+    </nav>
+  )
+}

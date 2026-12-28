@@ -17,15 +17,19 @@ const nextGig =
     : undefined;
 ---
 
-<nav class="post-nav" aria-label="Previous and next posts">
-  {previousGig && (
-    <a class="button" href={`/gigs/${previousGig.id}/`}>
-      <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousGig.data.title}</span>
-    </a>
-  )}
-  {nextGig && (
-    <a class="button" href={`/gigs/${nextGig.id}/`}>
-      Next<span class="visually-hidden">: {nextGig.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
-    </a>
-  )}
-</nav>
+{
+  (previousGig || nextGig) && (
+    <nav class="post-nav" aria-label="Previous and next gigs">
+      {previousGig && (
+        <a class="button" href={`/gigs/${previousGig.id}/`}>
+          <span class="highlight"><i class="bi bi-chevron-left" aria-hidden="true"></i></span> Previous<span class="visually-hidden">: {previousGig.data.title}</span>
+        </a>
+      )}
+      {nextGig && (
+        <a class="button" href={`/gigs/${nextGig.id}/`}>
+          Next<span class="visually-hidden">: {nextGig.data.title}</span> <span class="highlight"><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
+        </a>
+      )}
+    </nav>
+  )
+}
