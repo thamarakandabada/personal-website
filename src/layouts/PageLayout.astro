@@ -74,14 +74,12 @@ const ogImage = new URL(await getOgImage(Astro.url.pathname), Astro.site || 'htt
       <Analytics/>
       <SpeedInsights/>
     </head>
-    <body>
-      
-      <Navigation />
-
-      <section class="page-content">
-        
-        <slot />
-      </section>   
-      <GlobalFooter />
-    </body>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <Navigation />
+  <main class="page-content" id="content" tabindex="-1">
+    <slot />
+  </main>
+  <GlobalFooter />
+</body>
   </html>

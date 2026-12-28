@@ -304,3 +304,42 @@ details:open {
 .attribution {
     margin: calc(var(--standard-gap) * 4) 0 0;
 }
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: 1rem;
+    z-index: 2;
+    padding: var(--button-padding);
+    background: var(--accent);
+    transform: translateY(-300%);
+}
+.skip-link, .skip-link:hover { color: var(--bg-secondary); }
+.skip-link:focus { transform: none; }
+
+#content { scroll-margin-top: 6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+    :root { --img-transform: none; }
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
