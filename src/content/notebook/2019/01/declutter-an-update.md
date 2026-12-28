@@ -14,7 +14,7 @@ Things have been going pretty well since my [last effort](/notebook/2017/11/decl
 
 More than a year after I made those changes, I’m tweaking my setup a little bit more. This time, I have one very specific goal in mind.
 
-I want to read more this year, so I’m placing my favorite reading apps within easy grasp. [**Kindle**](https://itunes.apple.com/us/app/amazon-kindle/id302584613?mt=8), for my books, [**Medium**](https://itunes.apple.com/lk/app/medium/id828256236?mt=8), where I follow a number of amazing writers and [**Pocket**](https://itunes.apple.com/us/app/pocket-save-read-grow/id309601447?mt=8), where I save my favourite articles from all over the internet to read later, will be front and centre on this screen.
+I want to read more this year, so I’m placing my favorite reading apps within easy grasp. [**Kindle**](https://itunes.apple.com/us/app/amazon-kindle/id302584613?mt=8), for my books, [**Medium**](https://itunes.apple.com/lk/app/medium/id828256236?mt=8), where I follow a number of amazing writers and [**Pocket**](https://web.archive.org/web/20190113050230/https://itunes.apple.com/us/app/pocket-save-read-grow/id309601447?mt=8), where I save my favourite articles from all over the internet to read later, will be front and centre on this screen.
 
 ![My iPhone home screen](images/1k58TBhtcbRkzsSkgIVHcHQ-473x1024.webp)
 

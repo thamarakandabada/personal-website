@@ -1,20 +1,13 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
+import { getLastUpdated } from '../utils/github.js';
 import { Picture } from 'astro:assets';
 import cinemaImage from '../assets/images/now/hobbies/qft-door.jpg';
 import musicImage from '../assets/images/now/hobbies/headphone-setup.jpg';
 import gigsImage from '../assets/images/now/hobbies/myles-kennedy.jpg';
 import guitarsImage from '../assets/images/now/hobbies/guitars.jpg';
 
-const response = await fetch('https://api.github.com/repos/thamarakandabada/personal-website/commits?path=src/pages/now.astro&per_page=1');
-const data = await response.json();
-const rawDate = data[0].commit.author.date;
-
-const formattedDate = new Date(rawDate).toLocaleDateString('en-GB', { 
-  year: 'numeric', 
-  month: 'short', 
-  day: 'numeric' 
-});
+const formattedDate = await getLastUpdated('src/pages/now.astro');
 const pageTitle = "Now - Thamara Kandabada";
 ---
 <PageLayout title={pageTitle}>
@@ -61,7 +54,7 @@ const pageTitle = "Now - Thamara Kandabada";
             />
           </figure>
           <p>I’m an avid cinema-goer. I spend most of my free time at my favourite place in Belfast, the <a href="https://queensfilmtheatre.com/" target="_blank">Queen’s Film Theatre</a>.</p>
-          <p>I sometimes make <a href="/design#alternate-film-tv-posters">alternate posters</a> for films that I like.</p>
+          <p>I sometimes make <a href="/design">alternate posters</a> for films that I like.</p>
             <p>Sundry links:</p>
               <ul class="hobby-cinema-list">
                 <li><a href="https://letterboxd.com/thamarak/list/2026-favourites-so-far/" target="_blank">Favourite films of 2026… so far</a></li>
@@ -101,7 +94,7 @@ const pageTitle = "Now - Thamara Kandabada";
               />
             </figure>
             <p>I enjoy live music, and living in the UK has given me opportunities that I never would have had back home in Sri Lanka. I try to attend as many music, comedy, and theatre performances as I can, time and budget permitting.</p>
-            <p>You can view the timeline at on the <a href="/gigs">/gigs</a> page.</p>
+            <p>You can view the timeline on the <a href="/gigs">/gigs</a> page.</p>
         </div>
 
     <div class="hobby-guitars">

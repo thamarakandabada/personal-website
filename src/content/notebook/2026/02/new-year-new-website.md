@@ -24,6 +24,6 @@ I've refreshed everything. The homepage, the blog (which has now been moved back
 
 The thinking behind the /now and /uses pages is simple. They're a window into my life, although I cannot think of a single reason why anybody would be interested (my own wife was unimpressed when I showed her.) I don't know why I still have a website at all; perhaps it's out of boredom more than anything else. I like having things to tinker with.
 
-I've also created an [RSS](https://thamara.co.uk/notebook/feed) feed for the blog. How exciting! Hello there, if you're reading this (unlikely anybody will be.)
+I've also created an [RSS](/notebook/rss.xml) feed for the blog. How exciting! Hello there, if you're reading this (unlikely anybody will be.)
 
 That's it for now. Time will tell how long this iteration will last.

@@ -10,7 +10,7 @@ sections: ["Life"]
 topics: ["Distractions", "iPhone", "Notifications", "Productivity"]
 ---
 
-After coming across [Jason Stirman](https://medium.com/u/f2df81c84ea6)’s [_Beautility, My Ultimate iPhone Setup_](https://betterhumans.coach.me/beautility-my-ultimate-iphone-setup-1b3dd0c588a0) on my Twitter feed this evening I felt the sudden urge to go all in.
+After coming across [Jason Stirman](https://medium.com/u/f2df81c84ea6)’s [_Beautility, My Ultimate iPhone Setup_](https://web.archive.org/web/20171206091039/https://betterhumans.coach.me/beautility-my-ultimate-iphone-setup-1b3dd0c588a0) on my Twitter feed this evening I felt the sudden urge to go all in.
 
 Notification overload has always bugged me, but I never got around to doing anything about it, thanks to a mild case of [FOMO](http://time.com/4358140/overcome-fomo/). All it took to change this was a short, 7-minute read.
 

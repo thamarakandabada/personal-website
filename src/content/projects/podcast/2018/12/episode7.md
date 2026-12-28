@@ -81,9 +81,9 @@ Dilina is on Twitter at [@dili](https://twitter.com/Dili).
 
 61. _It’s a Matter of Time_ (1990), directed by Roy de Silva: [https://youtu.be/6KD5W3USVtg](https://web.archive.org/web/20221129141150/https://youtu.be/6KD5W3USVtg)
 
-63. _It’s a Matter of Love,_ directed by Roy de Silva: [https://youtu.be/MWSn1OgaEyU](https://web.archive.org/web/20221129141150/https://youtu.be/MWSn1OgaEyU)
+63. _It’s a Matter of Love,_ directed by Roy de Silva: [https://youtu.be/MWSn1OgaEyU](https://youtu.be/MWSn1OgaEyU)
 
-65. _Parliament Jokes_ (2002), directed by Ranjan Ramanayake: [https://www.imdb.com/title/tt7731610/](https://web.archive.org/web/20221129141150/https://www.imdb.com/title/tt7731610/)
+65. _Parliament Jokes_ (2002), directed by Ranjan Ramanayake: [https://www.imdb.com/title/tt7731610/](https://www.imdb.com/title/tt7731610/)
 
 67. _Re Daniel Dawal Migel_ (1998), directed by Roy de Silva: [https://www.imdb.com/title/tt7000280/](https://web.archive.org/web/20221129141150/https://www.imdb.com/title/tt7000280/)
 
@@ -103,7 +103,7 @@ Dilina is on Twitter at [@dili](https://twitter.com/Dili).
 
 83. _Dandubasnamanaya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-dandubasnamanaya-teledrama-videos-1-date.html](https://web.archive.org/web/20221129141150/https://www.lankachannel.com/browse-dandubasnamanaya-teledrama-videos-1-date.html)
 
-85. _Akala Sandya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html](https://web.archive.org/web/20221129141150/https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html)
+85. _Akala Sandya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html](https://web.archive.org/web/20191127123047/https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html)
 
 87. _Wedahamine_, directed by Jayantha Chandrasiri: [https://www.lanka-channels.com/browse-wedahamine-teledrama-videos-1-date.html](https://web.archive.org/web/20221129141150/https://www.lanka-channels.com/browse-wedahamine-teledrama-videos-1-date.html)
 
@@ -113,7 +113,7 @@ Dilina is on Twitter at [@dili](https://twitter.com/Dili).
 
 93. _The Good Place_ (TV Series 2016–), created by Michael Shur: [https://www.imdb.com/title/tt4955642/](https://web.archive.org/web/20221129141150/https://www.imdb.com/title/tt4955642/)
 
-95. _Veronica Mars_ (TV Series 2004–2007), created by Rob Thomas: [https://www.imdb.com/title/tt0412253/](https://web.archive.org/web/20221129141150/https://www.imdb.com/title/tt0412253/)
+95. _Veronica Mars_ (TV Series 2004–2007), created by Rob Thomas: [https://www.imdb.com/title/tt0412253/](https://www.imdb.com/title/tt0412253/)
 
 97. Deadly Manners (audio drama): [https://www.deadlymanners.com/](https://web.archive.org/web/20221129141150/https://www.deadlymanners.com/)
 

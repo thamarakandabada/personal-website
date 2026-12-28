@@ -18,7 +18,7 @@ I certainly do not come at it from a moral standpoint, and I do not spend any en
 
 The reason for my sobriety is far simpler: I don’t drink because I don’t like to. I don’t like what it would do to my disposition and behaviour. I don’t like the social ritual. It’s just a choice I’ve made.
 
-For some reason, people find this difficult to believe. I suppose it’s not that surprising, given that I live in a country where alcohol consumption is quite [possibly the highest in the region.](http://www.island.lk/index.php?page_cat=article-details&page=article-details&code_title=153174) Set out looking for a male teetotaller in this land and you’d find Waldo first. People are pressured into take up drinking as soon as they join most workplaces, if their friends hadn’t already done it. I have however managed to ward off these social pressures successfully. The misanthropy helps.
+For some reason, people find this difficult to believe. I suppose it’s not that surprising, given that I live in a country where alcohol consumption is quite [possibly the highest in the region.](https://web.archive.org/web/20190715231050/http://www.island.lk/index.php?page_cat=article-details&page=article-details&code_title=153174) Set out looking for a male teetotaller in this land and you’d find Waldo first. People are pressured into take up drinking as soon as they join most workplaces, if their friends hadn’t already done it. I have however managed to ward off these social pressures successfully. The misanthropy helps.
 
 Once again, this is not petty moral grandstanding. I do not intend to get on a high horse (pun intended.) It is simply a choice I’ve made.
 

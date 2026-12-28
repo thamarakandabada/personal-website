@@ -21,7 +21,7 @@ Buy Ajay’s book, Globetrotting for Love and Other Stories from Sakhalin Island
 
 ## Show Notes
 
-1. _Globetrotting for Love and Other Stories from Sakhalin Island_, written by Ajay Kamalakaran: [https://www.goodreads.com/book/show/36120078-globetrotting-for-love-and-other-stories-from-sakhalin-island](https://web.archive.org/web/20221129143839/https://www.goodreads.com/book/show/36120078-globetrotting-for-love-and-other-stories-from-sakhalin-island)
+1. _Globetrotting for Love and Other Stories from Sakhalin Island_, written by Ajay Kamalakaran: [https://www.goodreads.com/book/show/36120078-globetrotting-for-love-and-other-stories-from-sakhalin-island](https://www.goodreads.com/book/show/36120078-globetrotting-for-love-and-other-stories-from-sakhalin-island)
 
 3. Die Presse is a German language daily broadsheet newspaper based in Vienna, Austria: [https://diepresse.com/](https://web.archive.org/web/20221129143839/https://diepresse.com/)
 
@@ -31,7 +31,7 @@ Buy Ajay’s book, Globetrotting for Love and Other Stories from Sakhalin Island
 
 9. Chhatrapati Shivaji Maharaj Terminus (formerly known as Victoria Terminus) is a historic railway station and a UNESCO World Heritage Site in Mumbai, Maharashtra, India which serves as the headquarters of the Central Railways. The station was designed by Frederick William Stevens according to the concept of Victorian Italianate Gothic Revival architecture and meant to be a similar revival of Indian Goth (classical era) architecture. The station was built in 1887 in the Bori Bunder area of Mumbai to commemorate the Golden Jubilee of Queen Victoria. The new railway station was built to the south of the old Bori Bunder railway station. It is one of the busiest railway stations in India, serving as a terminal for both long-distance trains and commuter trains. The station’s name was changed from Victoria Terminus (code BBVT) to Chhatrapati Shivaji Terminus (code CST) in March 1996 in honour of Emperor Chhatrapati Shivaji, founder of the Maratha Empire. In 2017, the station was again renamed Chhatrapati Shivaji Maharaj Terminus (code CSMT).
 
-11. _Burmese Days_, written by George Orwell: [https://www.goodreads.com/book/show/9650.Burmese\_Days](https://web.archive.org/web/20221129143839/https://www.goodreads.com/book/show/9650.Burmese_Days)
+11. _Burmese Days_, written by George Orwell: [https://www.goodreads.com/book/show/9650.Burmese\_Days](https://www.goodreads.com/book/show/9650.Burmese_Days)
 
 13. Gastarbeiter is German for “guest worker”. It refers to foreign or migrant workers, particularly those who had moved to West Germany mainly in the 1950s, 60s and early 70s, seeking work as part of a formal guest worker program: [https://en.wikipedia.org/wiki/Gastarbeiter](https://web.archive.org/web/20221129143839/https://en.wikipedia.org/wiki/Gastarbeiter)
 

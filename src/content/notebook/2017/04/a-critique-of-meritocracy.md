@@ -34,7 +34,7 @@ Yet, true to our evolutionary roots, we still have in place (more so in the West
 
 </figure>
 
-On the surface, a meritocracy sounds like a wonderful idea, a utopian dream. The truly able and accomplished will take the helm of society, in turn motivating the subsequent layers to achieve more and rise up. It’s a system that offers opportunities to the ones worthy of them, and praises where praise is due. In fact, this is the very system that idealistic, potentially-world-changing, Valley-style companies (mostly operating in economic sectors that have gained popularity thanks to Western Capitalism) [embrace](https://www.wired.com/insights/2014/10/meritocracy/) in the hope of faster growth, better products and services, and happier employees. It makes people work harder and set more ambitious goals, and it rewards people when they work harder and achieve ambitious goals.
+On the surface, a meritocracy sounds like a wonderful idea, a utopian dream. The truly able and accomplished will take the helm of society, in turn motivating the subsequent layers to achieve more and rise up. It’s a system that offers opportunities to the ones worthy of them, and praises where praise is due. In fact, this is the very system that idealistic, potentially-world-changing, Valley-style companies (mostly operating in economic sectors that have gained popularity thanks to Western Capitalism) [embrace](https://web.archive.org/web/20160901055443/https://www.wired.com/insights/2014/10/meritocracy/) in the hope of faster growth, better products and services, and happier employees. It makes people work harder and set more ambitious goals, and it rewards people when they work harder and achieve ambitious goals.
 
 What could possibly go wrong?
 

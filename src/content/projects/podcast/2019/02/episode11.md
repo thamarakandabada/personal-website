@@ -69,11 +69,11 @@ Given the sheer number of stars in the universe — over 200 billion in our 
 
 55. _Why Alien Life Would be our Doom — The Great Filter_, Kurzgesagt — In a Nutshell: [https://youtu.be/UjtOGPJ0URM](https://web.archive.org/web/20221129151705/https://youtu.be/UjtOGPJ0URM)
 
-57. Search for extraterrestrial intelligence: [https://www.seti.org/](https://web.archive.org/web/20221129151705/https://www.seti.org/)
+57. Search for extraterrestrial intelligence: [https://www.seti.org/](https://www.seti.org/)
 
 59. Wow! signal, Wikipedia: [https://en.wikipedia.org/wiki/Wow!\_signal](https://web.archive.org/web/20221129151705/https://en.wikipedia.org/wiki/Wow!_signal)
 
-61. _Carl Sagan — Pale Blue Dot_, carlsagandotcom: [https://youtu.be/wupToqz1e2g](https://web.archive.org/web/20221129151705/https://youtu.be/wupToqz1e2g)
+61. _Carl Sagan — Pale Blue Dot_, carlsagandotcom: [https://youtu.be/wupToqz1e2g](https://youtu.be/wupToqz1e2g)
 
 63. A Pale Blue Dot, The Planetary Society: [http://www.planetary.org/explore/space-topics/earth/pale-blue-dot.html](https://web.archive.org/web/20221129151705/http://www.planetary.org/explore/space-topics/earth/pale-blue-dot.html)
 

@@ -14,7 +14,7 @@ On [January 19th, 2015](https://www.facebook.com/photo.php?fbid=1020586339565390
 
 I’ve always felt nervous meeting new people, so this didn’t feel any different. “Suck it up, smile and try to strike up a conversation somehow. Get to know as many people as you can,” I told myself. But, despite my best efforts, I ended up not talking to many people. My introversion prevailed.
 
-Even though I started off at a [company](http://ism-apac.com/) which develops e-commerce solutions, my role was not in tech. I was doing online market research and data entry. The majority of my colleagues were software engineers, so I did have a difficult time fitting in at first.
+Even though I started off at a [company](https://web.archive.org/web/20170211075239/http://ism-apac.com/) which develops e-commerce solutions, my role was not in tech. I was doing online market research and data entry. The majority of my colleagues were software engineers, so I did have a difficult time fitting in at first.
 
 But the months passed by and things turned out great. I met some great new people, learned a lot about the industry, and overall, I felt that I made the right choice by joining a tech company.
 
@@ -64,10 +64,10 @@ I think it wouldn’t hurt to try and adapt a little bit. Grow a [thick skin](ht
 
 So, that’s my version of unqualified advice to anyone who’s looking to start a career in tech (or in any other field for that matter). I’m already looking forward to my next adventure, I hope you’d enjoy your ride too.
 
-_A slightly different version of this post appeared first in the_ [_ISM APAC Blog._](http://www.ism-apac.com/insights/blog/starting-a-career-in-a-tech-company-what-i-ve-learnt-so-far/)
+_A slightly different version of this post appeared first in the_ [_ISM APAC Blog._](https://web.archive.org/web/20170907054324/http://www.ism-apac.com/insights/blog/starting-a-career-in-a-tech-company-what-i-ve-learnt-so-far/)
 
 <div class="post-footer">
 
-A slightly different version of this post appeared first in the [ISM APAC Blog](http://www.ism-apac.com/insights/blog/).
+A slightly different version of this post appeared first in the [ISM APAC Blog](https://web.archive.org/web/20170218055529/http://www.ism-apac.com/insights/blog/).
 
 </div>

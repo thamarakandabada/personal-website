@@ -92,7 +92,7 @@ This is the essence of *ukiyo-e* (pictures of the floating world), which draws y
 
 <ol id="post-footer-list">
 
-<li><span>The Whitworth's page on the exhibition: <a href="https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/beneaththegreatwave/">Beneath the Great Wave: Hokusai and Hiroshige</a></span></li>
+<li><span>The Whitworth's page on the exhibition: <a href="https://web.archive.org/web/20260819080820/https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/beneaththegreatwave/">Beneath the Great Wave: Hokusai and Hiroshige</a></span></li>
 <li><span>Wikipedia: <a href="https://en.wikipedia.org/wiki/Woodblock_printing_in_Japan">Woodblock printing in Japan</a></span></li>
 
 </ol>

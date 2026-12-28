@@ -36,7 +36,7 @@ Perhaps one of the best discoveries I made in the past months was that [NPR](htt
 
 _From Scratch_ is a podcast from NPR about building businesses. It features successful entrepreneurs every week in interview format.
 
-[**_Listen to From Scratch_**](http://www.npr.org/podcasts/381444907/from-scratch)
+[**_Listen to From Scratch_**](https://web.archive.org/web/20170529234331/http://www.npr.org/podcasts/381444907/from-scratch)
 
 ## 5\. How I Built This
 
@@ -100,7 +100,7 @@ _TMSIDK_ is a game show. But it’s not one you’d listen to just fro comic rel
 
 ## 15\. Freakonomic Radio
 
-If you’ve read the [Freakonomics books](https://www.goodreads.com/series/102787-freakonomics), you’d know what this podcast is about. Economics plays a part in almost all things in our lives, sometimes in freakish ways. The podcast (as do the books) explores these freakish ways every week.
+If you’ve read the [Freakonomics books](https://web.archive.org/web/20170326055622/https://www.goodreads.com/series/102787-freakonomics), you’d know what this podcast is about. Economics plays a part in almost all things in our lives, sometimes in freakish ways. The podcast (as do the books) explores these freakish ways every week.
 
 [**_Listen to Freakonomics Radio_**](http://freakonomics.com)
 

@@ -19,7 +19,7 @@ Andrew’s book is available in select local bookstores, [Takas.lk](https://web
 
 ## Show Notes
 
-1. _Upon a Sleepless Isle_, by Andrew Fidel Fernando: [https://www.goodreads.com/book/show/46674720-upon-a-sleepless-isle](https://web.archive.org/web/20221129154422/https://www.goodreads.com/book/show/46674720-upon-a-sleepless-isle)
+1. _Upon a Sleepless Isle_, by Andrew Fidel Fernando: [https://www.goodreads.com/book/show/46674720-upon-a-sleepless-isle](https://www.goodreads.com/book/show/46674720-upon-a-sleepless-isle)
 
 3. _Sri Lanka In The Modern Age: A History_, by Nira Wickramasinghe: [https://www.sarasavi.lk/Book/Sri-Lanka-In-The-Modern-Age-A-History-0199460868](https://web.archive.org/web/20221129154422/https://www.sarasavi.lk/Book/Sri-Lanka-In-The-Modern-Age-A-History-0199460868)
 

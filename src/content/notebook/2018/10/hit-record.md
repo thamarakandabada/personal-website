@@ -175,7 +175,7 @@ While Anchor does a great job at distributing the podcast, their analytics can g
 
 Besides Anchor, we also upload all our episodes to YouTube. We’ve found out that there are quite a few people who like to leave a YouTube tab open on their desktop rather than downloading an entirely new app on their phone to listen to a podcast (especially if they are not regular podcast listeners.)
 
-Uploading to YouTube is quite easy, and self explanatory. To prepare the video I use [iMovie](https://www.apple.com/lae/imovie/). Again, this is the easiest option on Mac, and there are several others you can use depending on your preference.
+Uploading to YouTube is quite easy, and self explanatory. To prepare the video I use [iMovie](https://web.archive.org/web/20181003235836/https://www.apple.com/lae/imovie/). Again, this is the easiest option on Mac, and there are several others you can use depending on your preference.
 
 <figure>
 

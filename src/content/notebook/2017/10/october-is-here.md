@@ -28,7 +28,7 @@ And it turns out that good software is not the only thing they do. I’ve throug
 
 You’d know that it’s harder to keep them motivated and engaged. It turns out most businesses resort to rather impractical methods to keep employees happy. Don’t take it from me, [let Gary Vaynerchuk tell you](https://youtu.be/498VTT1dCYc) why “360-degree reviews are the biggest fucking horse-shit of all time.”
 
-## 4\. Here’s a plug: when I launched [my business](\"https://bearappeal.lk\"), a big part of it’s appeal was the service guarantees we offered.
+## 4\. Here’s a plug: when I launched [my business](https://bearappeal.lk), a big part of it’s appeal was the service guarantees we offered.
 
 We’d promised to refund customers in full if they didn\\'t receive their orders within 5 days, and we offered free returns if they didn\\'t like what they bought, no questions asked. Unbeknownst to us we’ve stumbled upon a golden business rule. [This article](https://hbr.org/1988/07/the-power-of-unconditional-service-guarantees) from HBR explains it all. It’s quite old, but all the more relevant.
 

@@ -12,7 +12,7 @@ topics: ["Website", "IndieWeb", "Digital Garden", "Web Design"]
 
 I'm really leaning in to the idea of treating my website like a [digital garden](https://indieweb.org/digital_garden)—a truly personal corner of the internet. I've made a few changes with this in mind:
 
-1. A new [/garden](https://thamara.co.uk/garden/) page, where I've aggregated links to all sections of the site, such as my blog ([/notebook](https://thamara.co.uk/notebook/)), [/now](https://thamara.co.uk/now/), [/uses](https://thamara.co.uk/uses/), etc. Currently it's very minimal, with a lot of potential to grow as I experiment with new things.
+1. A new [/garden](/slashpages) page, where I've aggregated links to all sections of the site, such as my blog ([/notebook](https://thamara.co.uk/notebook/)), [/now](https://thamara.co.uk/now/), [/uses](https://thamara.co.uk/uses/), etc. Currently it's very minimal, with a lot of potential to grow as I experiment with new things.
 
 2. Started the process of [IndieWeb](https://indieweb.org)-ifying the site. So far, I've added:
     - An [h-card](https://indieweb.org/h-card): the equivalent of a business card on the web, containing key information about myself which makes is possible for feed readers to display my profile.

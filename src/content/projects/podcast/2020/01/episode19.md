@@ -33,7 +33,7 @@ Mahesh is on Twitter at [@MaheshHerath5](https://twitter.com/MaheshHerath5).
 
 11. TESS (Transiting Exoplanet Survey Satellite): [https://tess.mit.edu/](https://web.archive.org/web/20221129132618/https://tess.mit.edu/)
 
-13. _Without Jupiter Home Alone_, Astrobiology Magazine: [https://www.astrobio.net/jupiter-system/without-jupiter-home-alone/](https://web.archive.org/web/20221129132618/https://www.astrobio.net/jupiter-system/without-jupiter-home-alone/)
+13. _Without Jupiter Home Alone_, Astrobiology Magazine: [https://www.astrobio.net/jupiter-system/without-jupiter-home-alone/](https://www.astrobio.net/jupiter-system/without-jupiter-home-alone/)
 
 15. _Earth’s Stabilizing Moon May Be Unique Within Universe_, Space.com: [https://www.space.com/12464-earth-moon-unique-solar-system-universe.html](https://web.archive.org/web/20221129132618/https://www.space.com/12464-earth-moon-unique-solar-system-universe.html)
 

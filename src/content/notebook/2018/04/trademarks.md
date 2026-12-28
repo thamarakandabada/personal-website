@@ -22,7 +22,7 @@ The registration is carried out by the [National Intellectual Property Office (N
 
 The first step is to make sure that the sign you want to trademark is unique. To do this, you have to search the NIPO database. For example, I made sure there were no other brands named Bear Appeal, or using a sign similar to our logo. This search costs LKR 115.
 
-When applying for the trademark, you also have to make sure you’re applying in the correct category. There are [45 different categories](http://www.nipo.gov.lk/Documents/ClassMarks.pdf) (classes) which represent different industries, and the officers at NIPO will help you find the class your mark belongs to. Apparel, for example, belongs to class 25.
+When applying for the trademark, you also have to make sure you’re applying in the correct category. There are [45 different categories](https://web.archive.org/web/20180127112058/http://www.nipo.gov.lk/Documents/ClassMarks.pdf) (classes) which represent different industries, and the officers at NIPO will help you find the class your mark belongs to. Apparel, for example, belongs to class 25.
 
 Once this is done, you have to fill in a 2-page application form (Form M01) and hand it over with a printed copy of the sign you want to trademark, and a photocopy of both. If the trademark is for a company, a signature of a Director is required along with the company seal. The application fee is LKR 3,450.
 

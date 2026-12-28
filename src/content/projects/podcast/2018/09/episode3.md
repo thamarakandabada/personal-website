@@ -41,7 +41,7 @@ With no preparation at all, we sat down to have a chat about the movies we have 
 
 27. _Watchmen_ (graphic novel), by Alan Moore ( Author), Dave Gibbons (Illustrator/Letterer), John Higgins (Colorist): [https://www.goodreads.com/book/show/472331.Watchmen](https://www.goodreads.com/book/show/472331.Watchmen)
 
-29. _300_ (2006), directed by Zack Snyder: [https://www.imdb.com/title/tt0416449/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt0416449/)
+29. _300_ (2006), directed by Zack Snyder: [https://www.imdb.com/title/tt0416449/](https://www.imdb.com/title/tt0416449/)
 
 31. _Batman v Superman: The Fundamental Flaw_, Nerdwriter: [https://youtu.be/38Cy\_Qlh7VM](https://web.archive.org/web/20221129145146/https://youtu.be/38Cy_Qlh7VM)
 
@@ -75,7 +75,7 @@ With no preparation at all, we sat down to have a chat about the movies we have 
 
 61. _Jojo Rabbit_ (coming 2018), directed by Taika Waititi: [https://www.imdb.com/title/tt2584384/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt2584384/)
 
-63. _Lost in Translation_ (2003), directed by Sofia Coppola: [https://www.imdb.com/title/tt0335266/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt0335266/)
+63. _Lost in Translation_ (2003), directed by Sofia Coppola: [https://www.imdb.com/title/tt0335266/](https://www.imdb.com/title/tt0335266/)
 
 65. _RocknRolla_ (2008), directed by Guy Ritchie: [https://www.imdb.com/title/tt1032755/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt1032755/)
 
@@ -83,7 +83,7 @@ With no preparation at all, we sat down to have a chat about the movies we have 
 
 69. _Snatch_ (2000), directed by Guy Ritchie: [https://www.imdb.com/title/tt0208092/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt0208092/)
 
-71. _London has Fallen_ (2016), directed by Babak Najafi: [https://www.imdb.com/title/tt3300542/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt3300542/)
+71. _London has Fallen_ (2016), directed by Babak Najafi: [https://www.imdb.com/title/tt3300542/](https://www.imdb.com/title/tt3300542/)
 
 73. _Geostorm_ (2017), directed by Dean Devlin: [https://www.imdb.com/title/tt1981128/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt1981128/)
 
@@ -99,7 +99,7 @@ With no preparation at all, we sat down to have a chat about the movies we have 
 
 85. _Baby Driver_ (2017), directed by Edgar Wright: [https://www.imdb.com/title/tt3890160/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt3890160/)
 
-87. Baby Driver — Music from the Motion Picture (Playlist on Apple Music): [https://itunes.apple.com/lk/playlist/baby-driver-music-from-the-motion-picture/pl.19941cc8bf3b4c32ae72c6cf98a7201d](https://web.archive.org/web/20221129145146/https://itunes.apple.com/lk/playlist/baby-driver-music-from-the-motion-picture/pl.19941cc8bf3b4c32ae72c6cf98a7201d)
+87. Baby Driver — Music from the Motion Picture (Playlist on Apple Music): [https://itunes.apple.com/lk/playlist/baby-driver-music-from-the-motion-picture/pl.19941cc8bf3b4c32ae72c6cf98a7201d](https://itunes.apple.com/lk/playlist/baby-driver-music-from-the-motion-picture/pl.19941cc8bf3b4c32ae72c6cf98a7201d)
 
 89. _Ant Man_ (2015), directed by Peyton Reed: [https://www.imdb.com/title/tt0478970/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt0478970/)
 
@@ -221,4 +221,4 @@ With no preparation at all, we sat down to have a chat about the movies we have 
 
 207. _Mission: Impossible — Fallout_ (2018, latest movie in the franchise), directed by Christopher McQuarrie: [https://www.imdb.com/title/tt4912910/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt4912910/)
 
-209. _Collateral_ (2004), directed by Michael Mann: [https://www.imdb.com/title/tt0369339/](https://web.archive.org/web/20221129145146/https://www.imdb.com/title/tt0369339/)
+209. _Collateral_ (2004), directed by Michael Mann: [https://www.imdb.com/title/tt0369339/](https://www.imdb.com/title/tt0369339/)

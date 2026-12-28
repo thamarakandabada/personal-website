@@ -23,7 +23,7 @@ Are we living in a simulation? The idea is not a new one. It’s been a sci-fi s
 
 After this episode was published, our friend Nisansa de Silva kindly pointed out a series of interesting considerations we had missed. They are linked below for further reference.
 
-You can find Nisansa’s lengthy thread on Twitter [here](https://web.archive.org/web/20221129140520/https://twitter.com/NisansaDdS/status/1119702320437055488). Below is a list of all the external sources he had cited.
+You can find Nisansa’s lengthy thread on Twitter [here](https://twitter.com/NisansaDdS/status/1119702320437055488). Below is a list of all the external sources he had cited.
 
 ### On The Matrix:
 
@@ -49,4 +49,4 @@ You can find Nisansa’s lengthy thread on Twitter [here](https://web.archive.o
 
 ### On personal realities
 
-1. මගේ ලෝකය (Mage Lokaya, translation: My Own World), by Nalin de Silva: [https://www.goodreads.com/book/show/22728192](https://web.archive.org/web/20221129140520/https://www.goodreads.com/book/show/22728192)
+1. මගේ ලෝකය (Mage Lokaya, translation: My Own World), by Nalin de Silva: [https://www.goodreads.com/book/show/22728192](https://www.goodreads.com/book/show/22728192)

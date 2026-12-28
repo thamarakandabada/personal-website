@@ -21,13 +21,13 @@ Social media is all around us, controlling so many aspects of our lives. For a l
 
 7. More on addiction: Over time people with addiction build up a tolerance, meaning they need larger amounts to feel the effects. (American Psychiatric Association)
 
-9. _The Dopamine Seeking-Reward Loop_, Psychology Today: [https://www.psychologytoday.com/us/blog/brain-wise/201802/the-dopamine-seeking-reward-loop](https://web.archive.org/web/20221129135858/https://www.psychologytoday.com/us/blog/brain-wise/201802/the-dopamine-seeking-reward-loop)
+9. _The Dopamine Seeking-Reward Loop_, Psychology Today: [https://www.psychologytoday.com/us/blog/brain-wise/201802/the-dopamine-seeking-reward-loop](https://www.psychologytoday.com/us/blog/brain-wise/201802/the-dopamine-seeking-reward-loop)
 
 11. _Deep Work_ by Cal Newport: [https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/1455586692](https://web.archive.org/web/20221129135858/https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/1455586692)
 
 13. Quit social media | Dr. Cal Newport | TEDxTysons: [https://youtu.be/3E7hkPZ-HTk](https://web.archive.org/web/20221129135858/https://youtu.be/3E7hkPZ-HTk)
 
-15. _Why Too Much Data Disables Your Decision Making_, Psychology Today: [https://www.psychologytoday.com/us/blog/glue/201212/why-too-much-data-disables-your-decision-making](https://web.archive.org/web/20221129135858/https://www.psychologytoday.com/us/blog/glue/201212/why-too-much-data-disables-your-decision-making)
+15. _Why Too Much Data Disables Your Decision Making_, Psychology Today: [https://www.psychologytoday.com/us/blog/glue/201212/why-too-much-data-disables-your-decision-making](https://www.psychologytoday.com/us/blog/glue/201212/why-too-much-data-disables-your-decision-making)
 
 17. Unfollow everyone on Facebook (script): https://gist.github.com/kiriappeee/03f0f13dd7dad57d9e2d99b2b7d2d2dc#file-unfolloweveryonefb-js-L2
 
@@ -51,6 +51,6 @@ Social media is all around us, controlling so many aspects of our lives. For a l
 
 37. _Is the Answer to Phone Addiction a Worse Phone?_, The New York Times: [https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html](https://web.archive.org/web/20221129135858/https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html)
 
-39. _Declutter_, The World As I See It: [https://thamara.blog/de-clutter-529689558558](https://web.archive.org/web/20221129135858/https://thamara.blog/de-clutter-529689558558)
+39. _Declutter_, The World As I See It: [https://thamara.blog/de-clutter-529689558558](/notebook/2017/11/declutter)
 
-41. _TECH SAVVY with CD and Mirantha_, Anchor: [https://anchor.fm/tech-savvy](https://web.archive.org/web/20221129135858/https://anchor.fm/tech-savvy)
+41. _TECH SAVVY with CD and Mirantha_, Anchor: [https://anchor.fm/tech-savvy](https://anchor.fm/tech-savvy)

@@ -33,9 +33,9 @@ Dilina is on Twitter at [@dili](https://web.archive.org/web/20221129141526/http
 
 11. _Dandubasnamanaya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-dandubasnamanaya-teledrama-videos-1-date.html](https://web.archive.org/web/20221129141526/https://www.lankachannel.com/browse-dandubasnamanaya-teledrama-videos-1-date.html)
 
-13. _Akala Sandya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html](https://web.archive.org/web/20221129141526/https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html)
+13. _Akala Sandya_, directed by Jayantha Chandrasiri: [https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html](https://web.archive.org/web/20191127123047/https://www.lankachannel.com/browse-akala-sandya-teledrama-videos-1-date.html)
 
-15. _Rathu Rosa_ Tele Drama Title Music: [https://youtu.be/Hvpc07\_polo](https://web.archive.org/web/20221129141526/https://youtu.be/Hvpc07_polo)
+15. _Rathu Rosa_ Tele Drama Title Music: [https://youtu.be/Hvpc07\_polo](https://youtu.be/Hvpc07_polo)
 
 17. _Desa Piyagath Kala_ (Live) – Clarence Wijewardena: [https://youtu.be/yBRGWVxZ3ZA](https://web.archive.org/web/20221129141526/https://youtu.be/yBRGWVxZ3ZA)
 
@@ -57,7 +57,7 @@ Dilina is on Twitter at [@dili](https://web.archive.org/web/20221129141526/http
 
 35. Five Sri Lankan Films That Were Banned By The Government, Roar Media: [https://roar.media/english/life/culture-identities/five-sri-lankan-films-that-were-banned-by-the-government/](https://web.archive.org/web/20221129141526/https://roar.media/english/life/culture-identities/five-sri-lankan-films-that-were-banned-by-the-government/)
 
-37. Songs from _Always Breakdown_: [https://youtu.be/ZFj9mMDMy8Y](https://web.archive.org/web/20221129141526/https://youtu.be/ZFj9mMDMy8Y)
+37. Songs from _Always Breakdown_: [https://youtu.be/ZFj9mMDMy8Y](https://youtu.be/ZFj9mMDMy8Y)
 
 39. _ALA (Api Nodanna Live)_: [http://www.watch.lk/entertainment-and-reality-video/sirasa-tv/api-nodanna-live-entertainment-and-reality/117](https://web.archive.org/web/20221129141526/http://www.watch.lk/entertainment-and-reality-video/sirasa-tv/api-nodanna-live-entertainment-and-reality/117)
 
@@ -67,7 +67,7 @@ Dilina is on Twitter at [@dili](https://web.archive.org/web/20221129141526/http
 
 45. _Dosthara Honda Hitha:_ [https://sinhalacartoonworld.blogspot.com/2014/01/dosthara-honda-hitha\_93.html](https://web.archive.org/web/20221129141526/https://sinhalacartoonworld.blogspot.com/2014/01/dosthara-honda-hitha_93.html)
 
-47. _Dekirukana_ (1967–1990): [https://www.imdb.com/title/tt1286756/](https://web.archive.org/web/20221129141526/https://www.imdb.com/title/tt1286756/)
+47. _Dekirukana_ (1967–1990): [https://www.imdb.com/title/tt1286756/](https://www.imdb.com/title/tt1286756/)
 
 49. _Gnana Katha Malli_ Theme Song: [https://youtu.be/1Rm8rDW9du0](https://web.archive.org/web/20221129141526/https://youtu.be/1Rm8rDW9du0)
 
@@ -93,22 +93,22 @@ Dilina is on Twitter at [@dili](https://web.archive.org/web/20221129141526/http
 
 71. _Ganga Dige_ | ගඟ දිගේ with Jackson Anthony: [Episode 1](https://web.archive.org/web/20221129141526/https://youtu.be/1Y8OhHSPDqA)
 
-73. Muthuhara x Thanos meme: [https://twitter.com/KaluMallii/status/1131461885805510656](https://web.archive.org/web/20221129141526/https://twitter.com/KaluMallii/status/1131461885805510656)
+73. Muthuhara x Thanos meme: [https://twitter.com/KaluMallii/status/1131461885805510656](https://twitter.com/KaluMallii/status/1131461885805510656)
 
 75. _Mega Movie Magic_ (1994– ): [https://www.imdb.com/title/tt0108865/](https://web.archive.org/web/20221129141526/https://www.imdb.com/title/tt0108865/)
 
-77. _Splat:_ [Pilot](https://web.archive.org/web/20221129141526/https://youtu.be/kVmCLGS_ITQ)
+77. _Splat:_ [Pilot](https://youtu.be/kVmCLGS_ITQ)
 
 79. _Namayai Paha:_ [Sample episode](https://web.archive.org/web/20221129141526/https://vimeo.com/307646421)
 
 81. _Atapattama:_ [https://www.itntv.lk/magazine/atapattama/](https://web.archive.org/web/20221129141526/https://www.itntv.lk/magazine/atapattama/)
 
-83. _Sellam Gedara:_ [Sample episode](https://web.archive.org/web/20221129141526/https://youtu.be/xyuEYT0f70E)
+83. _Sellam Gedara:_ [Sample episode](https://youtu.be/xyuEYT0f70E)
 
 85. _Saptha Kanya_ (1992) directed by H. D. Premarathne: [https://www.imdb.com/title/tt0108043/](https://web.archive.org/web/20221129141526/https://www.imdb.com/title/tt0108043/)
 
 87. _It’s a Matter of Time_ (1990), directed by Roy de Silva: [https://youtu.be/6KD5W3USVtg](https://web.archive.org/web/20221129141526/https://youtu.be/6KD5W3USVtg)  
-     _It’s a Matter of Love,_ directed by Roy de Silva: [https://youtu.be/MWSn1OgaEyU](https://web.archive.org/web/20221129141526/https://youtu.be/MWSn1OgaEyU)
+     _It’s a Matter of Love,_ directed by Roy de Silva: [https://youtu.be/MWSn1OgaEyU](https://youtu.be/MWSn1OgaEyU)
 
 89. _Nommara 17:_ [https://youtu.be/WTA47DO-lFA](https://web.archive.org/web/20221129141526/https://youtu.be/WTA47DO-lFA)
 
@@ -116,7 +116,7 @@ Dilina is on Twitter at [@dili](https://web.archive.org/web/20221129141526/http
 
 93. _Maha Sinhale Wansakathawa:_ [https://varunamultimedia.com/videos/btv/vmtube2/sinhale-wansa-kathawa.html?1](https://web.archive.org/web/20221129141526/https://varunamultimedia.com/videos/btv/vmtube2/sinhale-wansa-kathawa.html?1)
 
-95. _The Incredible Hulk_ (1978-1982): [https://www.imdb.com/title/tt0077031/](https://web.archive.org/web/20221129141526/https://www.imdb.com/title/tt0077031/)
+95. _The Incredible Hulk_ (1978-1982): [https://www.imdb.com/title/tt0077031/](https://www.imdb.com/title/tt0077031/)
 
 97. _The Incredible Hulk Returns_ (1988): [https://www.imdb.com/title/tt0095368/](https://web.archive.org/web/20221129141526/https://www.imdb.com/title/tt0095368/)
 

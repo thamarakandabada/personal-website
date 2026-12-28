@@ -2,6 +2,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/projects/debas/2023/09/transitional-justice-in-sri-lanka",
+      "destination": "/projects/debas/2023/04/transitional-justice-in-sri-lanka",
+      "permanent": true
+    },
+    {
       "source": "/notebook/sections/everything/rss.xml",
       "destination": "/notebook/sections/everything-else/rss.xml",
       "permanent": true
@@ -13,7 +18,7 @@
     },
     {
       "source": "/no-js-mobile-navigation-menu",
-      "destination": "/notebook/2026/07/no-js-mobile-navigation-menu",
+      "destination": "/notebook/2026/07/no-js-navigation-menu",
       "permanent": true
     },
     {
@@ -93,7 +98,7 @@
     },
     {
       "source": "/couch-to-5k-progress-week-4",
-      "destination": "/notebook/2026/05/couch-to-5k-progress-week-4",
+      "destination": "/notebook/2026/05/couch-to-5k-week-4",
       "permanent": true
     },
     {
@@ -508,7 +513,7 @@
     },
     {
       "source": "/snippets-from-an-incomplete-journal",
-      "destination": "/notebook/2017/10/snippets-from-an-incomplete-journal",
+      "destination": "/notebook/2017/09/snippets-from-an-incomplete-journal",
       "permanent": true
     },
     {
@@ -658,7 +663,7 @@
     },
     {
       "source": "/the-rich-and-the-poor",
-      "destination": "/notebook/2014/06/the-rich-and-the-poor",
+      "destination": "/notebook/2014/05/the-rich-and-the-poor",
       "permanent": true
     },
     {

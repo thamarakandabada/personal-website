@@ -19,7 +19,7 @@ imageAlt: 'decorative thumbnail image with podcast info'
 
 5. UberPool: [https://www.uber.com/en-LK/ride/uberpool/](https://web.archive.org/web/20221129135359/https://www.uber.com/en-LK/ride/uberpool/)
 
-7. Statistics, Department of Motor Traffic: [https://www.motortraffic.gov.lk/web/index.php?option=com\_content&view=article&id=84&Itemid=115&lang=en](https://web.archive.org/web/20221129135359/https://www.motortraffic.gov.lk/web/index.php?option=com_content&view=article&id=84&Itemid=115&lang=en)
+7. Statistics, Department of Motor Traffic: [https://www.motortraffic.gov.lk/web/index.php?option=com\_content&view=article&id=84&Itemid=115&lang=en](https://web.archive.org/web/20191229072138/https://www.motortraffic.gov.lk/web/index.php?option=com_content&view=article&id=84&Itemid=115&lang=en)
 
 9. Sri Lanka Railways Statistics, Ministry of Transport and Civil Aviation: [https://www.transport.gov.lk/web/index.php/en/statistics/sri-lanka-railways.html](https://web.archive.org/web/20221129135359/https://www.transport.gov.lk/web/index.php/en/statistics/sri-lanka-railways.html)
 

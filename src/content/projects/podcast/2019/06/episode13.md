@@ -21,6 +21,6 @@ We’re back after a bit of a hiatus. So much has happened since you last heard 
 
 7. Curious Cat: [https://curiouscat.me/](https://web.archive.org/web/20221129152642/https://curiouscat.me/)
 
-9. Himal’s question on Twitter, “Why do you tweet?”: [https://twitter.com/himalkk/status/1123448366837510144](https://web.archive.org/web/20221129152642/https://twitter.com/himalkk/status/1123448366837510144)
+9. Himal’s question on Twitter, “Why do you tweet?”: [https://twitter.com/himalkk/status/1123448366837510144](https://twitter.com/himalkk/status/1123448366837510144)
 
 11. Episode 6 of The Bad Take, titled _On Digital Demons_: [https://thebadtake.com/episode6/](/projects/podcast/2018/10/episode6)

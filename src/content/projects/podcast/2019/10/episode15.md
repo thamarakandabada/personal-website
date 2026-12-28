@@ -9,7 +9,9 @@ imageAlt: 'decorative thumbnail image with podcast info'
 
 We’re back after a while with another movie episode. This time we talk about the new Joker and the controversy surrounding it. Is it worth the hype?
 
-<audio controls src="/src/projects/podcast/2019/10/episode15.mp3" loading="lazy"></audio>
+<audio controls src="/audio/the-bad-take-episode-15.mp3" preload="none"></audio>
+
+[Download this episode (MP3, 43 MB)](/audio/the-bad-take-episode-15.mp3)
 
 ## Show Notes
 
@@ -21,7 +23,7 @@ We’re back after a while with another movie episode. This time we talk about t
 
 7. Todd Phillips’ filmography: [https://www.imdb.com/name/nm0680846/](https://web.archive.org/web/20221129153525/https://www.imdb.com/name/nm0680846/)
 
-9. _Vanity Fair_ cover story featuring Joaquin Phoenix: [https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story](https://web.archive.org/web/20221129153525/https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story)
+9. _Vanity Fair_ cover story featuring Joaquin Phoenix: [https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story](https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story)
 
 11. Scott Silver’s filmpgraphy: [https://www.imdb.com/name/nm0798788/](https://web.archive.org/web/20221129153525/https://www.imdb.com/name/nm0798788/)
 

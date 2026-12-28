@@ -23,6 +23,6 @@ Religion is a touchy topic, to say the least. It’s a subject many people like 
 
 9. Sam Harris at the Global Atheist Convention 2012: [https://youtu.be/ITTxTCz4Ums](https://youtu.be/ITTxTCz4Ums)
 
-11. Alan Watts on the purpose of meditation: [https://soundcloud.com/thamara-kandabada-200304216/alan-watts-the-purpose-of-meditation](hhttps://soundcloud.com/thamara-kandabada-200304216/alan-watts-the-purpose-of-meditation)
+11. Alan Watts on the purpose of meditation: [https://soundcloud.com/thamara-kandabada-200304216/alan-watts-the-purpose-of-meditation](https://soundcloud.com/thamara-kandabada-200304216/alan-watts-the-purpose-of-meditation)
 
 13. _The Pale Blue Dot_, written (and read in this video) by Carl Sagan: [https://youtu.be/wupToqz1e2g](https://youtu.be/wupToqz1e2g)

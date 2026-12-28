@@ -30,7 +30,7 @@ See, I listen to music primarily for two reasons:
 
 But I’m picky. I wouldn't just listen to any kind of music. For example, I’m a sucker for the sound that a guitar makes. Add some distortion, and I’m a happy camper. On the other hand, I’m not a fan of bass-heavy club beats, or any kind of music that sounds pop-y. I haven’t been exposed to most of the mainstream music that gets produced these days — by choice — and I wish to keep it that way.
 
-Here’s where Tidal has really come in handy. It is how I discovered the brilliant Steely Dan album [Countdown to Ecstasy](https://tidal.com/browse/album/2529576), and Jeff Beck’s [Blow by Blow](https://tidal.com/browse/album/33915149).
+Here’s where Tidal has really come in handy. It is how I discovered the brilliant Steely Dan album [Countdown to Ecstasy](https://web.archive.org/web/20200420002605/https://tidal.com/browse/album/2529576), and Jeff Beck’s [Blow by Blow](https://tidal.com/browse/album/33915149).
 
 The funny thing is, I know nothing about making music. I can’t play any instruments, I can’t sing, and I don’t think I could produce anything electronically if I had the tools. But I seem to have a knack for well produced, well performed music.
 

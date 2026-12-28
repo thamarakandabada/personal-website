@@ -53,7 +53,7 @@ So we got some new recording gear this week and we thought we’d just sit down 
 
 39. _GaryVee Audio Experience_ by Gary Vaynerchuk: [https://www.garyvaynerchuk.com/podcast/](https://web.archive.org/web/20221129141024/https://www.garyvaynerchuk.com/podcast/)
 
-41. Thamara’s blog: [https://thamara.blog/](https://web.archive.org/web/20221129141024/https://thamara.blog/)
+41. Thamara’s blog: [https://thamara.blog/](https://thamara.co.uk/)
 
 43. Himal’s blog: [http://www.himalkk.com/](https://web.archive.org/web/20221129141024/http://www.himalkk.com/)
 

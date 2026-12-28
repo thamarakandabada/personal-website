@@ -24,7 +24,7 @@ This nostalgia was caused by something that I saw online today. Spending a day w
 
 ## When and where?
 
-#RanaviruMeetup will happen on the 25th July at Ranaviru Sevana in Ragama, and a bunch of fellow tweeps are involved in the organising. To help you find the details easier they’ve put up a website [here](http://ranavirumeetup.org/). If you want to join them in Ragama on the 25th, please sign up [here](https://docs.google.com/forms/d/17qx8bhqhcMkyw9wSc2DTP1JC5vuQUsXu-4Dj2d131YI/viewform?c=0&w=1).
+#RanaviruMeetup will happen on the 25th July at Ranaviru Sevana in Ragama, and a bunch of fellow tweeps are involved in the organising. To help you find the details easier they’ve put up a website [here](https://web.archive.org/web/20150718064313/http://ranavirumeetup.org/). If you want to join them in Ragama on the 25th, please sign up [here](https://docs.google.com/forms/d/17qx8bhqhcMkyw9wSc2DTP1JC5vuQUsXu-4Dj2d131YI/viewform?c=0&w=1).
 
 ## You can do more.
 

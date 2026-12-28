@@ -52,7 +52,7 @@ I should declare first and foremost that I do not own any high-end gear that can
 
 - **Headphones:** [Sennheiser HD6XX](https://drop.com/buy/massdrop-sennheiser-hd6xx) (Open Back)
 
-- **Amplifiers:** [Schiit Magni Heresy](https://www.schiit.com/products/magni-1), [Little Dot MKII](https://shenzhenaudio.com/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-amplifier) (switched between occasionally using a [Realistic 42–2110](https://www.ebay.com/p/1301875750) RCA switcher)
+- **Amplifiers:** [Schiit Magni Heresy](https://www.schiit.com/products/magni-1), [Little Dot MKII](https://web.archive.org/web/20210224202959/https://shenzhenaudio.com/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-amplifier) (switched between occasionally using a [Realistic 42–2110](https://www.ebay.com/p/1301875750) RCA switcher)
 
 - **DAC:** [Schiit Modi 3+](https://www.schiit.com/products/modi-1)
 
@@ -72,7 +72,7 @@ It was important to choose music that I knew well. I wanted to use a few records
 
 I ended up listening to the following records:
 
-1. **_Sessions from the 17th Ward_, Amber Rubarth** (2012, Chesky Records), [Apple Music](https://music.apple.com/lk/album/sessions-from-the-17th-ward/557714581), [Spotify](https://open.spotify.com/album/5CPO3cYVybEYsE3w0zezXz?si=lZ9CLGXzQ6KHajtAPtIwxw)
+1. **_Sessions from the 17th Ward_, Amber Rubarth** (2012, Chesky Records), [Apple Music](https://music.apple.com/gb/album/sessions-from-the-17th-ward/1784383233), [Spotify](https://open.spotify.com/album/5CPO3cYVybEYsE3w0zezXz?si=lZ9CLGXzQ6KHajtAPtIwxw)
 
 3. **_Abbey Road Super Deluxe Edition (2019 Remaster)_, The Beatles** (1969, Apple Records), [Apple Music](https://music.apple.com/lk/album/abbey-road-super-deluxe-edition/1474833332), [Spotify](https://open.spotify.com/album/5iT3F2EhjVQVrO4PKhsP8c?si=lnX27J7qS9O8RtoSCN_RSw)
 
@@ -82,17 +82,17 @@ I ended up listening to the following records:
 
 9. **_Heroes_, David Bowie** (1977, RCA Records), [Apple Music](https://music.apple.com/lk/album/heroes-2017-remastered-version/1347894082), [Spotify](https://open.spotify.com/album/4I5zzKYd2SKDgZ9DRf5LVk?si=tgZQQXy2TPOCFTl79gmu4g)
 
-11. **_Blackstar_, David Bowie** (2016, Columbia Records), [Apple Music](https://music.apple.com/lk/album/blackstar/1059043043), [Spotify](https://open.spotify.com/album/2w1YJXWMIco6EBf0CovvVN?si=UgiTiafERt63HWXIfbECGw)
+11. **_Blackstar_, David Bowie** (2016, Columbia Records), [Apple Music](https://music.apple.com/gb/album/blackstar/1676286487), [Spotify](https://open.spotify.com/album/2w1YJXWMIco6EBf0CovvVN?si=UgiTiafERt63HWXIfbECGw)
 
 13. **_Wanderer_, Cat Power** (2018, Domino Recording Company), [Apple Music](https://music.apple.com/gb/album/wanderer/1400247975), [Spotify](https://open.spotify.com/album/28SMXZ4p2uQGJZJpFXw8em?si=IGhetQeJThaS187J-jHIew)
 
 15. **_OK Computer_, Radiohead** (1997, Capitol Records), [Apple Music](https://music.apple.com/lk/album/ok-computer/1097861387), [Spotify](https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE?si=z9EYXXqEQ1WCU9BkVoomgQ)
 
-17. **_Unplugged_, Eric Clapton** (1992, Reprise Records),[Apple Music](https://music.apple.com/lk/album/unplugged-deluxe-edition-live/718185675), [Spotify](https://open.spotify.com/album/3ebyEGol0Abc7VAxYf7vEg?si=tpRv-5cUTlCFh893D21QVw)
+17. **_Unplugged_, Eric Clapton** (1992, Reprise Records),[Apple Music](https://music.apple.com/gb/album/unplugged-deluxe-edition-live/1647261809), [Spotify](https://open.spotify.com/album/3ebyEGol0Abc7VAxYf7vEg?si=tpRv-5cUTlCFh893D21QVw)
 
 19. **_After the Gold Rush_, Neil Young** (1970, Reprise Records), [Apple Music](https://music.apple.com/lk/album/after-the-gold-rush/1015783330), [Spotify](https://open.spotify.com/album/5EVlXlHbRQI8ybuNt4ArXI?si=j0hdM2kISkyVr--42gObSA)
 
-21. **_Unplugged_, Neil Young** (1993, Reprise Records), [Apple Music](https://music.apple.com/lk/album/unplugged/316825923"), [Spotify](https://open.spotify.com/album/5kkLOZAdBpzxTr51DNN3zy?si=GDQbYhCDT2y-eYVL8y8Lpg)
+21. **_Unplugged_, Neil Young** (1993, Reprise Records), [Apple Music](https://music.apple.com/lk/album/unplugged/316825923), [Spotify](https://open.spotify.com/album/5kkLOZAdBpzxTr51DNN3zy?si=GDQbYhCDT2y-eYVL8y8Lpg)
 
 ![A screenshot showing my recently played albums, which includes some of the albums listed above](images/1_2rsVa5G0fwn7t39WngP92A.webp)
 
