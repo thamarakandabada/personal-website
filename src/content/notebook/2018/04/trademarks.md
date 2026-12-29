@@ -14,7 +14,7 @@ _This is one in a series of posts where I document my startup journey. If you ju
 
 * * *
 
-We recently applied to trademark Bear Appeal, and I thought I should share some specifics for the benefit of anyone who’s plannig to do the same with their brand.
+We recently applied to trademark Bear Appeal, and I thought I should share some specifics for the benefit of anyone who’s planning to do the same with their brand.
 
 If anyone is thinking about applying for a trademark here in Sri Lanka, the process is surprisingly easy.
 

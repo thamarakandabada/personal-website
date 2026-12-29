@@ -40,7 +40,7 @@ We're only halfway through the year, and it's far too early to pick my favourite
 
 These are all very different films, but I find that an interesting thread connects them all: they deal with the passage of time and how that shapes memory. There is a wistful quality to these films, and a sense of unbearable longing. [I tried to put this into words](/notebook/2026/02/memory/) a while ago, but they must be seen with your own eyes to be fully appreciated.
 
-Watching _My Father's Shadow_ also prompted me to see Akinola Davis Jr.'s short film [_Lizard_](https://letterboxd.com/film/lizard-2020/). You can see a young filmmaker with a unique voice fully coming into his own through the arc of these two films. I'm excited to see what he makes next.
+Watching _My Father's Shadow_ also prompted me to see Akinola Davies Jr.'s short film [_Lizard_](https://letterboxd.com/film/lizard-2020/). You can see a young filmmaker with a unique voice fully coming into his own through the arc of these two films. I'm excited to see what he makes next.
 
 _Romería_ reminded me of Charlotte Wells' [_Aftersun_](https://letterboxd.com/film/aftersun/), my favourite film of 2022. I must admit, I may be seeing _Aftersun_'s DNA everywhere because it is a film I adore, but some of the parallels are too obvious to ignore, in a spiritual successor sort of way. _H is for Hawk_ did for me perfectly what [_Hamnet_](https://letterboxd.com/film/hamnet/) failed to do last year: sentimentality.
 
@@ -66,7 +66,7 @@ On the lighter side, I thought Richard Linklater's _Nouvelle Vague_ perfectly ca
 
 Steven Soderbergh must be the hardest-working man in Hollywood. His output has been prolific to say the least; his versatility as a filmmaker being proven over and over again with each new release. I wasn't a fan of last year's [_Presence_](https://letterboxd.com/film/presence-2024/) (and I never saw [_Black Bag_](https://letterboxd.com/film/black-bag-2025/)), but I see it as a minor work, a blip, in an illustrious career that has brought us many unforgettable cinematic experiences.
 
-In _The Christophers_, Ian McKellen plays a washed-up painter in the eve of his life and legacy, cantankerous and eccentric, holed up in a London flat. He is a joy to watch (not to take anything away from the excellent Michaela Coel, who holds her own next to a veritable legend) and I cannot imagine anyone else in this role. It is such an English film for an American director to have taken on, but we all know that Soderbergh is not one to shy away from a challenge.
+In _The Christophers_, Ian McKellen plays a washed-up painter on the eve of his life and legacy, cantankerous and eccentric, holed up in a London flat. He is a joy to watch (not to take anything away from the excellent Michaela Coel, who holds her own next to a veritable legend) and I cannot imagine anyone else in this role. It is such an English film for an American director to have taken on, but we all know that Soderbergh is not one to shy away from a challenge.
 
 [_The Christophers_](https://letterboxd.com/film/the-christophers/)
 
@@ -82,7 +82,7 @@ While I appreciated the artistry of his previous film [_Enys Men_](https://lette
 
 Apart from the films listed above, I also enjoyed [_The Drama_](https://letterboxd.com/film/the-drama/), an uncomfortable "comedy" about an engaged couple whose wedding plans go off the rails after a secret is revealed. [_TRAD_](https://letterboxd.com/film/trad/) was a charming Irish film with music at its heart, and [_The Stranger_](https://letterboxd.com/film/the-stranger/) brought Albert Camus' novel to life with great flair.
 
-![Benjamin Voisin and Rebecca Marder in a still from the The Stranger, the former laying his head on the latter's torso, looking at her as she sunbathes with her eyes closed.](images/l_etranger.jpg)
+![Benjamin Voisin and Rebecca Marder in a still from The Stranger, the former laying his head on the latter's torso, looking at her as she sunbathes with her eyes closed.](images/l_etranger.jpg)
 
 <figcaption>Benjamin Voisin and Rebecca Marder in _The Stranger_. Photo courtesy of La Biennale di Venezia.</figcaption>
 

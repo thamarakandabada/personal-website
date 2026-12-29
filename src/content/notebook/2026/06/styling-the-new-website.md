@@ -20,6 +20,6 @@ I don’t want the site to be JS-heavy, but to know what minimal JS to use, I ne
 
 For this reason I’ve started a [Responsive Web Design certification](https://www.freecodecamp.org/learn/responsive-web-design-v9/) at freeCodeCamp. It will take me through the basics of HTML (which I wouldn’t mind a refresher on), CSS, and some JavaScript. I’m hoping this course would suffice; if it doesn’t fCC also has a [certification on JavaScript](https://www.freecodecamp.org/learn/javascript-v9/) which will allow me to do a deep dive into the language.
 
-It’s easy when you start a new project like this to imagine what the end product looks like, and if you’re me, to try to achieve that end state as soon as possible. But the reality is, if I want to get anyhwere close to the polish of the TAL website, it’s going to take months (or more) of tinkering. I need to accept that having a personal website is always going to be WIP project, and that the tinkering itself is the reward.
+It’s easy when you start a new project like this to imagine what the end product looks like, and if you’re me, to try to achieve that end state as soon as possible. But the reality is, if I want to get anywhere close to the polish of the TAL website, it’s going to take months (or more) of tinkering. I need to accept that having a personal website is always going to be a WIP project, and that the tinkering itself is the reward.
 
 [Follow my progress here](/notebook/topics/the-great-astro-migration-of-2026/).

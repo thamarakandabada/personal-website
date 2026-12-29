@@ -48,11 +48,11 @@ And they shouldn’t. As cool and sexy Silicon Valley has made “ideas” sound
 
 Had I told my friends that I was going to start an IoT company, or something in AI, or even something as common as web development, I would have sounded cool and hip. And I would have sounded cool despite how far-fetched and other-worldly these business ideas actually were; despite the fact that I effectively knew nothing about the technologies involved therein.
 
-Selling a commodity just doesn’t sound sexy. It doesn’t have a the proverbial startup flair to it. And so in my friends’ eyes, I’d immediately lose my sizzle the moment “men’s grooming” came out of my mouth. My _Startup Founder_ pedestal would collapse and I’d be reduced to a _Mudalali_ (the common merchant, in Sinhalese.)
+Selling a commodity just doesn’t sound sexy. It doesn’t have the proverbial startup flair to it. And so in my friends’ eyes, I’d immediately lose my sizzle the moment “men’s grooming” came out of my mouth. My _Startup Founder_ pedestal would collapse and I’d be reduced to a _Mudalali_ (the common merchant, in Sinhalese.)
 
 “You’re the last person I thought I’d hear talking about grooming, fashion and fabrics and all this stuff”, my friends would tell me. What amuses me is that they completely miss the bigger picture. I’m not in the business of selling t-shirts at all. I’m selling convenience.
 
-Let me try to explain. It’s easy to label Uber as a ride-hailing app. What many people don’t realize — even as they benefit from it — is that Uber’s business is not in taxis. It’s in saving commuters’ time. Similarly, AirBnB doesn’t rent apartments, they sell the ease of renting them. Facebook doesn’t sell data (to advertisers.) They sell users’ attention.
+Let me try to explain. It’s easy to label Uber as a ride-hailing app. What many people don’t realise — even as they benefit from it — is that Uber’s business is not in taxis. It’s in saving commuters’ time. Similarly, AirBnB doesn’t rent apartments, they sell the ease of renting them. Facebook doesn’t sell data (to advertisers.) They sell users’ attention.
 
 The taxis, the apartments and the data are simply the fronts to much bigger business visions. These visions are where all the value is.
 
@@ -60,7 +60,7 @@ At [Bear Appeal](https://bearappeal.lk), we offer free shipping to all our custo
 
 The t-shirts (and all other clothing items) are just a front. The beauty of this is that we can extend this business model of selling convenience to any commodity we want, be it food, groceries, medicine, or otherwise. The possibilities are endless.
 
-This is the appeal of an unsexy business. It’s practical. And if you’re willing to get creative and experiment with it, even though you won’t have a a bunch of investors chasing you whose money you’d conveniently end up burning through if you sold them your hot idea, you’d probably end up building a strong engine for long term growth.
+This is the appeal of an unsexy business. It’s practical. And if you’re willing to get creative and experiment with it, even though you won’t have a bunch of investors chasing you whose money you’d conveniently end up burning through if you sold them your hot idea, you’d probably end up building a strong engine for long term growth.
 
 This is the appeal of Bear Appeal.
 

@@ -77,9 +77,9 @@ Here it comes again, I can’t think of anything to write. I guess the only way 
 
 Alright. Yesterday was bad but I think today will turn out to be ok.
 
-We were supposed to go an meet a potential underwear supplier today, but that will not happen. I need to call him and see if it’s actually possible to develop an underwear from scratch for us, and what it would cost. If the cost is unbearable for us at this point, there’s no point going and meeting him.
+We were supposed to go and meet a potential underwear supplier today, but that will not happen. I need to call him and see if it’s actually possible to develop an underwear from scratch for us, and what it would cost. If the cost is unbearable for us at this point, there’s no point going and meeting him.
 
-Since we made a lot of sales yesterday, today there’s a lot of fulfillment to do. In the morning I will go to \[redacted\], print \[redacted\]’s birthday card, and then return to Pavithra’s place. There I will need to pack \[redacted\]’s, \[redacted\]’s, \[redacted\]’s and \[redacted\]’s orders. Then I need to go to the post office and send through \[redacted\]’s order and \[redacted\]’s and \[redacted\]’s birthday cards. After this I will visit \[redacted\] to deliver \[redacted\]’s order.
+Since we made a lot of sales yesterday, today there’s a lot of fulfilment to do. In the morning I will go to \[redacted\], print \[redacted\]’s birthday card, and then return to Pavithra’s place. There I will need to pack \[redacted\]’s, \[redacted\]’s, \[redacted\]’s and \[redacted\]’s orders. Then I need to go to the post office and send through \[redacted\]’s order and \[redacted\]’s and \[redacted\]’s birthday cards. After this I will visit \[redacted\] to deliver \[redacted\]’s order.
 
 Tomorrow in the morning we will go to \[redacted\], depending on what answer we get from \[redacted\] today about the cost. After that we will have to deliver \[redacted\]’s order and then go and collect the new v-necks from \[redacted\].
 
@@ -91,7 +91,7 @@ Missed two days again, but here we are.
 
 Last Friday I received a call from \[redacted\] and she said they’re willing to do the underwear for us for \[redacted\]. Better still, we only have to buy \[redacted\] pieces. Next week we’re meeting to see a sample and then we will proceed.
 
-Apart from that things are going on normally. We are making a little more sales and it seems like the word has been spread. There were several people whome we don’t know who bought from us dung the past week. I think it’s important to commit disproportionately to serve these people in the best way we can.
+Apart from that things are going on normally. We are making a little more sales and it seems like the word has been spread. There were several people whom we don’t know who bought from us dung the past week. I think it’s important to commit disproportionately to serve these people in the best way we can.
 
 ## August 7
 

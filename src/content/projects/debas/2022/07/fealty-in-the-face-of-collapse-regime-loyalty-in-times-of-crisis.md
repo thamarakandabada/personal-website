@@ -7,7 +7,7 @@ authorPhotoUrl: 'images/WhatsApp-Image-2022-07-05-at-8.52.48-AM.jpeg'
 authorPhotoAlt: 'Profile photo of Shakthi De Silva'
 imageUrl: 'images/50906881793_04a6229af4_o.jpg'
 imageAlt: 'Helicopters doing a flyby at the Sri Lankan Independence Day Parade. The Lotus Tower can be seen in the background.'
-imageCaption: '“Independence Day Parade Fly Past : Bell 212 & 412” is copyright (c) 2022 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageCaption: '“Independence Day Parade Fly Past : Bell 212 & 412” is copyright (c) 2022 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---

@@ -12,7 +12,7 @@ topics: ["Productivity", "Distractions", "Habits"]
 
 I’ve always had an interesting relationship with clutter.
 
-I dislike it in any form absolutely and utterly, or so I think. I spend time tidying up my work and living spaces, to a point where every single item has it’s own designated place. The idea is that once used, everything will be put back where they belong. I feel rather good about myself, doing this de-cluttering exercise, and I expect these spaces to stay tidy and organized every day.
+I dislike it in any form absolutely and utterly, or so I think. I spend time tidying up my work and living spaces, to a point where every single item has its own designated place. The idea is that once used, everything will be put back where they belong. I feel rather good about myself, doing this de-cluttering exercise, and I expect these spaces to stay tidy and organised every day.
 
 You know where this is going: _it never happens_.
 
@@ -24,13 +24,13 @@ But this was a month ago. This is what it looks like now.
 
 ![My iPhone homescreen, with no icons in the middle. On the dock, there is an "Apps" folder, the Messages app, the Phone app, and the "Spark" email app](images/1_N1dFsAcbAxRJJyqzLFGHcQ-576x1024.webp)
 
-There are no apps in the home screen — and the notification badge count was just 1 at the time I took this screenshot. During any time of the day, it doesn\\'t go beyond anything humanly possible to deal with.
+There are no apps in the home screen — and the notification badge count was just 1 at the time I took this screenshot. During any time of the day, it doesn't go beyond anything humanly possible to deal with.
 
 I’ve [already written about](/notebook/2017/10/a-challenge-for-the-next-30-days/) how this happened. So here’s an update, after 30+ days of using the phone like this.
 
 ## Notifications
 
-I’ve disabled notifications for almost all the apps. The exceptions are ones that require immdiate attention, which in my case are:
+I’ve disabled notifications for almost all the apps. The exceptions are ones that require immediate attention, which in my case are:
 
 1. **Twitter,** with some slight in-app modifications that blocks almost all notifications from my personal account while allowing notifications from the business account (@bearappeal) to come through.
 
@@ -72,7 +72,7 @@ Although I haven’t quantified it, I know for a fact that I spend far less time
 
 As I’ve mentioned in the [earlier post](/notebook/2017/10/a-challenge-for-the-next-30-days/), removing all apps from the home screen meant I had to rely on Spotlight search for almost everything. I was a little hesitant at first, since I have a 2-year-old, filled-up-to-the-brim 16GB device. And I known Spotlight to be slow on my phone in the past.
 
-It still is, but boy was wrong about it’s capabilities. Now I use it to launch apps faster (because swiping throough the Apps folder is slower still), search the web and the App Store, search within messages and emails, etc.
+It still is, but boy was wrong about it’s capabilities. Now I use it to launch apps faster (because swiping through the Apps folder is slower still), search the web and the App Store, search within messages and emails, etc.
 
 I stumbled upon a hack, too. If you stop Spotlight from indexing Slack, [it will become a tad bit faster](https://pxlnv.com/linklog/slack-indexing-spotlight/).
 

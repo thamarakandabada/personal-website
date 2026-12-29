@@ -22,7 +22,7 @@ That’s Arnold Schwarzenegger. He goes on to explain the why and the how, [in t
 
 I wouldn’t call [Kylie Jenner](https://www.forbes.com/sites/forbesdigitalcovers/2018/07/11/how-20-year-old-kylie-jenner-built-a-900-million-fortune-in-less-than-3-years/), or anyone else, ‘self-made’ for this reason.
 
-This shouldn’t disqualify her or anyone else born into wealth from being recognized for what they’ve achieved. The circumstances of one’s birth are out of one’s control.
+This shouldn’t disqualify her or anyone else born into wealth from being recognised for what they’ve achieved. The circumstances of one’s birth are out of one’s control.
 
 She has clearly used her family’s wealth and influence to build an empire and carve out an identity of her own. Compared to most trust fund babies who squander their parents’ money I think what she has achieved is rather admirable.
 

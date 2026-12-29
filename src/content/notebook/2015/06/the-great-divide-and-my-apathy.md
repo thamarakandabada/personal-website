@@ -10,7 +10,7 @@ sections: ["Everything Else"]
 topics: ["Politics", "Religion", "Society"]
 ---
 
-I have been away for 5 months. Away from blogging. Several blog-worthy things happened in those 5 months. Sri Lankans said yes to 19, the Irish said yes to gay marriage, David Cameron embraced victory, Birdman won Best Picture and Nepal lost 8,000 lives overnight. Atop all of that, ISIS is still up on its feet, the Rohingyas endure the unendurable, African refugees are left to die stranded in European waters and Black kids are robbed of their “American Dream” everyday.
+I have been away for 5 months. Away from blogging. Several blog-worthy things happened in those 5 months. Sri Lankans said yes to 19, the Irish said yes to gay marriage, David Cameron embraced victory, Birdman won Best Picture and Nepal lost 8,000 lives overnight. Atop all of that, ISIS is still up on its feet, the Rohingyas endure the unendurable, African refugees are left to die stranded in European waters and Black kids are robbed of their “American Dream” every day.
 
 Think about it, what is more intriguing in the world stage than a political win, a show of democracy, a brilliant work of art or even a devastating earthquake? A single horrifying, blood-curdling act of one man against another whom he deems inferior.
 
@@ -28,7 +28,7 @@ We all have our rituals, our cultures that we fight to protect and our histories
 
 Only when we’re ready to believe that another’s faith, skin colour and language is good as ours will we build this borderless village we’re dreaming of.
 
-Is such a union possible, I do not know. I honestly can’t tell. The human mind is as unpredictable as the state of a electron, but what is known for certain is that every man is willing to become an island unto himself for pure selfish gain.
+Is such a union possible, I do not know. I honestly can’t tell. The human mind is as unpredictable as the state of an electron, but what is known for certain is that every man is willing to become an island unto himself for pure selfish gain.
 
 In such times one can only be as concerned as Kurt Cobain.
 

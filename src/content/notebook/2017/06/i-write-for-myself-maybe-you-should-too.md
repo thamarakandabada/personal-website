@@ -40,7 +40,7 @@ I was feeling rather good about myself at this point. I had scored my first vict
 
 Again in May I was approached on Twitter by an Indian media outlet named [IndiaPost Live](https://www.facebook.com/indiapostlive/). For some reason, they had chosen me to represent Sri Lanka in a panel discussed that would be streamed live on their online TV channel. I accepted.
 
-On the program I found myself talking about policy matters that I had never even give any serious thought to. I was faking it like a champ.
+On the programme I found myself talking about policy matters that I had never even give any serious thought to. I was faking it like a champ.
 
 There, another victory.
 
@@ -60,7 +60,7 @@ I was going to do two kinds of writing. **a)** Deconstructing and trying to unde
 
 ### Things I wanted to understand
 
-As do many of you, I come across all kinds of fascinating things in books, movies, and on the internet. I end up not giving any second thoughts to and forgetting many of these. I wanted to to change this, and the solution for me was to write them down.
+As do many of you, I come across all kinds of fascinating things in books, movies, and on the internet. I end up not giving any second thoughts to and forgetting many of these. I wanted to change this, and the solution for me was to write them down.
 
 Instead of simply documenting the things I was intrigued by, I decided to dig deeper in to each topic, and deconstruct them in the hope of understanding those concepts better, much like I did with international politics back when I started to blog. In this vein, the [Stanford Prison Experiment](http://www.prisonexp.org) became the basis of my post [_What Does a Prison and a University have in Common?_](/notebook/2017/02/what-does-a-prison-and-a-university-have-in-common/), and the movie [_Arrival_](http://www.imdb.com/title/tt2543164/) took me down a deep rabbit hole that manifested itself in the post [_The Perils of Determinism_](/notebook/2017/03/the-perils-of-determinism/).
 

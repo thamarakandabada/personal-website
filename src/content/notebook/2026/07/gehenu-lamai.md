@@ -18,4 +18,4 @@ You can brand the film an innocent coming of age tale, yet it deals with some he
 
 I had hoped for a wider release back in November. It’s a shame the film had played to mostly empty theatres given the early morning showtimes. A physical release is perhaps too much to ask, but [_Bambaru Awith_](https://letterboxd.com/film/bambaru-awith/) got one (which I had to order from France, of all places), so we live in hope.
 
-For those not in Belfast, the film will soon be available to stream on [BFI Player](https://player.bfi.org.uk/subscription/film/watch-the-girls-gehenu-lamai-1977-online) very soon. If you happen to be in Belfast between 25-29 July, do join us.
+For those not in Belfast, the film will be available to stream on [BFI Player](https://player.bfi.org.uk/subscription/film/watch-the-girls-gehenu-lamai-1977-online) very soon. If you happen to be in Belfast between 25-29 July, do join us.

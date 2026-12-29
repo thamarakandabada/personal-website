@@ -111,7 +111,7 @@ Let's look at the individual tiles in detail. Each one is populated with the fol
 
 Each tile has a subtle green or blue accent on the left hand border—green for 4K, and blue for 1080p.
 
-There are two types of tiles: standard tiles for individual titles, and expandable tiles to allowed nested titles (for film collections.)
+There are two types of tiles: standard tiles for individual titles, and expandable tiles to allow nested titles (for film collections.)
 
 ![A screenshot of the two types of tiles, standard and expandable ](images/Screenshot-2026-03-04-at-20.41.15-scaled.png)
 
@@ -153,7 +153,7 @@ The stats dashboard is designed in tiled sections to improve visibility. The sec
 
 ### Overview
 
-![A screenshot showing a stats overview including number of titles, number directors, and a bar chart of titles by decade](images/image_2026-03-04_112410585.png)
+![A screenshot showing a stats overview including number of titles, number of directors, and a bar chart of titles by decade](images/image_2026-03-04_112410585.png)
 
 ### Top directors
 
@@ -191,7 +191,7 @@ I wanted to make the Wishlist view-only for all external visitors, with me retai
 
 ![A screenshot of the Wishlist showing my view when logged in](images/Screenshot-2026-03-04-at-21.40.20-scaled.png)
 
-![A screenshot of the Wishlit showing other visitors' view](images/Screenshot-2026-03-04-at-21.40.04-scaled.png)
+![A screenshot of the Wishlist showing other visitors' view](images/Screenshot-2026-03-04-at-21.40.04-scaled.png)
 
 I've also implemented basic checks to:
 

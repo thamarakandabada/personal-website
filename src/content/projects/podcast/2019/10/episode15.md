@@ -25,7 +25,7 @@ We’re back after a while with another movie episode. This time we talk about t
 
 9. _Vanity Fair_ cover story featuring Joaquin Phoenix: [https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story](https://www.vanityfair.com/hollywood/2019/10/joaquin-phoenix-cover-story)
 
-11. Scott Silver’s filmpgraphy: [https://www.imdb.com/name/nm0798788/](https://web.archive.org/web/20221129153525/https://www.imdb.com/name/nm0798788/)
+11. Scott Silver’s filmography: [https://www.imdb.com/name/nm0798788/](https://web.archive.org/web/20221129153525/https://www.imdb.com/name/nm0798788/)
 
 13. Incel: [https://en.wikipedia.org/wiki/Incel](https://web.archive.org/web/20221129153525/https://en.wikipedia.org/wiki/Incel)
 

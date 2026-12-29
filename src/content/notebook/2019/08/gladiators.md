@@ -16,7 +16,7 @@ I could convince myself to be amused by the novelty of this in a local context, 
 
 You may have noticed this with the Americans. These debates quickly tumble down an abyss of [acrimony](https://twitter.com/SamHarrisOrg/status/1156783862761979904). Policy always ends up being a thin veil for crass ad hominem attacks. Yet, as garrulous as they are, they make for good TV.
 
-To draw a grim parallel, think of the gladiators of yore, and the masses who were drawn to those fights. People cheered on as bodies were hewn to pieces and punctured with holes. These were public spectacles of unimaginable scale. [A brillliant audio essay](https://www.dancarlin.com/product/hardcore-history-61-blitz-painfotainment/) on this was done by Dan Carlin for his podcast _Harcore History_.
+To draw a grim parallel, think of the gladiators of yore, and the masses who were drawn to those fights. People cheered on as bodies were hewn to pieces and punctured with holes. These were public spectacles of unimaginable scale. [A brilliant audio essay](https://www.dancarlin.com/product/hardcore-history-61-blitz-painfotainment/) on this was done by Dan Carlin for his podcast _Hardcore History_.
 
 But they’re unimaginable now only because in the course of history, we have somehow worked out our fetish for gore and up-close violence.
 

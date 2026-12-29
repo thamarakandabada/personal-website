@@ -4,7 +4,7 @@ imageAlt: 'A promotional photo of the comedy trio; they''re wearing tuxedos and 
 label: 'Comedy'
 title: 'Foil, Arms & Hog'
 support: ''
-description: 'The Irish comedy trio Foil, Arms & Hog brought their signature skits to Belfast on their "Skittish" tour. It was am excellent evening full of laughs.'
+description: 'The Irish comedy trio Foil, Arms & Hog brought their signature skits to Belfast on their "Skittish" tour. It was an excellent evening full of laughs.'
 venue: 'Grand Opera House'
 date: 2025-04-17
 city: 'Belfast'

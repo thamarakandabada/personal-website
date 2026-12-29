@@ -22,7 +22,7 @@ But my newfound bravery persisted.
 
 As much as it seems like a snap decision, it wasn’t. I had wanted to start up for myself for some time. I had known. Yet, the speed at which the events of February 13th went by was not something I had expected.
 
-A tedious amount of lierature about entrepreneurship gets produced everyday. It’s overly-romanticized to the point of insanity. Everyone wants to be an entrepreneur, it’s the new hot thing. Even though most would never make the leap of leaving behind a stable job to court uncertainty, they’re almost always left wrapped in a thin veil of guilt, and inexplicable regret, for not being audacious enough. The literature intimidates easily.
+A tedious amount of literature about entrepreneurship gets produced every day. It’s overly-romanticised to the point of insanity. Everyone wants to be an entrepreneur, it’s the new hot thing. Even though most would never make the leap of leaving behind a stable job to court uncertainty, they’re almost always left wrapped in a thin veil of guilt, and inexplicable regret, for not being audacious enough. The literature intimidates easily.
 
 I have to shamelessly admit that I’ve been fascinated by this literature. But I did make the leap.
 
@@ -32,7 +32,7 @@ One thing a colleague said to me on my last day has stuck with me:
 
 <blockquote>Not every dreamer is a doer, and not every doer is a dreamer. You have the deadly combination of being both a dreamer and a doer.</blockquote>
 
-February 13th was when I finally realized that I should stop dreaming and start doing. While both these ingredients matter, there are points in life when you should choose to have a strong taste of the one over the other. There is no formula to find the perfect mix for this dose. The best you can do is follow your intuition.
+February 13th was when I finally realised that I should stop dreaming and start doing. While both these ingredients matter, there are points in life when you should choose to have a strong taste of the one over the other. There is no formula to find the perfect mix for this dose. The best you can do is follow your intuition.
 
 And that’s what I did.
 

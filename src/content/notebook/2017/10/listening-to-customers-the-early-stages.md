@@ -18,9 +18,9 @@ There’s one decisive reality we’ve had to come to terms with during the past
 
 <blockquote>Fall in love with your customers, not your product.</blockquote>
 
-This sounds rather counter-intuitive. Needless to say, a business is a labour of love and founders put in a tremendous amount of effort to make things work. Many businesses start off with a a grand idea for a product or service that could change, for good, the way an industry operates. This idea itself is mostly a product of the founders’ view of how the world should be. From all the stories we’ve heard, and from what we’ve been through ourselves, we know this to be true.
+This sounds rather counter-intuitive. Needless to say, a business is a labour of love and founders put in a tremendous amount of effort to make things work. Many businesses start off with a grand idea for a product or service that could change, for good, the way an industry operates. This idea itself is mostly a product of the founders’ view of how the world should be. From all the stories we’ve heard, and from what we’ve been through ourselves, we know this to be true.
 
-So when you’re a business just starting off, romanticizing your product is a lot easier to do than listening to your clients. At least this was the case for us. We assigned a certain (irrationally high, I should add) value to our own products even before we had heard any feedback from actual customers.
+So when you’re a business just starting off, romanticising your product is a lot easier to do than listening to your clients. At least this was the case for us. We assigned a certain (irrationally high, I should add) value to our own products even before we had heard any feedback from actual customers.
 
 Based on this arbitrary status, we produced content that we used over and over again to communicate our value proposition. For instance, you could have seen the following copy on ur website until the very end of the last month:
 
@@ -50,7 +50,7 @@ On some occasions, were quite certain that we did not deserve the praise we rece
 
 Not all these conversations ended at hurling compliments at us. Some have driven very important decisions. For instance, the first batch of t-shirts we made were not the best in terms of dimensions — especially the hight and the neckband — customers told us this. For the next production, we found a better supplier who fixed this problem for us.
 
-These interactions have also led us down paths we didn’t pay any attention to when we started out. Initially, all our communication was tailored towards men, and we identified as a men’s clothing brand. But it turned out that 11% of our customers were ladies. This didn’t warrant a U-turn, of course, but we realized that we had the potential to cater to a niche crowd of ladies who preferred loose-fitting t-shirts and colorful socks.
+These interactions have also led us down paths we didn’t pay any attention to when we started out. Initially, all our communication was tailored towards men, and we identified as a men’s clothing brand. But it turned out that 11% of our customers were ladies. This didn’t warrant a U-turn, of course, but we realised that we had the potential to cater to a niche crowd of ladies who preferred loose-fitting t-shirts and colourful socks.
 
 ![An exchange with a female customer who is asking for smaller sizes of t-shirts](images/1oWFyIZMpo4JZMmEBFucroQ-825x1024.webp)
 
@@ -58,19 +58,19 @@ In this screenshot of the thread I’ve posted above, for example, there are sev
 
 1. Introduce new sizes that will fit ladies better
 
-3. Introduce more colors
+3. Introduce more colours
 
 5. Keep the unisex shape of the t-shirts as is
 
 7. (And finally, although not explicit,) communicate our value proposition towards ladies a little more
 
-We didn’t start calling ourselves a unisex brand explicitly, but we did loose the “mens” part right away. Now we call ourselves a “basics clothing brand,” with no gender specification at all.
+We didn’t start calling ourselves a unisex brand explicitly, but we did lose the “mens” part right away. Now we call ourselves a “basics clothing brand,” with no gender specification at all.
 
 These insights are priceless. In this particular case our listening habit helped us widen our market size, but the possibilities are only just beginning to unfold. I’m certain we only stand to gain if we keep doing this.
 
 All these dopamine boosts help us keep going, but every now and then, we hear of things that truly humble us. In the most basic form these are less enthusiastic (and often delayed) responses like this:
 
-![A reponse from a customer who says the clothes are comfortable but needs to see how they fare after a wash](images/1SMvstkeawIgxrV2r_w2vIQ.webp)
+![A response from a customer who says the clothes are comfortable but needs to see how they fare after a wash](images/1SMvstkeawIgxrV2r_w2vIQ.webp)
 
 Or the ones that remind us we shouldn’t make promises we cannot keep:
 

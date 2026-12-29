@@ -10,7 +10,7 @@ sections: ["Life"]
 topics: ["Travel", "Nature", "Northern Ireland", "Walking","Outdoors", "North Coast"]
 ---
 
-It is finally spring in Northern Ireland. The threat of sudden rainfall never _really_ goes away, but it's sunnier than usual. We decided to take advantage of the good weather last weekend, by venturing outdoors see a part of the country we haven't seen before. We had planned the excursion a few weeks in advance. Our destination was The Gobbins.
+It is finally spring in Northern Ireland. The threat of sudden rainfall never _really_ goes away, but it's sunnier than usual. We decided to take advantage of the good weather last weekend, by venturing outdoors to see a part of the country we haven't seen before. We had planned the excursion a few weeks in advance. Our destination was The Gobbins.
 
 It's not so unusual as Irish/Northern Irish place names go. The Gobbins, from the Irish _Gobán_, meaning "headland," is aptly named. It is a walk along the basalt cliffs of the north coast of the country, promising wonderful views and more than a sense of adventure.
 
@@ -38,7 +38,7 @@ The walk begins on a craggy shore, past a few farms. On a clear day, like the on
 
 The entrance to the walking path is closed off. The padlocked gate can only be opened by a guide, and once you enter through Wise's Eye—a hole bored in the rock, named after the path's creator Berkeley Deane Wise— it is clear why it remains under lock and key.
 
-The original path was paved on the cliff face by chiseling away at bare rock by hand, and building bridges across certain sections. The path opened in 1902. Some of the original wrought iron fenceposts and supports can still be seen along the path, although it is now secured with new fencing and bridges made with marine-grade steel. Even with modern safety precautions, carelessness can cause serious injury on the path.
+The original path was paved on the cliff face by chiselling away at bare rock by hand, and building bridges across certain sections. The path opened in 1902. Some of the original wrought iron fenceposts and supports can still be seen along the path, although it is now secured with new fencing and bridges made with marine-grade steel. Even with modern safety precautions, carelessness can cause serious injury on the path.
 
 The story of the path's conception is quite fascinating, and there's a great roundup of it on the visitor centre's website [here](https://www.thegobbinscliffpath.com/the-gobbins-story/).
 
@@ -59,7 +59,7 @@ The walk took about 2 hours in total, and our guide was with us the whole time. 
 
 ![A view of the sea as seen through the trees. The sea is a greenish blue in colour against the vibrant greens of the foliage.](images/IMG_7971-768x1024.jpg)
 
-<figcaption>The sea, as seen from drop off point of the tour</figcaption>
+<figcaption>The sea, as seen from the drop-off point of the tour</figcaption>
 
 </figure>
 <figure>
@@ -71,7 +71,7 @@ The walk took about 2 hours in total, and our guide was with us the whole time. 
 </figure>
 <figure>
 
-![An obelist erected on the coast near the shore. The craggy shoreline can be seen in the background, and a section of the path can be seen to the left of the photo.](images/IMG_7848-768x1024.jpg)
+![An obelisk erected on the coast near the shore. The craggy shoreline can be seen in the background, and a section of the path can be seen to the left of the photo.](images/IMG_7848-768x1024.jpg)
 
 <figcaption>The WWI monument at the start of the path</figcaption>
 
@@ -115,7 +115,7 @@ The walk took about 2 hours in total, and our guide was with us the whole time. 
 
 ![A group of people, all wearing hard hats, descending a staircase leading into a cave](images/IMG_7947-768x1024.jpg)
 
-<figcaption>Descending in to a cave</figcaption>
+<figcaption>Descending into a cave</figcaption>
 
 </figure>
 <figure>
@@ -155,7 +155,7 @@ The walk took about 2 hours in total, and our guide was with us the whole time. 
 </figure>
 <figure>
 
-![Small white birds scattered across many legdes on a rock face.](images/IMG_7910-768x1024.jpg)
+![Small white birds scattered across many ledges on a rock face.](images/IMG_7910-768x1024.jpg)
 
 <figcaption>Kittiwakes nesting in the cliffs</figcaption>
 

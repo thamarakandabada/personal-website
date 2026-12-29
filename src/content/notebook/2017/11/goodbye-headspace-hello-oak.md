@@ -20,7 +20,7 @@ I decided to start my day with meditation. This is not required, I simply chose 
 
 3. **Environment:** Because I live in the middle of the city, things tend to get unbearably noisy outside after the early hours of the morning. I wanted my experience to be as distraction-free as possible.
 
-I’ve realised that it’s important to set small goals and achieve them in the early formative days of a habit, so that’s what I did. Headspace conveniently offers a 3 minute version of it’s basic meditation routine. I chose this, and from 5:02 am to 5:05 am everyday this was in my schedule.
+I’ve realised that it’s important to set small goals and achieve them in the early formative days of a habit, so that’s what I did. Headspace conveniently offers a 3 minute version of its basic meditation routine. I chose this, and from 5:02 am to 5:05 am every day this was in my schedule.
 
 If you’re familiar with Headspace, you’d know that after the free trial of 10 days, you’re required to sign up for a paid subscription in order to continue. On the 10th day, I was not convinced what Headspace offered was worth $7.92 a month.
 
@@ -28,7 +28,7 @@ So I started looking for alternatives.
 
 ## Day 11–15
 
-It turned out there was indeed a way to stay in the Headspace ecosystem a little longer without paying, while increasing the intensity a little bit. This was by going through the same 10-day program again, but this time following 5-minute version, in place of the shorter, 3-minute one.
+It turned out there was indeed a way to stay in the Headspace ecosystem a little longer without paying, while increasing the intensity a little bit. This was by going through the same 10-day programme again, but this time following 5-minute version, in place of the shorter, 3-minute one.
 
 I did this for 5 days, until I discovered [Oak](https://www.oakmeditation.com).
 

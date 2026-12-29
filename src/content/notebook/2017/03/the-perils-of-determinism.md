@@ -10,7 +10,7 @@ sections: ["The Universe"]
 topics: ["Science", "Philosophy", "The Cosmos", "Free Will", "Time"]
 ---
 
-To almost every one of you reading this, and to me, time is a linear concept. We perceive one moment to occur after another. We represent this on an axis running from left to right in the countless graphs we draw, we talk about things that happened _back_ in the year 2000 and we look _forward_ to the future. The human experience characterizes time in a perfect straight-line.
+To almost every one of you reading this, and to me, time is a linear concept. We perceive one moment to occur after another. We represent this on an axis running from left to right in the countless graphs we draw, we talk about things that happened _back_ in the year 2000 and we look _forward_ to the future. The human experience characterises time in a perfect straight-line.
 
 Despite the obsession with time travel in pop culture, the science available to us has not been able to produce anything that speaks to its practicality. Given this, the conclusion any rational person would come to is that we cannot change past events (that is, what has happened will always continue to have happened, think [_12 Monkeys_](http://www.mjyoung.net/time/cause.html)), and that our actions in the present will shape what comes of the future.
 
@@ -26,13 +26,13 @@ Through the study of an alien language, by building a [Tesseract](https://web.ar
 
 Note that this is different from the concept “what has happened will always continue to have happened,” because now it means your future too will happen in some sort of pre-determined way. _Arrival_ ends this conversation in an abrupt, non-controversial way when Dr Louise Banks passively accepts the future that she’s seen. She is not resorting to consciously change any of her actions so that she can design a different future.
 
-Unlike in _Arrival_, we cannot see into our future. Yet, the belief that our future is pre-ordained looms large in almost all known civilizations.
+Unlike in _Arrival_, we cannot see into our future. Yet, the belief that our future is pre-ordained looms large in almost all known civilisations.
 
 This school of thought is known as [determinism](https://en.wikipedia.org/wiki/Determinism), and has had a signifiant influence in science and philosophy. Put simply, determinism is the belief that all events that happen around and within us (including our thoughts and decisions) are in accordance with a fixed reality that is dictated by the universe.
 
 For example, according to determinists, what you’d eat for breakfast in exactly 365 days from now is already determined, or to be more dramatic, when and how you’d die is already fixed. All you can do is work up to it, albeit unintentionally, by living each moment after the other subject to the order of time.
 
-I find this incredibly demoralizing.
+I find this incredibly demoralising.
 
 The most disturbing element of the possibility of a determinate universe is the absence of free will it implies. If you are simply a recipient of a predetermined experience, incapable of making one for yourself, would you passively embrace that life? Would you accept to live through your days as that vegetable?
 
@@ -48,9 +48,9 @@ If everything we experience was supposed to happen anyway, why bother putting in
 
 This passive acceptance of _fate_ is why we still see tricksters making millions off fortune-telling and astrology. It’s why we casually assign to _Karma_ all things that befall us. It’s why we ascribe our accomplishments to the Grace of God. It’s why we accept our failures as destiny, discounting and discouraging genuine effort in the process. It’s why we shy away from responsibility, and it’s why we, especially in Sri Lanka, don’t celebrate individuality and seek validation in the divine instead.
 
-The universe is a vast and intricate place. It’s more elaborate and far expansive than our most creative imaginations. While we surely do not know all its secrets, believing that it operates as a clock wound up in the beginning of time to which we are supposed to “tick” away until the end is rather dehumanizing.
+The universe is a vast and intricate place. It’s more elaborate and far expansive than our most creative imaginations. While we surely do not know all its secrets, believing that it operates as a clock wound up in the beginning of time to which we are supposed to “tick” away until the end is rather dehumanising.
 
-In fact, [quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) has already dealt major blows to the deterministic school of thought. [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg), a pioneer in the field, made a notable contribution to this backlash against determinism when he popularized his celebrated [Uncertainty Principle](https://en.wikipedia.org/wiki/Uncertainty_principle). Based on this principle, which in its most basic sense states that the position and momentum of a particle cannot be simultaneously measured with high precision even with perfect instruments and technique, physicists argue that uncertainty is inherent in nature. This introduces fuzziness (and in my mind, a little more colour and craziness) to the clockwork universe popularized by the likes of Newton and Einstein. It takes away the degrading fait accompli of a determinate universe.
+In fact, [quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) has already dealt major blows to the deterministic school of thought. [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg), a pioneer in the field, made a notable contribution to this backlash against determinism when he popularised his celebrated [Uncertainty Principle](https://en.wikipedia.org/wiki/Uncertainty_principle). Based on this principle, which in its most basic sense states that the position and momentum of a particle cannot be simultaneously measured with high precision even with perfect instruments and technique, physicists argue that uncertainty is inherent in nature. This introduces fuzziness (and in my mind, a little more colour and craziness) to the clockwork universe popularised by the likes of Newton and Einstein. It takes away the degrading fait accompli of a determinate universe.
 
 That’s the thing about the future. It fuzzy, and cannot be predicted with certainty.
 

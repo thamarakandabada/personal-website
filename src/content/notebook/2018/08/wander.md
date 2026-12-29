@@ -16,7 +16,7 @@ This is what I [wrote](/notebook/2017/10/meditating-with-headspace/) about that 
 
 <blockquote>My interest in meditation ties directly to my ongoing efforts to improve focus and productivity… I’ve realised that it’s important to be present in whatever situation I’m in, especially as my business keeps growing and my responsibilities are only poised to become more demanding.</blockquote>
 
-This sounds perfectly rational, of course, and I had much hope for its success going in. What I did not realize at the time was that a purpose-driven approach such as this was counterintuitive when it came to meditation.
+This sounds perfectly rational, of course, and I had much hope for its success going in. What I did not realise at the time was that a purpose-driven approach such as this was counterintuitive when it came to meditation.
 
 Although I haven’t been meditating every day since then, I’ve given it increasing effort over time, trying to perfect my focus and my ability to be a spectator to my thoughts. Yet every time I do it, it seems like I’m trapped in an illusory mind game that tricks me to try harder and go deeper, only to leave me distraught at the end.
 
@@ -28,7 +28,7 @@ Here’s a full transcript of the audio clip.
 
 Now, I have to say that this suddenly solved everything and I became a good meditator overnight. Because I didn’t. Things don’t happen that way in the real world, there are no magic pills. If there are, this certainly wasn’t one.
 
-What it did bring about is a change of perspective. When I realized that I was better off without an end goal, I found it easier to ease myself into the practice.
+What it did bring about is a change of perspective. When I realised that I was better off without an end goal, I found it easier to ease myself into the practice.
 
 I am yet to see any concrete benefits, but now I’ve learned not to care for them. I meditate because it certainly puts my mind at ease when I cut out all distractions and put my mind at ease for 10 minutes every day.
 

@@ -14,7 +14,7 @@ Now that [Spotify](https://www.spotify.com) has officially launched in Sri Lanka
 
 A month later, I don’t have any doubts about its recommendation capabilities. But the lack of CD quality streaming has left me wanting. The difference between [Deezer Hifi](https://www.deezer.com/en/offers/hifi)’s FLAC (at 16 bit/44.1kHz) stream and Spotify’s 320kpbs Ogg Vorbis stream is immediately apparent, but this “review” is not about that. Over these few weeks, I’ve seen a number of posts on Twitter and Reddit claiming that the sound quality of Apple Music is superior to that of Spotify. This got me in a curious mood. I had to see (hear) for myself.
 
-Apple Music was the first streaming service I signed up for (I’ve been a customer since launch) before I moved on to Tidal Hifi and eventually Deezer Hifi. Even though I hadn’t opened the app in months, my Apple Music subscription was still active because my wife and my brother were sharing it with me on the Family Plan. So, I signed for for a Spotify Premium trial, fired up the two apps and got to work comparing them, pacing myself, taking time to absorb the subtleties in the music coming out of my setup. What follows is an account of what I discovered.
+Apple Music was the first streaming service I signed up for (I’ve been a customer since launch) before I moved on to Tidal Hifi and eventually Deezer Hifi. Even though I hadn’t opened the app in months, my Apple Music subscription was still active because my wife and my brother were sharing it with me on the Family Plan. So, I signed up for a Spotify Premium trial, fired up the two apps and got to work comparing them, pacing myself, taking time to absorb the subtleties in the music coming out of my setup. What follows is an account of what I discovered.
 
 **_This is by no means a comprehensive comparison of the two services._** I was curious about one thing, and one thing only: audio quality. If you need an exhaustive review— covering such topics as their recommendation algorithms, UI/UX, and other features worth looking for in a streaming app — look elsewhere. This assessment is completely subjective , because a\) my ears may not be as good as yours and b\) as you will see below, I only listen to certain kinds of music. I invite you to make your own mind up if you’re deciding between the two services.
 
@@ -60,7 +60,7 @@ The Schiit Magni is a solid state amp, and the [Litte Dot](https://thamara.co.uk
 
 ### Speaker testing
 
-![My speaker setup, with a my TV in the middle and amp/receiver in a shelf beneath it](images/1_bezfkDERaP9e47fQSqRCDw.webp)
+![My speaker setup, with my TV in the middle and amp/receiver in a shelf beneath it](images/1_bezfkDERaP9e47fQSqRCDw.webp)
 
 For speaker sessions, I used my [Q-acoustics 3030i](https://www.qacoustics.co.uk/q-acoustics-3030i.html) pair powered by a [Yamaha RX-V485](https://europe.yamaha.com/en/products/audio_visual/av_receivers_amps/rx-v485/index.html) receiver, while streaming both Spotify and Apple Music directly onto the receiver (with [Spotify Connect](https://www.spotify.com/us/connect/) and [AirPlay](https://support.apple.com/en-us/HT202809).)
 
@@ -134,7 +134,7 @@ _Heroes_ is truly a special record because of the collaborators Bowie brought in
 
 _Blackstar_ was another record that sounded almost identical on both services. It has a more jazzy signature, and sounds absolutely wonderful, intimate, and “live.” You feel as if the band is there in the room with you. It is one of Visconti’s mastering masterpieces for certain. Released on Bowie’s 69th birthday, just two days before he passed, it’ll be immortalised as one of the great works to remember him by. On both Apple Music and Spotify, the title track sounded airy and had good depth, while the instrument separation was also on point. The drums came to life enthusiastically in _’Tis a Pity She Was a Whore_ and so did his soulful vocals in _Dollar Days_.
 
-With Neil Young’s **_MTV Unplugged_** I didn’t have hard time picking a winner. Apple Music once again made the record sound more open than Spotify did. _World on a String_ sounded deeper and more engaging, the soothing backing vocals on _Helpless_ and _Unknown Legend_ sounded more intimate and Young’s harmonica throughout the album had more life to it on the Apple Music playback. This is one of my favourite albums to listen to and to recommend, and although the production process was famously riddled with issues (not happy with the backing band’s performance, Young walked out of the first recording attempt) it is one of the best live albums ever made, in my opinion.
+With Neil Young’s **_MTV Unplugged_** I didn’t have a hard time picking a winner. Apple Music once again made the record sound more open than Spotify did. _World on a String_ sounded deeper and more engaging, the soothing backing vocals on _Helpless_ and _Unknown Legend_ sounded more intimate and Young’s harmonica throughout the album had more life to it on the Apple Music playback. This is one of my favourite albums to listen to and to recommend, and although the production process was famously riddled with issues (not happy with the backing band’s performance, Young walked out of the first recording attempt) it is one of the best live albums ever made, in my opinion.
 
 <figure>
 

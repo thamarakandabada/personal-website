@@ -22,7 +22,7 @@ You may have walked a different path. This is strictly my experience and nothing
 
 Everyone harbours doubts. Some repress those doubts and choose total commitment. While I think this kind of fanaticism is harmful as a whole, some of these fanatics are more dangerous than others. They wouldn’t, for instance, hesitate to kill in the name of their religion. Some others resort to other forms of bigotry, like influencing social norms and policy.
 
-I would choose a state of confusion and doubt any day over blind devotion. Realizing that I was ready to be “ideologically promiscuous” was what set me on this path.
+I would choose a state of confusion and doubt any day over blind devotion. Realising that I was ready to be “ideologically promiscuous” was what set me on this path.
 
 ## 2\. Contempt for one’s own religious tribe
 
@@ -38,7 +38,7 @@ This phase made me an obnoxious militant. Once I left the faith, I started seein
 
 This was the logical extreme of the contempt I developed in #2.
 
-It took me a while to realize that this insufferable persona was not doing me any favours. You may have skipped this step altogether, in which case I envy you, but I’m glad to have gone through this and to have learned my lesson.
+It took me a while to realise that this insufferable persona was not doing me any favours. You may have skipped this step altogether, in which case I envy you, but I’m glad to have gone through this and to have learned my lesson.
 
 ## 5\. Compulsion to “save” others (a toned down version of #4)
 

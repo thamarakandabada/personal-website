@@ -7,7 +7,7 @@ authorPhotoUrl: 'images/WhatsApp-Image-2022-06-09-at-5.36.43-PM.jpeg'
 authorPhotoAlt: 'Profile photo of Thimal Gajadeera'
 imageUrl: 'images/15513644594_690d5eafd1_o.jpg'
 imageAlt: 'A crowd consisting of Sri Lankan fans at a cricket match, holding Sri Lankan flags and pointing cameras'
-imageCaption: '“Sri Lankan Fans” is copyright (c) 2022 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageCaption: '“Sri Lankan Fans” is copyright (c) 2022 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---

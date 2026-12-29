@@ -6,8 +6,8 @@ authorInfo: 'Roshni Kapur is a programme manager/political strategist at Rule of
 authorPhotoUrl: 'images/Picture1.png'
 authorPhotoAlt: 'Profile photo of Roshni Kapur'
 imageUrl: 'images/46485475162_21c4ebcbbe_o-scaled.jpg'
-imageAlt: 'A row of palm trees against the backgoround for a blue sky'
-imageCaption: '“Palm Trees in Jaffna” is copyright (c) 2023 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageAlt: 'A row of palm trees against the background for a blue sky'
+imageCaption: '“Palm Trees in Jaffna” is copyright (c) 2023 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---

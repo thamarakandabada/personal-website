@@ -7,7 +7,7 @@ authorPhotoUrl: 'images/WhatsApp-Image-2022-07-17-at-3.59.50-PM.jpeg'
 authorPhotoAlt: 'Profile photo of Nimendra Mawalagedara'
 imageUrl: 'images/52040059520_791e3b412c_o-scaled.jpg'
 imageAlt: 'Protestors at the Galle Face Green in Colombo holding placards'
-imageCaption: '“Sri Lanka Protests! #GoHomeGota2022 #SriLankaEconomicCrisis” is copyright (c) 2022 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageCaption: '“Sri Lanka Protests! #GoHomeGota2022 #SriLankaEconomicCrisis” is copyright (c) 2022 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---
@@ -48,7 +48,7 @@ As Sri Lanka’s economic crisis deepened, however, people became disillusioned
 
 Rooted in anti-establishment sentiments, strong negative attitudes toward Sri Lanka’s political system can persist well after Gotabaya Rajapaksa’s resignation. Sri Lanka’s political institutions have been tested in the past and have endured. However, the events that transpired this year are unique because they were driven by political attitudes new to mainstream politics. 
 
-There is a clear anti-establishment tenour to the protest movement. The occupation of the President’s office, the Prime Minister’s office, and the attempted occupation of Parliament indicate that the protestors’ anger goes beyond their discontent with the president and his government. The legitimacy of the entire political system has been called into question. The protestors call for change, and yet there is no blueprint of what successful change would entail. Although protests are a healthy sign of democracy and prompt response to public appeals is a vital ingredient of liberal democratic politics, continued hasty decision-making in response to public unrest can be destabilising.
+There is a clear anti-establishment tenor to the protest movement. The occupation of the President’s office, the Prime Minister’s office, and the attempted occupation of Parliament indicate that the protestors’ anger goes beyond their discontent with the president and his government. The legitimacy of the entire political system has been called into question. The protestors call for change, and yet there is no blueprint of what successful change would entail. Although protests are a healthy sign of democracy and prompt response to public appeals is a vital ingredient of liberal democratic politics, continued hasty decision-making in response to public unrest can be destabilising.
 
 ## Gota gone: What next?
 

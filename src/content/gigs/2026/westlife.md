@@ -59,7 +59,7 @@ More than anything, I was glad to experience this with Nuwani, as Westlife's mus
 
 ![The band on stage illuminated in red light, with the large screens behind them displaying a black and white striped pattern](images/833F8512-DF68-4E70-8B37-88201D76FF06_1_201_a.jpeg)
 
-![A wide view from the arena crowd showing three band members silhouetted in bright red light on the center stage, flanked by two massive screens displaying black-and-white live footage of the singers.](images/9170681B-ABE5-4172-A626-2B78BAD67BED_1_201_a.jpeg)
+![A wide view from the arena crowd showing three band members silhouetted in bright red light on the centre stage, flanked by two massive screens displaying black-and-white live footage of the singers.](images/9170681B-ABE5-4172-A626-2B78BAD67BED_1_201_a.jpeg)
 
 ![Shane, Nicky, and Kian on a small stage in the middle of the crowd. The screens on the main stage are showing a camera feed, trained on Shane, while he plays an acoustic guitar.](images/A59AC06D-1070-4E4F-A714-271C8DDE1290_1_201_a.jpeg)
 

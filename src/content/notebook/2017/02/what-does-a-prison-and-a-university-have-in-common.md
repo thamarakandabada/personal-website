@@ -50,9 +50,9 @@ A sizable chunk of the university crowd, including the ones who’ve been subjec
 
 <blockquote>“As you know, madness is like gravity…all it takes is a little push.”<br>—The Joker</blockquote>
 
-So, what allows a destructive and regressive sub-culture like this to flourish? Zimbardo gave us the answer when he articulated the systemic nature of evil. What we’ve done for years on end is normalizing and institutionalizing the exercise of unjust power. The educational institutions we hold in high regard as bastions of knowledge have simply turned into passive sponsors of crime. It’s alarming how, even after making the act of ragging a [criminal offense](https://web.archive.org/web/20170628080145/https://www.mrt.ac.lk/web/system/files/Prohibition%20of%20Ragging%20and%20Other%20Forms%20of%20Violence%20in%20Educational%20Institutions%20Act,%20No.%2020%20of%201998_1.pdf), it’s being continued gleefully by the corrupt few.
+So, what allows a destructive and regressive sub-culture like this to flourish? Zimbardo gave us the answer when he articulated the systemic nature of evil. What we’ve done for years on end is normalising and institutionalising the exercise of unjust power. The educational institutions we hold in high regard as bastions of knowledge have simply turned into passive sponsors of crime. It’s alarming how, even after making the act of ragging a [criminal offense](https://web.archive.org/web/20170628080145/https://www.mrt.ac.lk/web/system/files/Prohibition%20of%20Ragging%20and%20Other%20Forms%20of%20Violence%20in%20Educational%20Institutions%20Act,%20No.%2020%20of%201998_1.pdf), it’s being continued gleefully by the corrupt few.
 
-It’s unnerving how much Zimbardo’s prison and our universities have in common. One of his observations was how institutions anonymize the perpetrators of evil. This detaches them from their real selves and gives them the freedom to resort to evil ways. In our universities, intricate networks of pro-rag students, academia, alumni and authorities provide the luxury of anonymity to individual perpetrators.
+It’s unnerving how much Zimbardo’s prison and our universities have in common. One of his observations was how institutions anonymise the perpetrators of evil. This detaches them from their real selves and gives them the freedom to resort to evil ways. In our universities, intricate networks of pro-rag students, academia, alumni and authorities provide the luxury of anonymity to individual perpetrators.
 
 <figure>
 
@@ -62,11 +62,11 @@ It’s unnerving how much Zimbardo’s prison and our universities have in commo
 
 </figure>
 
-In Zimbardo’s study, the prisoners were dehumanized by giving them a number, in our universities the same things happens when freshmen are given profane nicknames (or “cards” as they’re known in local discourse.)
+In Zimbardo’s study, the prisoners were dehumanised by giving them a number, in our universities the same things happens when freshmen are given profane nicknames (or “cards” as they’re known in local discourse.)
 
 There’s more. Zimbardo also identified the role of blind obedience to authority and uncritical conformity to group norms in transforming good characters to evil. Sounds familiar?
 
-All this brings us to an shocking realization. The students who humiliate their fellow freshmen are not necessarily evil. Yes, there could be a few bad apples, as could be anywhere, but circumstances draw the rest into this. They find themselves in the wrong situations that are enabled by all the wrong systems we’re cherished for years. Unknowingly, they too are victims. They find themselves in a position of power and just give in. This is power without oversight that should never have ended up in their hands.
+All this brings us to a shocking realisation. The students who humiliate their fellow freshmen are not necessarily evil. Yes, there could be a few bad apples, as could be anywhere, but circumstances draw the rest into this. They find themselves in the wrong situations that are enabled by all the wrong systems we’re cherished for years. Unknowingly, they too are victims. They find themselves in a position of power and just give in. This is power without oversight that should never have ended up in their hands.
 
 If you’re reading through this thinking, “I’ve never been part of any ragging, nor do I support it. I’m not evil,” hold your horses for a bit. You and I are a part of this, too. The following quote from the movie sums it up:
 

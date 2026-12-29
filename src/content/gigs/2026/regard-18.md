@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/unnamed-1.jpg'
-imageAlt: 'The perfomers posing for a photo'
+imageAlt: 'The performers posing for a photo'
 label: 'Music'
 title: 'Regard 18'
 support: 'Caitlin Young, Amanda Fawn, Maria Nickolay, JulieJulie'

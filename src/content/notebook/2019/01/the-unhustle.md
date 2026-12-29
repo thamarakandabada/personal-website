@@ -24,7 +24,7 @@ I don’t share his sentiments here, but instead of resorting to a knee-jerk dis
 
 Before I present you with my _verdict_, I have to tell you a little bit about my work life. For context.
 
-Ever since I started working, I’ve viewed holidays as an inconvenience. I was right to do so. See, 4 years ago, I had little to no responsibilities, and apart from my weekend studies, almost nothing else to do. I had avoided going out and socializing like the plague (I still do) thanks to my introversion and teetotalism. This meant I could spend as much time as I liked working.
+Ever since I started working, I’ve viewed holidays as an inconvenience. I was right to do so. See, 4 years ago, I had little to no responsibilities, and apart from my weekend studies, almost nothing else to do. I had avoided going out and socialising like the plague (I still do) thanks to my introversion and teetotalism. This meant I could spend as much time as I liked working.
 
 And I did. And it paid off.
 
@@ -36,7 +36,7 @@ You’ve heard the usual startup stories coming out of Silicon Valley and elsewh
 
 ## Has anything changed?
 
-If you thought that last bit was rather strongly worded, that’s because 4 years is a long time. Things change. I like to think that I have matured, just a little. I’ve found more things to do, things that are intellectually stimulating, like [podcasting](https://anchor.fm/the-bad-take). And although I’m not very good at it, I invest more time in people now. I’ve come to realize there’s more to life than just work.
+If you thought that last bit was rather strongly worded, that’s because 4 years is a long time. Things change. I like to think that I have matured, just a little. I’ve found more things to do, things that are intellectually stimulating, like [podcasting](https://anchor.fm/the-bad-take). And although I’m not very good at it, I invest more time in people now. I’ve come to realise there’s more to life than just work.
 
 Simply put, I now understand the value of a good break. In fact, I took quite a [long break](/notebook/2018/12/stop/) — 3 weeks — last November, leaving my business partner to take care of stuff for me.
 
@@ -44,7 +44,7 @@ I remember telling my old boss once that I didn’t have anything to do on a hol
 
 So, why am I disagreeing with චඃ?
 
-I think Sri Lankan (public) holidays _are_ rather inconvenient. Take the Poya holidays for example. By way of being a majority Buddhist country, we take a day off every month on the day the moon is full. Granted, Buddhists have appropriated the ritual from Hindu tradition — which I see nothing wrong with, religions and cultures borrow from each other all the time — but they are quite adamant on taking a break on the day each month. I remember all hell broke loose in the company I worked for before when the Dutch, who owned the company, proposed to effectively cancel the Poya holidays. You have to empathize with them for thinking that 12 such days off a year being preposterous.
+I think Sri Lankan (public) holidays _are_ rather inconvenient. Take the Poya holidays for example. By way of being a majority Buddhist country, we take a day off every month on the day the moon is full. Granted, Buddhists have appropriated the ritual from Hindu tradition — which I see nothing wrong with, religions and cultures borrow from each other all the time — but they are quite adamant on taking a break on the day each month. I remember all hell broke loose in the company I worked for before when the Dutch, who owned the company, proposed to effectively cancel the Poya holidays. You have to empathise with them for thinking that 12 such days off a year being preposterous.
 
 The Poya holidays are just a piece of a bigger pie. There’s a long list of other holidays that makes an appearance in the Sri Lankan calendar I’m not quite fond of.
 
@@ -54,7 +54,7 @@ I’m not against people celebrating things, for the record, although I’m not 
 
 Think of your average work week, the one that begins on a Monday and ends on Friday. After a two day break in the weekend— which I hope you’re enjoying, doing whatever non-work stuff you like doing — you come in to work fresh. We can all admit it takes a bit of time to adjust to the work environment again, and you’re not hitting peak productivity until, say, Wednesday.
 
-Don’t take my word for it. There’s tons of research out there suggesting that we need long periods of uninterrupted time to do thoughtful and productive work — by which I _don’t_ mean answering emails. These periods of peak productivity build up during the week, and go down again towards the end of it, in other words, they happen in cycles. Read [this email](https://www.fastcompany.com/3054571/the-better-time-management-strategy-this-googler-taught-his-coworkers) one Googler sent to his staff about ‘make time’ and then watch [this TED Talk](https://www.ted.com/talks/jason_fried_why_work_doesn_t_happen_at_work?language=en&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) by my favorite CEO, [Jason Fried](https://medium.com/u/c030228809f2). Work needs concentration, and extended periods of it, that much we must agree on.
+Don’t take my word for it. There’s tons of research out there suggesting that we need long periods of uninterrupted time to do thoughtful and productive work — by which I _don’t_ mean answering emails. These periods of peak productivity build up during the week, and go down again towards the end of it, in other words, they happen in cycles. Read [this email](https://www.fastcompany.com/3054571/the-better-time-management-strategy-this-googler-taught-his-coworkers) one Googler sent to his staff about ‘make time’ and then watch [this TED Talk](https://www.ted.com/talks/jason_fried_why_work_doesn_t_happen_at_work?language=en&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) by my favourite CEO, [Jason Fried](https://medium.com/u/c030228809f2). Work needs concentration, and extended periods of it, that much we must agree on.
 
 So, what if, on Wednesday, smack in the middle of the week — where you’re running on full steam and looking forward to slow down come Friday — there is a big fat red dot on the calendar?
 

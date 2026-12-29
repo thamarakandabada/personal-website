@@ -34,7 +34,7 @@ I cannot stress enough the importance of learning. In fact, a grave mistake most
 
 If you feel uncomfortable doing this, you can always start with a closely related field. For example, a marketer could learn bit of sales, or web design, while a software engineer could dabble a bit in project management.
 
-The key is to develop a thirst for knowledge and learning. Right now, I’m reading everyday and learning a lot about tech, film, philosophy, economics and diplomacy among others. They are seemingly unrelated fields, but once you start [opening your mind to different areas of knowledge](/notebook/2017/01/redefining-ambition/), the parallels that you can draw are extremely interesting.
+The key is to develop a thirst for knowledge and learning. Right now, I’m reading every day and learning a lot about tech, film, philosophy, economics and diplomacy among others. They are seemingly unrelated fields, but once you start [opening your mind to different areas of knowledge](/notebook/2017/01/redefining-ambition/), the parallels that you can draw are extremely interesting.
 
 Even more important are the meaningful conversations I have with people from different backgrounds because of what I know. I no longer feel like I don’t belong with my programmer-colleagues because I almost always know what’s around the corner in tech.
 
@@ -60,7 +60,7 @@ This, perhaps, was my most difficult realisation.
 
 The world favours extroverts. Whether it is in the classroom or in the office, you’re always required to open up and collaborate and participate in things you don’t necessarily like. If you’re an introvert like me who craves a lot of “me-time,” it can be especially difficult to deal with the daily dynamics of a fast-growing company in a high-growth industry.
 
-I think it wouldn’t hurt to try and adapt a little bit. Grow a [thick skin](https://youtu.be/Ks-_Mh1QhMc), and try to challenge yourself. Whether it’s during project or during Friday evening drinks, try to find something that interests you and socialize over that (remember, you are what you know_— it helps in situations like this to have broad interests so that you can get along with people from different backgrounds)
+I think it wouldn’t hurt to try and adapt a little bit. Grow a [thick skin](https://youtu.be/Ks-_Mh1QhMc), and try to challenge yourself. Whether it’s during project or during Friday evening drinks, try to find something that interests you and socialise over that (remember, you are what you know_— it helps in situations like this to have broad interests so that you can get along with people from different backgrounds)
 
 So, that’s my version of unqualified advice to anyone who’s looking to start a career in tech (or in any other field for that matter). I’m already looking forward to my next adventure, I hope you’d enjoy your ride too.
 

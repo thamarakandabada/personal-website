@@ -4,8 +4,8 @@ pubDate: 2026-11-01T22:00:00+01:00
 description: Go the other way in a world where everyone takes themselves too seriously.
 author: Thamara Kandabada
 imageUrl: images/3D2750CC-21A2-4BC9-8FD4-13A75B4A34D4_1_201_a.jpeg
-imageAlt: An inflated balloon depicting a monster with large eyes and two three-fingered claws peeking from top of a building
-imageCaption: One of the many silly monsters that has taken over Belfast landmarks this Halloween.
+imageAlt: An inflated balloon depicting a monster with large eyes and two three-fingered claws peeking from the top of a building
+imageCaption: One of the many silly monsters that have taken over Belfast landmarks this Halloween.
 sections:
 - Life
 topics:

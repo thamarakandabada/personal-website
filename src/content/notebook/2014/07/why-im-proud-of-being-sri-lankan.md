@@ -5,7 +5,7 @@ pubDate: 2014-07-03
 author: 'Thamara Kandabada'
 imageUrl: 'images/FlagofSriLanka.jpg'
 imageAlt: 'The flag of Sri Lanka'
-imageCaption: 'By Original: Sri LankaVectorization: Zscout370, Mike Rohsopht - SLS 1: 2020 Specification for the National Flag of the Democratic Socialist Republic of Sri Lanka'
+imageCaption: 'By Original: Sri Lanka. Vectorization: Zscout370, Mike Rohsopht - SLS 1: 2020 Specification for the National Flag of the Democratic Socialist Republic of Sri Lanka'
 sections: ["Everything Else"]
 topics: ["Sri Lanka", "Society", "Progress"]
 ---

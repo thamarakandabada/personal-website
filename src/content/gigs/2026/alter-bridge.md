@@ -4,7 +4,7 @@ imageAlt: 'Alter Bridge on stage; the drummer Scott Phillips is in the backgroun
 label: 'Music'
 title: 'Alter Bridge'
 support: 'Support acts: Mammoth, Skindred'
-description: 'At this inaugural “Blackbird Festival” put together by themselves, Alter Bridge performed with an impressive lineup of support acts. Cardinal Black and Florence Black opened the afternoon, but I only went in after their sets had ended. I caught Mammoth and Skindred who were both impressive in their own right and got the crowd hyped up for the highlight of the evening. Being the presence of Mark and Myles seemlessly shredding the Blackbird solo alone was lifechanging to say the least.'
+description: 'At this inaugural “Blackbird Festival” put together by themselves, Alter Bridge performed with an impressive lineup of support acts. Cardinal Black and Florence Black opened the afternoon, but I only went in after their sets had ended. I caught Mammoth and Skindred who were both impressive in their own right and got the crowd hyped up for the highlight of the evening. Being in the presence of Mark and Myles seamlessly shredding the Blackbird solo alone was life-changing to say the least.'
 venue: 'Cardiff Castle'
 date: 2026-06-27
 city: 'Cardiff'

@@ -30,11 +30,11 @@ Once we got past that hurdle, we had to figure out certain things to make sure a
 
 ## Preparation
 
-This part is easy. Once you agree on the topic, you simply need to figure out a way to do your research, and organize your notes. Most research is just a Google search away.
+This part is easy. Once you agree on the topic, you simply need to figure out a way to do your research, and organise your notes. Most research is just a Google search away.
 
 The only episode we’ve done so far that needed a bit of factual data was the very first one, [on censorship, hate speech and tolerance](https://anchor.fm/the-bad-take/episodes/1-On-Censorship--Hate-Speech--Tolerance-e25va1), the rest were mostly opinion-heavy. So I won’t go into detail here about what sources to use, for instance, but that should be easy enough to figure out on your own.
 
-To organize notes, I use [Bear](https://bear.app). There are enough and more note-taking apps out there which serve the same purpose. If you’re on Mac/iPhone, I can recommend this one.
+To organise notes, I use [Bear](https://bear.app). There are enough and more note-taking apps out there which serve the same purpose. If you’re on Mac/iPhone, I can recommend this one.
 
 If, like me, you think in half-formed sentences, and struggle to articulate your thoughts, it’s a good idea to write things down. This will help when it’s time to record.
 
@@ -112,7 +112,7 @@ After this, I add the intro and outro music, bring in some musical interludes if
 
 ![Two audio tracks on GarageBand showing edits, cuts, and level adjustments](images/158UgIlnDxzBu2jFkIJJz0g-1024x586.jpg)
 
-<figcaption>An edited and finalized audio file on Garage Band. The unnecessary parts have been cut out, the audio levels have been balanced and music has been added to the intro and the outro.</figcaption>
+<figcaption>An edited and finalised audio file on Garage Band. The unnecessary parts have been cut out, the audio levels have been balanced and music has been added to the intro and the outro.</figcaption>
 
 </figure>
 

@@ -4,7 +4,7 @@ description: 'My thoughts on the candidacy of Anura Kumara Dissanayake'
 pubDate: 2019-08-19
 author: 'Thamara Kandabada'
 imageUrl: 'images/18u7igM9F22XI1yK6ZnUKeg.webp'
-imageAlt: 'Anura Kumara Dissanayke on stage speaking into a mic'
+imageAlt: 'Anura Kumara Dissanayake on stage speaking into a mic'
 imageCaption: ''
 sections: ["Everything Else"]
 topics: ["Sri Lanka", "Politics", "Executive Presidency", "Presidential Election"]
@@ -16,7 +16,7 @@ Erstwhile critics of the JVP may overlook their past flaws, and it will be wise 
 
 The illusive promise of “real change” is one we should retire altogether. What is real change, after all? A complete overhaul of the status quo? A marked improvement of the economy? A refinement of social norms? No one person can bring these about, even if they’re President.
 
-The “change” we seek takes time and collective effort, not a savior waving about a wand, casting spells stringed together from pre-election promises ad libitum. Yes, we will need a leader to set an example, and AKD fits the bill, methinks, but he won’t win.
+The “change” we seek takes time and collective effort, not a saviour waving about a wand, casting spells stringed together from pre-election promises ad libitum. Yes, we will need a leader to set an example, and AKD fits the bill, methinks, but he won’t win.
 
 It’s going to be an interesting election for sure, and as you prepare to cast your vote, do remember this, no one can save us but ourselves.
 

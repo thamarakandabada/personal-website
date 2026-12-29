@@ -91,7 +91,7 @@ function sanitize_city_name($str) {
 
 ## Step 2: iOS Shortcut
 
-Then I needed to tell my iPhone to grab my location and push it to the server so that the webhook could receive it. The steps I followed to set up shortcut are as below:
+Then I needed to tell my iPhone to grab my location and push it to the server so that the webhook could receive it. The steps I followed to set up the shortcut are as below:
 
 1. Open the Shortcuts app and tap + to create a new one. Name it "Update Website Location".
 2. Add the Action: Get Current Location, with precision set to "Nearest Kilometre" (to make the shortcut run faster, and to mask the exact location).
@@ -196,4 +196,4 @@ With that, everything had been set up. All I had to do was to place the shortcod
 
 Don't forget to visit the [/Now](https://thamara.co.uk/now/) page to view the hopefully excellent weather conditions I'm currently experiencing.
 
-In a few month's time, after [the great migration](/notebook/topics/the-great-astro-migration-of-2026/), I would have to re-learn how to set this up in Astro. I'm looking forward to it, and perhaps I would have the wherewithal by then to accomplish it without the help of an LLM.
+In a few months' time, after [the great migration](/notebook/topics/the-great-astro-migration-of-2026/), I would have to re-learn how to set this up in Astro. I'm looking forward to it, and perhaps I would have the wherewithal by then to accomplish it without the help of an LLM.

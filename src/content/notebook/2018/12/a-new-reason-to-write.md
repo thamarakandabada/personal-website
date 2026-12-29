@@ -16,7 +16,7 @@ This is a full excerpt from an entry I made in my journal this morning. (I use [
 
 I named it my _Distraction Journal_. Not very creative, I know, but not pretentious either.
 
-I wrote this at the and of the entry:
+I wrote this at the end of the entry:
 
 <blockquote>Maybe I will look back on this someday and write a blog post about it.</blockquote>
 

@@ -36,7 +36,7 @@ On the first run, I started the first 5-minute interval at way too fast a pace, 
 
 Run 2 went relatively smoothly. My legs did feel sore the day after, but thanks to my diligent pre- and post- run stretching routine, it was manageable. I am now doing [a slightly longer (10-minute) post-run stretch](https://youtu.be/E8QMI3z7igc), which works miraculously well.
 
-For run 3, I chose to listen to the Dream Theater’s [Octavarium](https://music.apple.com/gb/album/octavarium/65615441?i=65615363) instead, a 24-minute track that I love and know so well. Even if had been compelled to match my pace to its beat, it would have been okay—it not particularly fast tempo-ed. I took a slightly different route, too, with the same start and end points. After I finish the programme and start doing longer runs, I will have to keep exploring the neighbourhood for the best routes, because I don’t ever want boredom to cause me to stop.
+For run 3, I chose to listen to Dream Theater’s [Octavarium](https://music.apple.com/gb/album/octavarium/65615441?i=65615363) instead, a 24-minute track that I love and know so well. Even if I had been compelled to match my pace to its beat, it would have been okay—it’s not particularly fast tempo-ed. I took a slightly different route, too, with the same start and end points. After I finish the programme and start doing longer runs, I will have to keep exploring the neighbourhood for the best routes, because I don’t ever want boredom to cause me to stop.
 
 I’m looking forward to tackling the longer runs of week 7. I start tomorrow.
 

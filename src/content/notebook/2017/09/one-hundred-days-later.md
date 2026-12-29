@@ -24,11 +24,11 @@ As these things do, the deadline turned out to be one the supplier couldn’t me
 
 We contacted the few people who had placed orders to let them know that shipping will be delayed by a couple of days. Thankfully, they understood.
 
-We promised ourselves not to get too excited future product launches. It was clear that preparing for unexpected delays was necessary. We also realized that making promises we cannot keep, especially to the customer, should not be done at any cost. It’s true that we didn’t run into any trouble this first time, but we surely would’ve if we didn’t nip it in the bud.
+We promised ourselves not to get too excited future product launches. It was clear that preparing for unexpected delays was necessary. We also realised that making promises we cannot keep, especially to the customer, should not be done at any cost. It’s true that we didn’t run into any trouble this first time, but we surely would’ve if we didn’t nip it in the bud.
 
 ## Selling is easy if you believe in what you sell
 
-It really is. Up to this point, 58% of our sales have been the results of us talking to people one-to-one, mostly on social media. We haven’t spent any money on advertising yet, because we haven’t felt the need to. I’ve come to realize that for a business just starting up with little or no money to spend on advertising, talking to as many people as you can directly can be a game-changer.
+It really is. Up to this point, 58% of our sales have been the results of us talking to people one-to-one, mostly on social media. We haven’t spent any money on advertising yet, because we haven’t felt the need to. I’ve come to realise that for a business just starting up with little or no money to spend on advertising, talking to as many people as you can directly can be a game-changer.
 
 There’s a catch. You can only sell to random strangers when you believe what you’re selling actually has the value you’ve assigned to it. The confidence (or the lack of it) shows. Our early products had problems, we’ve identified and eliminated many of those, and we will continue to perfect the products as long as the business lasts. It’s the only way to win.
 
@@ -36,11 +36,11 @@ There’s a catch. You can only sell to random strangers when you believe what y
 
 The first twenty-five days were rather fun. We felt absolute joy seeing new orders coming in, and we enjoyed delivering the products ourselves. Sales was taking off, and it was mostly our friends who bought, and their friends in some cases. As you’d have already guessed, this didn’t last long.
 
-We didn’t see it back then, but small businesses should realize that the first few days (or months — this could vary depending on the business you’re in) and the first hundred-thousand in revenue (this too, could vary) doesn’t take much effort. Your friends and family will become your customers, and their friends too will come to you. This is the point where you become complacent and begin to (wrongfully) judge the game as easy business. The truth is, if you don’t break in to the next circle (outside your friends and family) soon, you will loose.
+We didn’t see it back then, but small businesses should realise that the first few days (or months — this could vary depending on the business you’re in) and the first hundred-thousand in revenue (this too, could vary) doesn’t take much effort. Your friends and family will become your customers, and their friends too will come to you. This is the point where you become complacent and begin to (wrongfully) judge the game as easy business. The truth is, if you don’t break in to the next circle (outside your friends and family) soon, you will lose.
 
-<blockquote>The first hundred-thousand doesn’t take much effort. Your friends and family will become your customers, and their friends too will come to you. But if you don’t break in to the next circle soon, you will loose.</blockquote>
+<blockquote>The first hundred-thousand doesn’t take much effort. Your friends and family will become your customers, and their friends too will come to you. But if you don’t break into the next circle soon, you will lose.</blockquote>
 
-Our sales dropped by 12% in the 2nd month, but as we realized this and started putting in more effort, sales has increased by 95% and 76% in the subsequent months.
+Our sales dropped by 12% in the 2nd month, but as we realised this and started putting in more effort, sales has increased by 95% and 76% in the subsequent months.
 
 This is scary, now that I think of it.
 
@@ -58,7 +58,7 @@ We’re still a two-person team, and we operate out of a bedroom. It’s all too
 
 If you care to dive into the literature, you’ll find that [Brian Chesky](https://www.linkedin.com/in/brianchesky/) and [Joe Gebbia](https://www.linkedin.com/in/jgebbia/) grew AirBnB slowly for over two years before the business entered an exponential growth phase. Uber conquered San Francisco, and then one city at a time before becoming the poster child of the Sharing Economy. We’re no Uber, but the Rocket ship that will eventually take off and take us to the moon doesn’t build itself. It takes time.
 
-I feel that I should write about this journey more often. In the next few posts, I will go into a bit more detail about how we handle the supply chain, our order fulfillment process, our customer experience philosophy and all the things founders need to care about when building a business. All I can offer is my experience as I live it, not business advice.
+I feel that I should write about this journey more often. In the next few posts, I will go into a bit more detail about how we handle the supply chain, our order fulfilment process, our customer experience philosophy and all the things founders need to care about when building a business. All I can offer is my experience as I live it, not business advice.
 
 If you’re an entrepreneur yourself, please do share your experiences with me. I’m positive the conversation will be productive.
 

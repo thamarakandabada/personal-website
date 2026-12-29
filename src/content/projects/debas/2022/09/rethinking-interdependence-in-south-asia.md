@@ -7,7 +7,7 @@ authorPhotoUrl: 'images/WhatsApp-Image-2022-09-03-at-1.20.39-PM.jpeg'
 authorPhotoAlt: 'Profile photo of Rohan Samarajiva'
 imageUrl: 'images/9484996996_a0df2e591f_o.jpg'
 imageAlt: '3 large red cranes of the Colombo port in the foreground with the city skyline in the background'
-imageCaption: '“Colombo Skyscrapers from the new Port” is copyright (c) 2022 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageCaption: '“Colombo Skyscrapers from the new Port” is copyright (c) 2022 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---

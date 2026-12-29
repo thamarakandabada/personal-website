@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/IMG_0316-scaled.jpg'
-imageAlt: 'BJ performing on stage at the end of the show, playing Time of Our Lives, while confettie falls all around'
+imageAlt: 'BJ performing on stage at the end of the show, playing Time of Your Life, while confetti falls all around'
 label: 'Music'
 title: 'Green Day'
 support: 'Support acts: Maid of Ace, Nothing But Thieves'

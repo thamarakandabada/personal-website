@@ -10,7 +10,7 @@ sections: ["Life"]
 topics: ["Running", "Exercise", "Couch to 5K"]
 ---
 
-Week 7 of the program, which I finished today, has a consistent schedule. 3 runs, all following this format:
+Week 7 of the programme, which I finished today, has a consistent schedule. 3 runs, all following this format:
 
 1. 5-minute warm up walk
 
@@ -18,7 +18,7 @@ Week 7 of the program, which I finished today, has a consistent schedule. 3 runs
 
 5. 5-minute cool-down walk
 
-The first one was excruciating. Having done the same 25-minute run on Week 6 Run 3, I went into it expecting to get through relatively easily. But things didn't go my way. I had made a small variation to my route, which had me running over small stretch of road with a slight incline towards the end. This didn't help at all. By the end of the 25 minutes, I felt I like I was dragging two logs along. My legs had given up.
+The first one was excruciating. Having done the same 25-minute run on Week 6 Run 3, I went into it expecting to get through relatively easily. But things didn't go my way. I had made a small variation to my route, which had me running over a small stretch of road with a slight incline towards the end. This didn't help at all. By the end of the 25 minutes, I felt like I was dragging two logs along. My legs had given up.
 
 I managed to finish the run, but I didn't feel good after it. I decided to take two rest days before my next run (I normally only take one), which turned out to be a good idea. Week 7 Run 2 was still challenging, but I finished it without a hitch. I took the same route, and there was a slight drizzle, yet I managed to run faster than I had before. Most importantly I felt good after—tired, but calm, like I had done something good for the body _and_ the mind.
 

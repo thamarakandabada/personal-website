@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/IMG_0638.JPG'
-imageAlt: 'The stage of Waterfrong Hall, with a large screen at the back. The Bootleg Beatles logo is projected on the screen.'
+imageAlt: 'The stage of Waterfront Hall, with a large screen at the back. The Bootleg Beatles logo is projected on the screen.'
 label: 'Music'
 title: 'The Bootleg Beatles'
 support: ''

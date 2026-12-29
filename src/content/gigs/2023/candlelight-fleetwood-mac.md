@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/IMG_7692.JPG'
-imageAlt: 'The St.Anne''s Cathedral before, with people trickling in to the audience'
+imageAlt: 'The St. Anne''s Cathedral before, with people trickling into the audience'
 label: 'Music'
 title: 'Candlelight: A Tribute to Fleetwood Mac'
 support: ''

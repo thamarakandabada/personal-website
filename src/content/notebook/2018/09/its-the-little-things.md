@@ -26,7 +26,7 @@ Here are 5 such things our customers have loved.
 
 Every time we get a new customer, we send them a handwritten note thanking them for trying us out.
 
-There is a ‘template’ for these messages, but if the customer has had previous contact with us in some way, we try to customize the note by referring to those conversations. This makes it more personal.
+There is a ‘template’ for these messages, but if the customer has had previous contact with us in some way, we try to customise the note by referring to those conversations. This makes it more personal.
 
 ## II. Cards
 
@@ -48,7 +48,7 @@ The birthdays we keep track of. Of other milestones — like engagements, be
 
 ![Thumbnails from a series of videos we made with customers](images/1XpgF_RpVUKducuYLq0dyaA-1024x427.webp)
 
-I mentioned earlier that there are certain things we value as a business — integrity, genuine hard work, simplicity, self awareness, for example. Our customers live these values everyday, so we created a platform to celebrate them.
+I mentioned earlier that there are certain things we value as a business — integrity, genuine hard work, simplicity, self awareness, for example. Our customers live these values every day, so we created a platform to celebrate them.
 
 The platform is a video series named “Bear Stories,” where we talk to customers of ours who excel at what they do. _Doers_, we call them. The people who make things happen.
 
@@ -62,6 +62,6 @@ With the help of [Zapier](https://zapier.com), we made an integration between ou
 
 This Google account is in turn synced to our company phone. When a customer calls us we know who’s calling, and that makes answering their order-related questions easier and looking up their order history faster. Customers also love the fact that we call them by name when answering the phone.
 
-(Although I have to admit, I haven’t done the calling-them-by-their-name part properly on some occasions in the past, leading to some disappointments. This was not intentional, I merely greeted them with something like ‘good afternoon’ only to realize later that I should have gone for ‘hi X’ instead.)
+(Although I have to admit, I haven’t done the calling-them-by-their-name part properly on some occasions in the past, leading to some disappointments. This was not intentional, I merely greeted them with something like ‘good afternoon’ only to realise later that I should have gone for ‘hi X’ instead.)
 
 These little things don’t cost us a fortune, but they do bring us closer to our customers. They are not marketing ploys — the marketability is only a bonus — and our customers see them for their authenticity. It matters.

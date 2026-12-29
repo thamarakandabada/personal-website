@@ -32,9 +32,9 @@ All that we were greeted with was more work, even more gruelling and demanding.
 
 And so this false dichotomy — this notion that, the grind now will flip over to an easy life overnight — has taken a toll on our society.
 
-Think of the thousands of graduates who are churned out from universities every year. A majority of them step out into the job market with a false sense of entitlement (that their degrees are reason enough to be offered a job.) I’ve interviewed these people. They disgust me. When they are offered jobs, they fall for this strange myth that the process of learning for them is over — partly because there’s no one to tell them now that all they have to do is get through X to to qualify for Y. I’ve worked with these people. They disgust me equally.
+Think of the thousands of graduates who are churned out from universities every year. A majority of them step out into the job market with a false sense of entitlement (that their degrees are reason enough to be offered a job.) I’ve interviewed these people. They disgust me. When they are offered jobs, they fall for this strange myth that the process of learning for them is over — partly because there’s no one to tell them now that all they have to do is get through X to qualify for Y. I’ve worked with these people. They disgust me equally.
 
-This false idea of success that we infuse in children — this narrative that, the grind is a sequential set of steps that lands you on a plateau, when in fact it is a neverending climb — exhausts them and dulls their minds well before they achieve what they otherwise would have acheived. [I’ve written about this earlier](/notebook/2017/01/redefining-ambition/).
+This false idea of success that we infuse in children — this narrative that, the grind is a sequential set of steps that lands you on a plateau, when in fact it is a neverending climb — exhausts them and dulls their minds well before they achieve what they otherwise would have achieved. [I’ve written about this earlier](/notebook/2017/01/redefining-ambition/).
 
 And while we think these nudges help us build and appreciate a meritocracy, they don’t.
 

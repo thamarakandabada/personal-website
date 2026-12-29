@@ -22,6 +22,6 @@ The incessant rain and Colombo traffic were no friends of ours in this, but the 
 
 On the one hand, it’s always nice to meet customers face to face. Most of them were thankful for the fact that we took the time to hand-deliver their orders ourselves. There was one customers who even invited us in for tea. All this reassures us of why we’re doing this business in the first place.
 
-On the other, you develop a whole new appreciation for what delivery professional do. We’ve hand-delievered orders dozens of times before, but this was a bigger operation because of the volume of holiday sales, and I can tell you, doing this on a daily basis cannot be an easy task.
+On the other, you develop a whole new appreciation for what delivery professional do. We’ve hand-delivered orders dozens of times before, but this was a bigger operation because of the volume of holiday sales, and I can tell you, doing this on a daily basis cannot be an easy task.
 
 We were tired by the end of it. But it made the holiday break that much more meaningful.

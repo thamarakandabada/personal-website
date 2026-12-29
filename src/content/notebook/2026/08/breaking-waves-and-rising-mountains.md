@@ -16,7 +16,7 @@ When I saw that [The Whitworth](https://www.whitworth.manchester.ac.uk/) had an 
 
 So, this morning after breakfast I made my way to the gallery.
 
-The focus of this exhibition was on the artists Katsuhika Hokusai and Utagawa Hiroshige, who were active during the Edo (the old name for Tokyo) period of Japan (1615-1868). Their mastery of the craft made woodblock prints a popular and profitable enterprise. Called *ukiyo-e* in Japanese, the technique involves carefully carving the scene onto a block of wood, painting the block, and then pressing it on paper to achieve the final product. From Wikipedia:
+The focus of this exhibition was on the artists Katsushika Hokusai and Utagawa Hiroshige, who were active during the Edo (the old name for Tokyo) period of Japan (1615-1868). Their mastery of the craft made woodblock prints a popular and profitable enterprise. Called *ukiyo-e* in Japanese, the technique involves carefully carving the scene onto a block of wood, painting the block, and then pressing it on paper to achieve the final product. From Wikipedia:
 
 <blockquote>The text or image is first drawn onto thin washi (Japanese paper), called gampi, then glued face-down onto a plank of close-grained wood, usually a block of smooth cherry. Oil could be used to make the lines of the image more visible. An incision is made along both sides of each line or area. Wood is then chiseled away, based on the drawing outlines. The block is inked using a brush and then a flat hand-held tool called a baren is used to press the paper against the woodblock to apply the ink to the paper.</blockquote>
 
@@ -36,7 +36,7 @@ Take the following paintings, for example. Using simple colours and gradients, t
 
 <figure>
 
-![Painting of a large waterfall with blue and white streaks of water, and two figures approaching it through the wooden landscape on the left](images/Katsushika_Hokusai,_Japanese_-_Pilgrims_at_Kirifuri_Waterfall_on_Mount_Kurokami_in_Shimotsuke_Province_-_Google_Art_Project.jpg)
+![Painting of a large waterfall with blue and white streaks of water, and two figures approaching it through the wooded landscape on the left](images/Katsushika_Hokusai,_Japanese_-_Pilgrims_at_Kirifuri_Waterfall_on_Mount_Kurokami_in_Shimotsuke_Province_-_Google_Art_Project.jpg)
 
 <figcaption>Pilgrims at Kirifuri Waterfall on Mount Kurokami in Shimotsuke Province. Katsushika Hokusai, Japanese, 1760 - 1849. Philadelphia Museum of Art, Public domain, via Wikimedia Commons</figcaption>
 
@@ -68,7 +68,7 @@ Take the following paintings, for example. Using simple colours and gradients, t
 
 </div>
 
-The power of nature is a recurring theme in these paintings. This is not only evident in paintings of landscapes battered by heavy rainfall and snow, but also in the framing of magnificent natural landmarks like Mount Fuji in repetition. Hokusai famously painted a series of 46 views of the grand mountain. The reverence for *Fujisan* in Japanese culture is encapsulated in unrivaled virtuosity in these paintings. Take Hiroshige’s *Suruga-cho*, for example, where the mountain looms over a busy town, shrouded in clouds, large than life, almost mythical.
+The power of nature is a recurring theme in these paintings. This is not only evident in paintings of landscapes battered by heavy rainfall and snow, but also in the framing of magnificent natural landmarks like Mount Fuji in repetition. Hokusai famously painted a series of 46 views of the grand mountain. The reverence for *Fujisan* in Japanese culture is encapsulated in unrivalled virtuosity in these paintings. Take Hiroshige’s *Suruga-cho*, for example, where the mountain looms over a busy town, shrouded in clouds, larger than life, almost mythical.
 
 <figure>
 

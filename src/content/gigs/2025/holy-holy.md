@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/IMG_1723-scaled.jpg'
-imageAlt: 'The band performing on stage while bright lights illuminates from the back'
+imageAlt: 'The band performing on stage while bright lights illuminate from the back'
 label: 'Music'
 title: 'Holy Holy: A Celebration of Bowie'
 support: ''

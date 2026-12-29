@@ -10,7 +10,7 @@ sections: ["Everything Else"]
 topics: ["Astro", "HTML", "CSS", "The Great Astro Migration of 2026"]
 ---
 
-I’ve been making steady progress with the new website except in one area. I’m writing lots of HTML and CSS almost every day, but not knowing any JavaScript has become an issue. Key elements like injecting a blog, making content collections, and making interactive menus require JS knowledge. While I've been able to implement all this by following Astro's tutiorials and how-to guides documented by other good samaritans on the internet, I've also had to resort to the following:
+I’ve been making steady progress with the new website except in one area. I’m writing lots of HTML and CSS almost every day, but not knowing any JavaScript has become an issue. Key elements like injecting a blog, making content collections, and making interactive menus require JS knowledge. While I've been able to implement all this by following Astro's tutorials and how-to guides documented by other good samaritans on the internet, I've also had to resort to the following:
 
 1. Write as much of the website as possible with simple HTML and CSS. This approach has made me rethink some elements I had initially wanted to port over from the current website, but I’m enjoying the challenge. 
 
@@ -20,7 +20,7 @@ One thing I couldn’t postpone, however, was a navigation menu. I had already m
 
 <figure>
 
-![The top navigation area of my website which includes the title title and tagline on the left, and the menu on the right. The menu has link to Notebook, Now, Uses, All Slashpages and the theme toggle](images/Screenshot2026-07-17at20.54.05.png)
+![The top navigation area of my website which includes the title and tagline on the left, and the menu on the right. The menu has links to Notebook, Now, Uses, All Slashpages and the theme toggle](images/Screenshot2026-07-17at20.54.05.png)
 
 <figcaption>My desktop menu</figcaption>
 </figure>
@@ -31,13 +31,13 @@ This is what I came up with after spending some time on StackOverFlow and variou
 
 <figure>
 
-![My mobile menu displayed on a small screen, which includes the same links as the desktop version, by listed top to bottom on the right hand side of the screen](images/Screenshot2026-07-17at22.18.17.png)
+![My mobile menu displayed on a small screen, which includes the same links as the desktop version, but listed top to bottom on the right hand side of the screen](images/Screenshot2026-07-17at22.18.17.png)
 
 <figcaption>My mobile menu</figcation>
 </figure>
 
 It’s a menu that is minimal yet functional, using the `:target` pseudo-class to toggle between `display: none;` and `display: flex;`.
 
-The menu and the overlay to its left is layered on top of the other elements of the page by using the `z-index` property.
+The menu and the overlay to its left are layered on top of the other elements of the page by using the `z-index` property.
 
 It’s not the most elegant solution (for example, it leaves a trailing `#mobile-menu` in the URL bar when open, and reloads the entire page to the top when closed) but it works. For now I’m happy to leave it as is, with a plan to revisit it in the near future after arming myself with some JS chops.

@@ -4,7 +4,7 @@ pubDate: 2026-10-17T18:10:00+01:00
 description: Save the last independent bookshop in Belfast city centre.
 author: Thamara Kandabada
 imageUrl: images/60C03CAF-8A1A-4EC7-8076-1DFD60014138_1_201_a.jpeg
-imageAlt: The shopfront, with the large handpainted "Keats & Chapman" sign above the entrance
+imageAlt: The shopfront, with the large hand-painted "Keats & Chapman" sign above the entrance
 imageCaption: ''
 sections:
 - Everything Else

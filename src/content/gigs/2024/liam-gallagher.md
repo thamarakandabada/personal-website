@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/IMG_0589.JPG'
-imageAlt: 'The masssive stage at the Boucher Playing Fields just before the gig started'
+imageAlt: 'The massive stage at the Boucher Playing Fields just before the gig started'
 label: 'Music'
 title: 'Liam Gallagher'
 support: 'Support act: Kasabian'

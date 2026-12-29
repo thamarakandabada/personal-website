@@ -2,6 +2,21 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/notebook/2026/09/llms-and-the-illusion-of-competence-copy/",
+      "destination": "/notebook/2026/09/llms-and-the-illusion-of-competence/",
+      "permanent": true
+    },
+    {
+      "source": "/gigs/2026/stray-gaitors/",
+      "destination": "/gigs/2026/stray-gaiters/",
+      "permanent": true
+    },
+    {
+      "source": "/notebook/topics/nagivation/",
+      "destination": "/notebook/topics/navigation/",
+      "permanent": true
+    },
+    {
       "source": "/projects/debas/2023/09/transitional-justice-in-sri-lanka/",
       "destination": "/projects/debas/2023/04/transitional-justice-in-sri-lanka/",
       "permanent": true

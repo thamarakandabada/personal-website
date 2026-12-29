@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/859B130F-FB6D-462C-8032-F92B879A0E2B_1_201_a.jpeg'
-imageAlt: 'The many memebers of the London African Gospel Choir performing on a stage illuminated by bright lists'
+imageAlt: 'The many members of the London African Gospel Choir performing on a stage illuminated by bright lights'
 label: 'Music'
 title: 'London African Gospel Choir Celebrate 40 Years of Paul Simon’s Graceland'
 support: ''

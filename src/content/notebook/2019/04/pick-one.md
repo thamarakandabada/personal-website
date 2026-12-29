@@ -16,11 +16,11 @@ I remember how simple things used to be 15 years ago. I had a favourite sport, c
 
 The point is, it used to be easy.
 
-Now, if someone asks me to pick a favorite anything, in my mind it registers dangerously close to an insult.
+Now, if someone asks me to pick a favourite anything, in my mind it registers dangerously close to an insult.
 
 Having thought about this, I can think of a few reasons why.
 
-1. My 10-year-old self did not have a fair understanding of the **variety** of things out there. Having no access to internet must have had a lot to do with that. I simply had to decide what I liked most out of the handful of movies I had seen, or the songs I had listened to. The half life of favorites is much shorter in the age of Netflix.
+1. My 10-year-old self did not have a fair understanding of the **variety** of things out there. Having no access to internet must have had a lot to do with that. I simply had to decide what I liked most out of the handful of movies I had seen, or the songs I had listened to. The half life of favourites is much shorter in the age of Netflix.
 
 3. My younger self probably didn't care about **being judged** for my choices. Even now, I think I’m immune to everyone else’s opinions of me for the most part, but there is a small but irreconcilable part in everyone’s mind that worries, isn’t there?
 

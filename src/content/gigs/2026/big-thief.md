@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/A4CA398A-C2E4-4572-B9F0-466561362B94_1_105_c.jpeg'
-imageAlt: 'Big Thief on stage illuminated by glowing red lights; guitarist Buck Meek on the left, bassist Joshua Crumbly in the middle and guitaist/vocalist Adrienne Lenker on the right. The drummer is obscured by a head in the audience.'
+imageAlt: 'Big Thief on stage illuminated by glowing red lights; guitarist Buck Meek on the left, bassist Joshua Crumbly in the middle and guitarist/vocalist Adrianne Lenker on the right. The drummer is obscured by a head in the audience.'
 label: 'Music'
 title: 'Big Thief'
 support: 'Support act: Ata Kak'

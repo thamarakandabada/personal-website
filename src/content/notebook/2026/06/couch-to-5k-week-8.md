@@ -10,7 +10,7 @@ sections: ["Life"]
 topics: ["Running", "Exercise", "Couch to 5K"]
 ---
 
-On Tuesday, I finished week 8 of the program. The 3 runs followed this format:
+On Tuesday, I finished week 8 of the programme. The 3 runs followed this format:
 
 1. 5-minute warm-up walk
 
@@ -24,7 +24,7 @@ Here are my pace splits from the second run. Splits 1 and 3 generally tend to be
 
 ![A screenshot from Runna showing 3 pace splits. The first one at 13 minutes per mile, the second and third ones at 12:03 minutes per mile.](images/Screenshot-2026-06-25-at-7.20.54-pm-1024x629.png)
 
-I’m starting week 9 today, right after I publish this blogpost, and it will be the first time ever in my entire life where I would run for 30 minutes non-stop. I could have kept on going and completed a 30-minute run on Tuesday, but I decided strict adherence to the program is the best way forward.
+I’m starting week 9 today, right after I publish this blogpost, and it will be the first time ever in my entire life where I would run for 30 minutes non-stop. I could have kept on going and completed a 30-minute run on Tuesday, but I decided strict adherence to the programme is the best way forward.
 
 I feel confident. I feel good. I can take this on. I’m going running tonight in the middle of a heatwave. I must be mad.
 

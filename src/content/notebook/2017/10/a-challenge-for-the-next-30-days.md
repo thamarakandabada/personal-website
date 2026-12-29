@@ -66,7 +66,7 @@ I kept the Widgets screen simple, too. The only active widgets I have right now 
 
 ## Calendar
 
-To ensure I’m getting the best out of this new hack, I scheduled in three 30–45 minute blocks per day to check up on my notifications (that is, the ones left over once I’ve taken care of the most important ones — eg: the emails I’ve received once I’ve dealt right away with Twitter messages from cutomers.)
+To ensure I’m getting the best out of this new hack, I scheduled in three 30–45 minute blocks per day to check up on my notifications (that is, the ones left over once I’ve taken care of the most important ones — eg: the emails I’ve received once I’ve dealt right away with Twitter messages from customers.)
 
 I had been doing this for some time now, but every now and then I had sneaked out of whatever I was doing to check my Facebook profile, especially after seeing the notification badges on the app icon. The plan now is to stop this altogether, with no notification badges to tempt me.
 

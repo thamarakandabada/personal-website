@@ -26,13 +26,13 @@ By then, in my head I was articulating the complaint I was going to write to the
 
 Then, almost in an instant, I was calm. I didn’t feel the need to call the rider compulsively any longer. I didn’t care if the food would turn out to be cold. I was not angry.
 
-It was almost as if someone had flipped a switch in my head. It took me a minute to realize that I alone had done it, no one else.
+It was almost as if someone had flipped a switch in my head. It took me a minute to realise that I alone had done it, no one else.
 
 I forgave the rider immediately. For the next few moments I ran through my mind a number of events that might have caused the man to be held back. What if his phone battery was dead? What if the restaurant was causing the delay? What if he had been in an accident? I even worried a little. It was as if I had opened the floodgates of reason.
 
 I chose not to be angry. I chose to let it pass.
 
-Anger is such a useful emotion. For some people, like Nobel Laureate Kailash Satyarti, who has [famously alluded to anger as the inspiration for his activism](https://www.ted.com/talks/kailash_satyarthi_how_to_make_peace_get_angry), it is the basis of their life’s work. For some there is no better muse for creative urgency than that which arises from being angry at something.
+Anger is such a useful emotion. For some people, like Nobel Laureate Kailash Satyarthi, who has [famously alluded to anger as the inspiration for his activism](https://www.ted.com/talks/kailash_satyarthi_how_to_make_peace_get_angry), it is the basis of their life’s work. For some there is no better muse for creative urgency than that which arises from being angry at something.
 
 It is in human nature to give in to anger every now and then. It is involuntary. But _staying angry_, for days on end or more, and at things you have little control over, that is a **decision**. The problem, even with a justified burst of anger, is that it has all the potential to overflow its banks. The longer you stay angry at something, the more you divorce yourself from logical reasoning, and the more you take offence at trivial things, as if the world revolved around you.
 

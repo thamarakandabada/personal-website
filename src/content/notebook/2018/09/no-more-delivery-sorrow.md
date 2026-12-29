@@ -26,7 +26,7 @@ Because there is a certain reluctance among most Sri Lankans to use online payme
 
 In contrast, reliable companies that provide B2C logistics services are exceedingly rare. This is one thing e-commerce businesses should look out for.
 
-We’ve gone through several phases of organizing our deliveries during the past one-year-and-three-months.
+We’ve gone through several phases of organising our deliveries during the past one-year-and-three-months.
 
 ## I. The DIY Phase
 
@@ -54,11 +54,11 @@ Another time, a rider from the company confronted one of our customers in a not-
 
 The customer was not happy at all. It was his first order, and our delivery partner had tainted our reputation for good.
 
-One thing to note here is that the customer does not care at all about the fact that we have no control over the delivery company and the riders they employ. The customer deals with us, not our partners, however important they might be in the fulfillment process. In the customer’s eyes, we had screwed up. He didn’t want to come back.
+One thing to note here is that the customer does not care at all about the fact that we have no control over the delivery company and the riders they employ. The customer deals with us, not our partners, however important they might be in the fulfilment process. In the customer’s eyes, we had screwed up. He didn’t want to come back.
 
 We lodged a complaint, of course. To this day we haven’t had any updates on the ‘inquiry’ into the incident.
 
-We realized that we had to take things in to our own hands after going through these unpleasant experiences. We did, by doing our own deliveries again.
+We realised that we had to take things in to our own hands after going through these unpleasant experiences. We did, by doing our own deliveries again.
 
 The process was quite simple. We put out an ad for a part time delivery rider. We also asked some friends of ours to look for a person who’d be interested.
 

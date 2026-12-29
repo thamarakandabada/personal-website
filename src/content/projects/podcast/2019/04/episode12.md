@@ -33,7 +33,7 @@ You can find Nisansa’s lengthy thread on Twitter [here](https://twitter.com/N
 
 1. Prime Directive (Star Trek), Wikipedia: [https://en.wikipedia.org/wiki/Prime\_Directive](https://web.archive.org/web/20221129140520/https://en.wikipedia.org/wiki/Prime_Directive)
 
-3. _Dynasties: should nature documentary crews save the animals they film?_, The Convesation: [http://theconversation.com/dynasties-should-nature-documentary-crews-save-the-animals-they-film-107539](https://web.archive.org/web/20221129140520/http://theconversation.com/dynasties-should-nature-documentary-crews-save-the-animals-they-film-107539)
+3. _Dynasties: should nature documentary crews save the animals they film?_, The Conversation: [http://theconversation.com/dynasties-should-nature-documentary-crews-save-the-animals-they-film-107539](https://web.archive.org/web/20221129140520/http://theconversation.com/dynasties-should-nature-documentary-crews-save-the-animals-they-film-107539)
 
 5. _Outraged BBC viewers: ‘Why didn’t you save baby elephant?’_, The South African: [https://www.thesouthafrican.com/outraged-bbc-viewers-why-didnt-you-save-baby-elephant/](https://web.archive.org/web/20221129140520/https://www.thesouthafrican.com/outraged-bbc-viewers-why-didnt-you-save-baby-elephant/)
 

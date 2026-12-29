@@ -10,7 +10,7 @@ sections: ["Everything Else"]
 topics: ["Music", "Live Music", "Gigs"]
 ---
 
-I took two days off work this week—which is quite a rare thing for me to do—to fly off the Manchester. I go there quite a lot for [gigs](/gigs/), and I feel like I know the city quite well even though I have never lived there.
+I took two days off work this week—which is quite a rare thing for me to do—to fly off to Manchester. I go there quite a lot for [gigs](/gigs/), and I feel like I know the city quite well even though I have never lived there.
 
 This was a quick trip. I flew there on Monday and flew back to Belfast on Tuesday. But it was no ordinary gig. I went to see David Byrne, a once-in-a-generation genius, and one of my musical heroes.
 

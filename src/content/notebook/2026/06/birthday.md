@@ -20,4 +20,4 @@ I simply just dislike all the cultural baggage that comes with the day you just 
 
 Thankfully, my wife understands this. She insists on cooking for me every year (because she is a caring person), and leaves me to my own devices.
 
-I’m trying to put more things on paper, especially about topics I have strong feelings and opinions on, in preparation for my “codex”. It will be a living document about my beliefs and guiding principals. Not taking birthdays seriously may seem like such an insignificant thing, but I have been asked about it enough to warrant a blog post. Now I can just send people a link.
+I’m trying to put more things on paper, especially about topics I have strong feelings and opinions on, in preparation for my “codex”. It will be a living document about my beliefs and guiding principles. Not taking birthdays seriously may seem like such an insignificant thing, but I have been asked about it enough to warrant a blog post. Now I can just send people a link.

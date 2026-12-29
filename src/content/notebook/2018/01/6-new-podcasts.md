@@ -54,7 +54,7 @@ The show talks about everything from maintenance, reviews of new products, tips 
 
 This is for science enthusiasts. The show is all about separating facts from fiction concerning a wide range of topics, especially ones that are hotly debated in contemporary discourse.
 
-The podcast is interview-heavy. I find the discussions with scientists and experts in the featured fields extremely insightful. One of my favorite recent episodes is this [one about the impact of plastic straws and other plastic products filling our oceans.](https://web.archive.org/web/20181002140139/http://www.gimletmedia.com/science-vs/plastics-the-final-straw#episode-player)
+The podcast is interview-heavy. I find the discussions with scientists and experts in the featured fields extremely insightful. One of my favourite recent episodes is this [one about the impact of plastic straws and other plastic products filling our oceans.](https://web.archive.org/web/20181002140139/http://www.gimletmedia.com/science-vs/plastics-the-final-straw#episode-player)
 
 There’s something to be said about the production quality of this podcast, too. The sound design in particular is commendable. I’m all for making science accessible and popular, and this podcast does just that. I’m hooked.
 

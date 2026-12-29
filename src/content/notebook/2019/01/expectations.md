@@ -14,15 +14,15 @@ _This is one in a series of posts where I document my startup journey. If you ju
 
 * * *
 
-There’s one thing I have had to get better at over the course of the last 18 months: **apologizing.**
+There’s one thing I have had to get better at over the course of the last 18 months: **apologising.**
 
-I’ve had to apologize for many things. Delayed deliveries, mixed up orders, damaged products, unsatisfactory packaging, rude third-party delivery guys (yes!), the proverbial nine yards and a little bit more.
+I’ve had to apologise for many things. Delayed deliveries, mixed up orders, damaged products, unsatisfactory packaging, rude third-party delivery guys (yes!), the proverbial nine yards and a little bit more.
 
 The details vary, but there is common thread in all these apologies. In their most general form, they sound like this:
 
 <blockquote>I’m sorry I failed to meet your expectations.</blockquote>
 
-That is because all these mistakes we’ve had to apologize for are matters of expectation management. I have to admit we’ve been a little haphazard in that department.
+That is because all these mistakes we’ve had to apologise for are matters of expectation management. I have to admit we’ve been a little haphazard in that department.
 
 **Here’s the most recent example:**
 
@@ -36,6 +36,6 @@ Now, this is completely on me. I had made things so.
 
 When something like this happens, I freak out a little. Knowing that you’ve fucked something up is unnerving enough, but what bothers me the most is that I don’t have the communication skills to let the customer know that I truly feel that way.
 
-I’ve always tried to own up to those mistakes and make my apologies come out as sincere as possible, but there’s still a lot of work to do. Not just with the apologizing part — because frankly the solution is to come to a point where we don’t make mistakes that need apologizing for — but with maintaining customer interactions that don’t result in unrealistic expectations.
+I’ve always tried to own up to those mistakes and make my apologies come out as sincere as possible, but there’s still a lot of work to do. Not just with the apologising part — because frankly the solution is to come to a point where we don’t make mistakes that need apologising for — but with maintaining customer interactions that don’t result in unrealistic expectations.
 
 How do you manage expectations?

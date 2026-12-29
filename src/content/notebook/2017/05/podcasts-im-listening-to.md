@@ -22,7 +22,7 @@ This podcast from [HowStuffWorks.com](http://www.howstuffworks.com) is about all
 
 ## 2\. Invisibilia
 
-Perhaps one of the best discoveries I made in the past months was that [NPR](http://www.npr.org) has an amazing directory of podcasts. _Invisibilia_ is one of them. As the name suggests, the discussions revolve around invisble forces that control human behaviour — ideas, beliefs, assumptions and emotions (no, not those other baseless pseudoscience-y stuff.)
+Perhaps one of the best discoveries I made in the past months was that [NPR](http://www.npr.org) has an amazing directory of podcasts. _Invisibilia_ is one of them. As the name suggests, the discussions revolve around invisible forces that control human behaviour — ideas, beliefs, assumptions and emotions (no, not those other baseless pseudoscience-y stuff.)
 
 [**_Listen to Invisibilia_**](http://www.npr.org/podcasts/510307/invisibilia)
 
@@ -70,7 +70,7 @@ Because [Sam Harris](https://twitter.com/SamHarrisOrg). **WARNING:** Staunch ath
 
 ## 10\. TED Radio Hour
 
-This is my way of consuming more than one [TED Talk](https://www.ted.com) at once. NPR’s _TED Radio Hour_ centers around a particular theme each week, and feature TED Speakers who are associated with that theme. They dive in to the interesting backstories and intimate details of how each TED Talk came aboout. It’s fascinating.
+This is my way of consuming more than one [TED Talk](https://www.ted.com) at once. NPR’s _TED Radio Hour_ centres around a particular theme each week, and feature TED Speakers who are associated with that theme. They dive in to the interesting backstories and intimate details of how each TED Talk came aboout. It’s fascinating.
 
 [**_Listen to TED Radio Hour_**](http://www.npr.org/programs/ted-radio-hour/)
 
@@ -94,11 +94,11 @@ This podcast is a spinoff of the all-time favourite [_StarTalk Radio_](https://w
 
 ## 14\. Tell Me Something I Don’t Know
 
-_TMSIDK_ is a game show. But it’s not one you’d listen to just fro comic relief. The game is for people to come up and present the judge panel with something that they’d not know. It is indeed fun, and comical in all respects. But it’s also inofrmative.
+_TMSIDK_ is a game show. But it’s not one you’d listen to just fro comic relief. The game is for people to come up and present the judge panel with something that they’d not know. It is indeed fun, and comical in all respects. But it’s also informative.
 
 [**_Listen to TMSIDK_**](http://tmsidk.com)
 
-## 15\. Freakonomic Radio
+## 15\. Freakonomics Radio
 
 If you’ve read the [Freakonomics books](https://web.archive.org/web/20170326055622/https://www.goodreads.com/series/102787-freakonomics), you’d know what this podcast is about. Economics plays a part in almost all things in our lives, sometimes in freakish ways. The podcast (as do the books) explores these freakish ways every week.
 

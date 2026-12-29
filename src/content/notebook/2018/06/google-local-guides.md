@@ -7,12 +7,12 @@ imageUrl: ''
 imageAlt: ''
 imageCaption: ''
 sections: ["Everything Else"]
-topics: ["Google Maps", "Crowdsourcing", "Nagivation", "Local Guides"]
+topics: ["Google Maps", "Crowdsourcing", "Navigation", "Local Guides"]
 ---
 
 I’m a huge fan of crowdsourcing. I try to be involved in crowdsourcing projects whenever time permits. I contribute to Wikipedia, Google Translate and Facebook Translate regularly, but the platform I’m most active on is Google Maps.
 
-Google Maps has this amazing program called Google Local Guides. Local Guides are the people who contribute to improving the product by adding places, editing information (such as phone numbers and addresses of places), adding pictures of places, writing reviews and validating information added by other people.
+Google Maps has this amazing programme called Google Local Guides. Local Guides are the people who contribute to improving the product by adding places, editing information (such as phone numbers and addresses of places), adding pictures of places, writing reviews and validating information added by other people.
 
 They’ve gamified this process quite well by giving points to Local Guides based on the contributions they make. Based on the points you’ve accumulated, you can go up in your Local Guide Level. I’m currently a Level 8 Local Guide.
 
@@ -34,7 +34,7 @@ Local Guides also get together quite frequently by hosting small meet ups. These
 
 ![The Google Local Guides connect homepage where Local Guides create events and meetups](images/1mvfoJjSUqf3b1qvVkIKFDQ-1024x462.webp)
 
-There is alsoa forum for Local Guides, called [Local Guides Connect](https://www.localguidesconnect.com), which is a place for discussion among the program participants. The forum is very active and vibrant, and you can find a lot of Local Guides sharing tips and tricks, stories and photos of interesting places they’ve visited, feedback about the program and the Google Maps app among many other things.
+There is also a forum for Local Guides, called [Local Guides Connect](https://www.localguidesconnect.com), which is a place for discussion among the programme participants. The forum is very active and vibrant, and you can find a lot of Local Guides sharing tips and tricks, stories and photos of interesting places they’ve visited, feedback about the programme and the Google Maps app among many other things.
 
 ![The Google Local Guides discussions page](images/1O25iwH1nqClbmM85XnBD1A-1024x783.webp)
 
@@ -42,6 +42,6 @@ Every year, Google hosts an event in San Francisco exclusively for Local Guides.
 
 ![The homepage of Connect Live](images/1gGvWiVHUrb61XrjHqCvOow-1024x548.webp)
 
-If you’d like to be part of the program, please join through [this link](https://maps.google.com/localguides). All you need is a Google account. I’d be happy to answer any question you have about it.
+If you’d like to be part of the programme, please join through [this link](https://maps.google.com/localguides). All you need is a Google account. I’d be happy to answer any question you have about it.
 
-I can promise you that the experience will bring you a lot of satisfaction. You don’t get any monetary returns out of this, of course, but knowing that your efforts are going to help the millions of people using the map everyday is reward enough.
+I can promise you that the experience will bring you a lot of satisfaction. You don’t get any monetary returns out of this, of course, but knowing that your efforts are going to help the millions of people using the map every day is reward enough.

@@ -10,13 +10,13 @@ sections: ["Everything Else"]
 topics: ["News", "Facts", "Filter Bubble", "Fake News", "Sensationalism"]
 ---
 
-Why does your mother always criticize your driving?
+Why does your mother always criticise your driving?
 
 She does that all the time. No matter how fast or slow you drive, she’s got something to say. But why?
 
 Fundamentally, the answer to this question might have something in common with the reason why you might be more scared of a snake than you are of a car. Confused? Let me explain.
 
-Imagine that a snake slithers past you. Even if the animal didn’t bite, you might have been momentarily struck by the mortal dread of imaging the ‘what-if’ of it biting. Now imagine that a car speeds past you. Do ever ever give as much thought about the possibility of it running you over?
+Imagine that a snake slithers past you. Even if the animal didn’t bite, you might have been momentarily struck by the mortal dread of imagining the ‘what-if’ of it biting. Now imagine that a car speeds past you. Do you ever give as much thought about the possibility of it running you over?
 
 Yet, statistics tell us that [58 deaths](http://www.sundaytimes.lk/111030/News/nws_18.html) were caused by snake bites in 2008 (in Sri Lanka — and yes, this was the latest data I could find,) while [2328 people died](http://www.police.lk/index.php/traffic-police/112-traffic-statistics-fatalities-and-no) in road accidents in the same year. So, why aren’t cars scarier than snakes?
 
@@ -38,7 +38,7 @@ Several factors affect out perception of risk. As noted by Paul Slovic, a profes
 
 1. **Trust:** You automatically assume lower risk in a transaction with a person you trust.
 
-3. **Control:** You assume that there’s lower risk when you are in control. The reason why your mother freaks out when you’re driving is not because you’re in the driving seat. It’s because she’s not. (This is pretty interesting psychological behavior because, even if your mother cannot drive, she’s predisposed to feel safer when she’s in control of, in this case, the vehicle.)
+3. **Control:** You assume that there’s lower risk when you are in control. The reason why your mother freaks out when you’re driving is not because you’re in the driving seat. It’s because she’s not. (This is pretty interesting psychological behaviour because, even if your mother cannot drive, she’s predisposed to feel safer when she’s in control of, in this case, the vehicle.)
 
 5. **The nature of the occurrence (Catastrophic or Chronic):** A plane crash is scary because it carries the illusion of tangibility. A heart disease you’re going to get in 20 years because of your unhealthy eating habits does not feel so scary right now.
 
@@ -58,7 +58,7 @@ Educators like [Hans Rosling](https://en.wikipedia.org/wiki/Hans_Rosling) (who p
 
 Media Sensationalism that fuels [availability bias](https://en.wikipedia.org/wiki/Availability_heuristic) (think, the coverage on 9/11 attacks) is not the only culprit here. The rise (and triumph) of populist political camps is disconcerting. The rhetoric today seems to revolve mostly around race and economics, but the long term implications are far greater.
 
-I’ve [written earlier](/notebook/2017/03/the-perils-of-determinism/) about how astrologers make money by playing the determinism card. That analogy applies here as well, because, when we seek knowledge through horoscopes and not through facts and data, we’re discrediting centuries of work in scientific advancement and defecating in the faces of people who made it possible. (I couldn’t put that in a less dramatic way, I apologize.)
+I’ve [written earlier](/notebook/2017/03/the-perils-of-determinism/) about how astrologers make money by playing the determinism card. That analogy applies here as well, because, when we seek knowledge through horoscopes and not through facts and data, we’re discrediting centuries of work in scientific advancement and defecating in the faces of people who made it possible. (I couldn’t put that in a less dramatic way, I apologise.)
 
 Insurance businesses manipulate our inability to evaluate risks to make money off things like flight insurance and diamond ring insurance. I don’t have anything against insurance businesses, but it’s funny how easy it is for us to give into emotions, oblivious to the fact that someone else stands to gain every time we do so.
 

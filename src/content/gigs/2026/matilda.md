@@ -1,6 +1,6 @@
 ---
 imageUrl: 'images/1DFEC8BF-BC84-4BBC-8152-A725E60EAFF1_1_102_o.jpeg'
-imageAlt: 'The stage of the Cambridge Theatre, illuminated in multi-cloured lights and decorated with a large set piece resembling scrabble tiles bursting out of all the sides of the stage'
+imageAlt: 'The stage of the Cambridge Theatre, illuminated in multi-coloured lights and decorated with a large set piece resembling scrabble tiles bursting out of all the sides of the stage'
 label: 'Theatre'
 title: 'Matilda The Musical'
 support: ''

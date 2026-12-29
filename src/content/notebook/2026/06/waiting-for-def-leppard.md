@@ -4,7 +4,7 @@ pubDate: 2026-06-26
 description: 'Another pre-gig dispatch'
 author: 'Thamara Kandabada'
 imageUrl: 'images/img_5253.jpg'
-imageAlt: 'The stage at Belsonic being prepared by the road crews of Extreme an Def Leppard'
+imageAlt: 'The stage at Belsonic being prepared by the road crews of Extreme and Def Leppard'
 imageCaption: 'I like to get very close to the stage so I can examine all the gear'
 sections: ["Everything Else"]
 topics: ["Writing", "Gigs"]
@@ -17,7 +17,7 @@ Yesterday, in the sweltering heat, I went for a run. It was the first run of wee
 
 Tomorrow we fly to Wales for a week. In the evening I’m going to a gig in Cardiff. Alter Bridge, a band I love. On Sunday I’m seeing Metallica. It’s a busy weekend and a rocking start to a holiday.
 
-We head to North Wales after that. We’ll spend some time in the coast and then work our way back through the mountains. There’s a mid-week Snowdon hike in the itinerary that I’m hoping I wouldn’t run out of energy for.
+We head to North Wales after that. We’ll spend some time on the coast and then work our way back through the mountains. There’s a mid-week Snowdon hike in the itinerary that I’m hoping I wouldn’t run out of energy for.
 
 I am of course planning to finish my last two Couch to 5K runs amidst all this.
 

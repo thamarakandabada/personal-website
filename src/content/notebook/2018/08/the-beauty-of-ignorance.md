@@ -34,11 +34,11 @@ In our quest to understand the cosmos, and through it our place in the grand sch
 
 The same urge that gave birth to these stories, brought the Golden Record into life. Because in our rather dull reality, where we lack the technological might to take to space ourselves like Captain Kirk did, our only option was sending out a machine in our stead.
 
-Curiosity fueled the Voyager. Ignorance gave it wings.
+Curiosity fuelled the Voyager. Ignorance gave it wings.
 
 Because ignorance makes us feel vulnerable. It implores us to look for answers, and know better. We venture in to the great unknown not despite our ignorance, but because of it.
 
-But The Voyager — although it is perhaps the most romantic undertaking— is just one such project. A myriad of ambitious endeavors are being worked on every minute of every day.
+But The Voyager — although it is perhaps the most romantic undertaking— is just one such project. A myriad of ambitious endeavours are being worked on every minute of every day.
 
 While some are content to have the [gaps in their knowledge filled by a God](https://youtu.be/ytaf30wuLbQ), Science asks questions and conducts experiments of galactic proportions to curb our ignorance. The indefatigable bastions of our quest for knowledge do not rest.
 

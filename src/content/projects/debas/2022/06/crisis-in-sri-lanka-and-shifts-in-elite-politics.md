@@ -7,7 +7,7 @@ authorPhotoUrl: 'images/WhatsApp-Image-2022-05-22-at-6.19.54-PM.jpeg'
 authorPhotoAlt: 'Profile photo of Rajni Gamage'
 imageUrl: 'images/52034175530_7102082ce8_o.jpg'
 imageAlt: 'A vendor at Galle Face Green selling Guy Fawkes masks and Sri Lankan flags'
-imageCaption: '“GotaGoGama Protest Site at Galle Face, Colombo” is copyright (c) 2022 Nazly Ahmed and made available under a Attribution-Noncommercial-Share Alike 2.0 license'
+imageCaption: '“GotaGoGama Protest Site at Galle Face, Colombo” is copyright (c) 2022 Nazly Ahmed and made available under an Attribution-Noncommercial-Share Alike 2.0 license'
 disclaimer: 'The opinions expressed in this article are those of the author. They do not reflect the opinions or views of Debas. We welcome authors to submit responses to the arguments made in this article by sending in their pitches to debasdialogues [at] gmail [dot] com. Accepted submissions will be paid a standard honorarium.'
 language: 'English'
 ---

@@ -18,4 +18,4 @@ All feeds have autodiscovery enabled by passing them on to the homepage's `<head
 
 The [migration](/notebook/topics/the-great-astro-migration-of-2026/) is still far from over, but progress is being made every day, albeit slowly. This was an important step for me, as RSS is a cornerstone of [the open web](https://www.terrygodier.com/the-boring-internet).
 
-I still need to mark all the feeds up with `h-feed` microformats. Thw Gigs feed still has a number of entries to be ported over from the old website. There is much to do, and never enough time.
+I still need to mark all the feeds up with `h-feed` microformats. The Gigs feed still has a number of entries to be ported over from the old website. There is much to do, and never enough time.

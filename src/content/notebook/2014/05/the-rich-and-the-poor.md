@@ -14,7 +14,7 @@ _Community owned property. Collective contribution. Equal wealth distribution. A
 
 Justice it is, for there comes about the complete absence of inequality, and [Thomas Piketty](http://en.wikipedia.org/wiki/Thomas_Piketty) would have the least worry of authoring another book. What is equal in not always what is just, but for what it’s worth, subjectivity leaves room for the ambiguous to play with your mind.
 
-I am no economist, but I do understand the constraints to be dealt with when a command economy is in practice. And the modernist businessman in you would tell me that today’s nerve breaking competition is no place for the government to be in charge of. I agree. But I still can’t get over that feeling, that 15-year old me in the back of my head, sympathizing the downtrodden, exploited, stressed out people in the bottom.
+I am no economist, but I do understand the constraints to be dealt with when a command economy is in practice. And the modernist businessman in you would tell me that today’s nerve breaking competition is no place for the government to be in charge of. I agree. But I still can’t get over that feeling, that 15-year old me in the back of my head, sympathising the downtrodden, exploited, stressed out people in the bottom.
 
 And of course I never made those sentiments public. Mine was a childhood spent with enough and more half-wits around me.
 
@@ -28,7 +28,7 @@ The Communists forgot something;
 
 **_Human nature._**
 
-Material wealth could be the source of your happiness; the only stop for your train of thoughts. It could easily be the bullet to your gun of jealousy; the dope that gets you high. The fate of every world citizen, the agenda of every government and the carefully crafted lie of every diplomat could be the consequence of this never ending greed for wealth. And the Communists’ solution for a new world order was fueled thus. Equal distribution of wealth, and everybody’s happy.
+Material wealth could be the source of your happiness; the only stop for your train of thoughts. It could easily be the bullet to your gun of jealousy; the dope that gets you high. The fate of every world citizen, the agenda of every government and the carefully crafted lie of every diplomat could be the consequence of this never ending greed for wealth. And the Communists’ solution for a new world order was fuelled thus. Equal distribution of wealth, and everybody’s happy.
 
 _What you can touch is what you own_ was the simple definition. What triggers emotion was simply forgotten.
 

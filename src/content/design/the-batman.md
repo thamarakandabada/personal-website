@@ -9,6 +9,6 @@ imageAlt: 'The Riddler looming large in the back as Batman and Catwoman look at 
 director: 'Matt Reeves'
 ---
 
-I have a few friends who were unimpressed with this film, but I quite enjoyed it. I thought Robert Pattinson did a fine job of potraying an inexperienced Batman trying to do his best.
+I have a few friends who were unimpressed with this film, but I quite enjoyed it. I thought Robert Pattinson did a fine job of portraying an inexperienced Batman trying to do his best.
 
 [Digital copy](https://ko-fi.com/s/c8b8717cf7)

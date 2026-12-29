@@ -1,6 +1,6 @@
 ---
 title: 'Will debt be China’s undoing?'
-description: 'On the Chinese cconomy '
+description: 'On the Chinese economy '
 pubDate: 2014-04-24
 author: 'Thamara Kandabada'
 imageUrl: ''
