@@ -189,7 +189,7 @@
 .subheading {
     color: var(--text-secondary);
     font-family: var(--font-family-heading-italic);
-    font-size: var(--font-size-h2);
+    font-size: var(--font-size-h3);
     margin: 0;
 }
 
