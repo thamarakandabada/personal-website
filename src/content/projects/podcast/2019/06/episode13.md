@@ -23,4 +23,4 @@ We’re back after a bit of a hiatus. So much has happened since you last heard 
 
 9. Himal’s question on Twitter, “Why do you tweet?”: [https://twitter.com/himalkk/status/1123448366837510144](https://twitter.com/himalkk/status/1123448366837510144)
 
-11. Episode 6 of The Bad Take, titled _On Digital Demons_: [https://thebadtake.com/episode6/](/projects/podcast/2018/10/episode6)
+11. Episode 6 of The Bad Take, titled _On Digital Demons_: [https://thebadtake.com/episode6/](/projects/podcast/2018/10/episode6/)

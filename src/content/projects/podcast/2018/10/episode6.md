@@ -51,6 +51,6 @@ Social media is all around us, controlling so many aspects of our lives. For a l
 
 37. _Is the Answer to Phone Addiction a Worse Phone?_, The New York Times: [https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html](https://web.archive.org/web/20221129135858/https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html)
 
-39. _Declutter_, The World As I See It: [https://thamara.blog/de-clutter-529689558558](/notebook/2017/11/declutter)
+39. _Declutter_, The World As I See It: [https://thamara.blog/de-clutter-529689558558](/notebook/2017/11/declutter/)
 
 41. _TECH SAVVY with CD and Mirantha_, Anchor: [https://anchor.fm/tech-savvy](https://anchor.fm/tech-savvy)

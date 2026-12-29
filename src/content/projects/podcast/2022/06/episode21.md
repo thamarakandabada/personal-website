@@ -21,4 +21,4 @@ Rajni is on Twitter at [@Rajni\_Gamage](https://web.archive.org/web/20221129152
 
 3. _The Next Experiments in Elitism_, Ribbonfarm Studio: [https://studio.ribbonfarm.com/p/the-next-experiments-in-elitism](https://web.archive.org/web/20221129152918/https://studio.ribbonfarm.com/p/the-next-experiments-in-elitism)
 
-5. Debas.lk: [https://www.debas.lk](/projects/debas)
+5. Debas.lk: [https://www.debas.lk](/projects/debas/)

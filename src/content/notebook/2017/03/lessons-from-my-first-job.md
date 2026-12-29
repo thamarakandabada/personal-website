@@ -34,7 +34,7 @@ I cannot stress enough the importance of learning. In fact, a grave mistake most
 
 If you feel uncomfortable doing this, you can always start with a closely related field. For example, a marketer could learn bit of sales, or web design, while a software engineer could dabble a bit in project management.
 
-The key is to develop a thirst for knowledge and learning. Right now, I’m reading everyday and learning a lot about tech, film, philosophy, economics and diplomacy among others. They are seemingly unrelated fields, but once you start [opening your mind to different areas of knowledge](/notebook/2017/01/redefining-ambition), the parallels that you can draw are extremely interesting.
+The key is to develop a thirst for knowledge and learning. Right now, I’m reading everyday and learning a lot about tech, film, philosophy, economics and diplomacy among others. They are seemingly unrelated fields, but once you start [opening your mind to different areas of knowledge](/notebook/2017/01/redefining-ambition/), the parallels that you can draw are extremely interesting.
 
 Even more important are the meaningful conversations I have with people from different backgrounds because of what I know. I no longer feel like I don’t belong with my programmer-colleagues because I almost always know what’s around the corner in tech.
 

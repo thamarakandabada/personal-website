@@ -18,9 +18,9 @@ topics:
 
 At the last [Homebrew Website Club (Europe/London time zone)](https://events.indieweb.org/tag/gmt) of 2026, [Dave Letorey](https://letorey.co.uk/) said that he had written more blog posts this year than in all the previous years combined. Now that I think about it, the same is true for me.
 
-I started my blog in 2014. I posted actively for a few months, but the consistency waned quickly. I've [written previously](/notebook/2026/03/duodecennium) about how things have changed over my first 12 years on the internet. But this is the year things changed the most. A now-defunct version of my [changelog](/changelog-legacy) (I have a current version [here](/changelog)) gives some insight into what things were set in motion in the first half of the year alone. 
+I started my blog in 2014. I posted actively for a few months, but the consistency waned quickly. I've [written previously](/notebook/2026/03/duodecennium/) about how things have changed over my first 12 years on the internet. But this is the year things changed the most. A now-defunct version of my [changelog](/changelog-legacy/) (I have a current version [here](/changelog/)) gives some insight into what things were set in motion in the first half of the year alone. 
 
-In January I began the process of expanding my site beyond a mere blog. [Archival](/notebook/2026/03/archiving) was the name of the game. I had quit all social media platforms except Instagram, LinkedIn, and Reddit by this point, but there were fragments of a life lived online scattered across various corners of the internet that I wanted to bring under one roof. My blog—barely updated in years—lived on Medium, two website projects I had worked on were dead, and the concept of a "digital garden" was still completely alien to me. 
+In January I began the process of expanding my site beyond a mere blog. [Archival](/notebook/2026/03/archiving/) was the name of the game. I had quit all social media platforms except Instagram, LinkedIn, and Reddit by this point, but there were fragments of a life lived online scattered across various corners of the internet that I wanted to bring under one roof. My blog—barely updated in years—lived on Medium, two website projects I had worked on were dead, and the concept of a "digital garden" was still completely alien to me. 
 
 I discovered the IndieWeb movement in a roundabout way. I had seen my friend [Kaveen's now page](https://ukr.lk/now/), which led me to [nownownow.com](https://nownownow.com/). While browsing through some other websites with now pages, I stumbled upon [uses.tech](https://uses.tech/). I may then have found [slashpages.net](https://slashpages.net/). The [IndieWeb wiki](https://indieweb.org/) came next, which led me to the [IndieWeb Chat](https://chat.indieweb.org/). I never thought that introducing myself there would lead me down a rabbit hole that resulted in so many major changes to my online presence. Before I knew it, I had my own garden patch. And I found joy in tending to it.
 
@@ -32,7 +32,7 @@ While the technical architecture—as minimal as it is—was enlightening to lea
 
 ### Own your domain and data
 
-The first domain I bought in 2014, `thamarakandabada.com`, still brings you to this website. I have bought many [more](/verify#domains) since. I have local copies of all the data posted here, and I no longer rely on social media silos as a means of sharing with the world. I still have a LinkedIn profile for strictly work-related, and rather mechanical, communication, but the only outlet for what part of my life I choose to share publicly is this website, and I control it.
+The first domain I bought in 2014, `thamarakandabada.com`, still brings you to this website. I have bought many [more](/verify/#domains) since. I have local copies of all the data posted here, and I no longer rely on social media silos as a means of sharing with the world. I still have a LinkedIn profile for strictly work-related, and rather mechanical, communication, but the only outlet for what part of my life I choose to share publicly is this website, and I control it.
 
 ### Use and publish visible data for humans first, machines second
 
@@ -44,7 +44,7 @@ I designed the templates, stylesheet, and structure of this website from scratch
 
 ### Document and open source
 
-I keep a [log](/changelog) and a [blog](/notebook/topics/personal-website/) about the changes made to this website. My website code is open source [on GitHub](https://github.com/thamarakandabada/personal-website).
+I keep a [log](/changelog/) and a [blog](/notebook/topics/personal-website/) about the changes made to this website. My website code is open source [on GitHub](https://github.com/thamarakandabada/personal-website).
 
 ### UX and design are more important than protocols
 
@@ -62,7 +62,7 @@ Participating in and interacting with the IndieWeb community has given me access
 
 ### Above all, have fun
 
-The journey so far has been nothing but [fun](/notebook/2026/05/gardening-update-may-2026). I don't see that changing any time soon.
+The journey so far has been nothing but [fun](/notebook/2026/05/gardening-update-may-2026/). I don't see that changing any time soon.
 
 ## More adventures on the IndieWeb
 
@@ -70,7 +70,7 @@ Towards the end of the year I made myself useful by co-hosting a few [Homebrew W
 
 Contributing to the [wiki](https://indieweb.org/wikifying) has also been fun. It is a living document maintained by volunteers, made an invaluable source of knowledge and inspiration thanks to the contributions of community members.
 
-I also went all in on RSS this year. Reading personal blogs over my lunch break is a part of my daily [routine](/notebook/2026/11/how-i-read-your-blogs) now. I am glad it has replaced my doomscrolling habit. I follow so many interesting people from around the world with none of the anxiety and general sense of dullness that comes with social media feeds.
+I also went all in on RSS this year. Reading personal blogs over my lunch break is a part of my daily [routine](/notebook/2026/11/how-i-read-your-blogs/) now. I am glad it has replaced my doomscrolling habit. I follow so many interesting people from around the world with none of the anxiety and general sense of dullness that comes with social media feeds.
 
 ## What is yet to come
 
@@ -78,7 +78,7 @@ Every time I visit a personal website, I see something I want to implement on mi
 
 In the next phase of this website, however, I want to focus on improving accessibility. In my enthusiasm to add things, I have overlooked some of the basics of what makes the web a welcoming place for those who may not possess the same faculties as I.
 
-I am not one to set goals and resolutions, but if I had to pick one IndieWeb project to work on for the coming year, it would be to offer as much help and inspiration in return as I have received from the community. I will continue to be involved in the HWC events and contribute to the wiki more actively. I will also keep singing the praises of the personal web in real life. I have many friends who are tired of the wasteland the web has become thanks to bots and walled gardens; perhaps I can convince them to grow their own digital gardens. It is now more important than ever to [repopulate the web with human creativity](/notebook/2026/10/a-zine-in-the-post).
+I am not one to set goals and resolutions, but if I had to pick one IndieWeb project to work on for the coming year, it would be to offer as much help and inspiration in return as I have received from the community. I will continue to be involved in the HWC events and contribute to the wiki more actively. I will also keep singing the praises of the personal web in real life. I have many friends who are tired of the wasteland the web has become thanks to bots and walled gardens; perhaps I can convince them to grow their own digital gardens. It is now more important than ever to [repopulate the web with human creativity](/notebook/2026/10/a-zine-in-the-post/).
 
 In finding community, I also found purpose. However insignificant my footprint on the web is, it will be a part of a shared ethos to keep the web human, and quirky, and silly, and imperfect. Beyond any protocols, this is the true inspiration of the IndieWeb for me, and I'm glad to be part of it.
 

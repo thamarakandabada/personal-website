@@ -10,11 +10,11 @@ date: 2026-08-21
 city: 'Manchester'
 ---
 
-I wrote a blog post while waiting for this gig to start, you can read it [here](/notebook/2026/08/waiting-for-the-cure).
+I wrote a blog post while waiting for this gig to start, you can read it [here](/notebook/2026/08/waiting-for-the-cure/).
 
 ## More photos
 
-![](images/9C33F35E-10DA-4F67-BB18-859E0831F589_1_102_o.jpeg)
+![The Cure performing on stage under beams of white, red, and blue light, with the crowd in the foreground](images/9C33F35E-10DA-4F67-BB18-859E0831F589_1_102_o.jpeg)
 
 <div class="grid">
 

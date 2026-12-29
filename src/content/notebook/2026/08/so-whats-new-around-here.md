@@ -16,7 +16,7 @@ Between my regular day-to-day routine and obligations, and [writing a post a day
 
 ### New pages
 
-I now have two pages dedicated to the [IndieWeb](/indieweb) and the [Web Writers' Collective](/wwc). These communities are important to me and I thought they deserved a permanent place within the structure of the website. I intend to update these pages with resources and other relevant information in due course.
+I now have two pages dedicated to the [IndieWeb](/indieweb/) and the [Web Writers' Collective](/wwc/). These communities are important to me and I thought they deserved a permanent place within the structure of the website. I intend to update these pages with resources and other relevant information in due course.
 
 ### Footer update
 
@@ -71,7 +71,7 @@ CSS:
 }
 ```
 
-The credit for this code belongs to the [GetZenQuery](https://www.getzenquery.com/tools/marquee-generator/) website, where I copied and adapted it from. This text links to my newly-created [IndieWeb](/indieweb) page.
+The credit for this code belongs to the [GetZenQuery](https://www.getzenquery.com/tools/marquee-generator/) website, where I copied and adapted it from. This text links to my newly-created [IndieWeb](/indieweb/) page.
 
 ## Plans, plans and more plans
 
@@ -79,7 +79,7 @@ The list of things I want to do with the website keeps getting longer and longer
 
 ### Webmentions
 
-Just above the marquee text in the footer, you would have noticed a Webmention button. My site doesn't support webmentions yet, and the button technically does not belong there. If you've seen my [colophon](/colophon), you would know that it says "All posts support Webmentions". What's with all the lies?
+Just above the marquee text in the footer, you would have noticed a Webmention button. My site doesn't support webmentions yet, and the button technically does not belong there. If you've seen my [colophon](/colophon/), you would know that it says "All posts support Webmentions". What's with all the lies?
 
 I added the button because it blends nicely with the IndieWeb and microformats buttons. The line in the colophon is a remnant of the migration from WordPress. On WordPress, implementing webmentions was easy—I just had to install a plugin. On a static site like the current one, it takes more work. And although tools like [webmention.io](https://webmention.io/) exist, implementation requires a general understanding of the underlying technology and the literacy to read through API documents. So I'm taking it very slow.
 

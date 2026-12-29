@@ -30,7 +30,7 @@ I've open-sourced the code for the [physical media vault](https://github.com/tha
 
 <ol id="post-footer-list">
 <li id="1"><span><a href="https://himalkk.substack.com/p/on-changing-minds">On Changing Minds</a> by Himal Kotelawala</span></li>
-<li id="2"><span> My <a href="/ai">AI Policy</a></span></li>
+<li id="2"><span> My <a href="/ai/">AI Policy</a></span></li>
 </ol>
 
 </div>

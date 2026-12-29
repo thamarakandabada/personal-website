@@ -22,9 +22,9 @@ On my run today I was thinking about how I write at this point in my life. The p
 
 ## Tools
 
-Ideas take form on [Bear](/notebook/2026/08/back-to-bear) first; it's where I take my notes. I recently went through all my older notes and organised them with tags. All the new post ideas for my blog now live in one section. I just have to pull my phone out and write a few lines down when inspiration hits. I never know when that's going to happen—on the bus, on my lunch break, in the cinema before my film starts—but I'm ready when it does.
+Ideas take form on [Bear](/notebook/2026/08/back-to-bear/) first; it's where I take my notes. I recently went through all my older notes and organised them with tags. All the new post ideas for my blog now live in one section. I just have to pull my phone out and write a few lines down when inspiration hits. I never know when that's going to happen—on the bus, on my lunch break, in the cinema before my film starts—but I'm ready when it does.
 
-The notes from Bear then get copied to the new [Astro Editor](/notebook/2026/09/astro-editor). It helps that they're both Markdown-based writing apps. Astro Editor gives me a completely distraction-free environment; a blank screen with just my words on it. No menus, no frontmatter, no folder structure. All that comes later, when it's time to publish.
+The notes from Bear then get copied to the new [Astro Editor](/notebook/2026/09/astro-editor/). It helps that they're both Markdown-based writing apps. Astro Editor gives me a completely distraction-free environment; a blank screen with just my words on it. No menus, no frontmatter, no folder structure. All that comes later, when it's time to publish.
 
 Once the post is written out and the final editing pass is made, I turn to VS Code to push the changes to my live site.
 
@@ -40,9 +40,9 @@ It's time for a different approach.
 
 Perhaps my ever-changing focus had to do with the fact that I am so averse to the sight of a blank page.
 
-I am not a writer by trade; my life does not depend on it, and this is only a very private and inconsequential blog. There is no real pressure to write consistently, and I doubt anyone would notice if I suddenly stopped writing. But it's an outlet, and it's important to me. Writing is probably the only way I know how to express myself fully, and a blank page, even when I set out to write something as silly as [a summary of my week](/notebook/2026/08/mid-week-notes), can look like a failure.
+I am not a writer by trade; my life does not depend on it, and this is only a very private and inconsequential blog. There is no real pressure to write consistently, and I doubt anyone would notice if I suddenly stopped writing. But it's an outlet, and it's important to me. Writing is probably the only way I know how to express myself fully, and a blank page, even when I set out to write something as silly as [a summary of my week](/notebook/2026/08/mid-week-notes/), can look like a failure.
 
-Not being allowed [to be bored](/notebook/2026/04/boredom) growing up has had a major effect on how I see the *value* of my time. Years of conditioning is difficult to unlearn. It's easy to push aside that horrible feeling of uselessness by simply darting across browser tabs *trying* to write. 
+Not being allowed [to be bored](/notebook/2026/04/boredom/) growing up has had a major effect on how I see the *value* of my time. Years of conditioning is difficult to unlearn. It's easy to push aside that horrible feeling of uselessness by simply darting across browser tabs *trying* to write. 
 
 ## Letting ideas breathe
 

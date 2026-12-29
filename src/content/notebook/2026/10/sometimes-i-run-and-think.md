@@ -28,4 +28,4 @@ We're going back on Thursday. And then again on Sunday. And onwards, three days 
 
 ***
 
-The title of this post has nothing to do with the content of it, really. I've just got [Courtney Barnett](https://music.apple.com/gb/album/sometimes-i-sit-and-think-and-sometimes-i-just-sit/1657717655) on my mind; I'm excited to [see her live on Saturday](/gigs/2026/courtney-barnett).
+The title of this post has nothing to do with the content of it, really. I've just got [Courtney Barnett](https://music.apple.com/gb/album/sometimes-i-sit-and-think-and-sometimes-i-just-sit/1657717655) on my mind; I'm excited to [see her live on Saturday](/gigs/2026/courtney-barnett/).

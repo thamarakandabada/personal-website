@@ -19,4 +19,4 @@ The other day I received James' zine titled [*A Creative's Guide to Personal Web
 
 In an era when the web is crawling (pun intended) with bots and is seemingly abundant with machine-created slop, having a personal website may seem futile. But I think it's more important than ever to repopulate the web with human creativity. We need more quirky personal corners on the web, built not just by developers and techies, but creatives, too. Resources like this help. You can find PDF and text versions of the zine on James' website linked above. Send it to a creative person in your life. Tell them they should bring their gifts to the open web.
 
-For those with no technical background, making a website may seem like a daunting task. It really isn't. You can find more resources on my [IndieWeb](/indieweb) page. If you need any ideas, help, or inspiration, please feel free to [contact me](/hello) any time.
+For those with no technical background, making a website may seem like a daunting task. It really isn't. You can find more resources on my [IndieWeb](/indieweb/) page. If you need any ideas, help, or inspiration, please feel free to [contact me](/hello/) any time.

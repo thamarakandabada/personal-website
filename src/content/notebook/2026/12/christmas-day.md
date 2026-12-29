@@ -28,7 +28,7 @@ After opening our presents, Nuwani made her signature Christmas-tree-shaped past
 
 ![An assortment of croissants and candy-cane-shaped puff pastries on a white and blue tray.](images/38F6825A-FBCD-4CDF-9E7E-F825A45985D1_1_201_a.jpg)
 
-We finished the whole Christmas tree and half the sweet treats. We then watched the first two episodes of HBO's new *Harry Potter* show, which we both [liked](/notebook/2026/12/streamlet2).
+We finished the whole Christmas tree and half the sweet treats. We then watched the first two episodes of HBO's new *Harry Potter* show, which we both [liked](/notebook/2026/12/streamlet2/).
 
 The rest of the day has been a bit of a blur, what with all the food and the sugar we've both had. I rewatched *Life of Brian*, while Nuwani read a book and had a quick nap. While I write this now, she's making dinner for us. A veritable Sri Lankan feast. I can smell the fried aubergines and her excellent chicken curry from here; it's making my mouth water. I haven't weighed myself these past few days, and I think I will wait a little longer yet. I'm sure to have gained back at least a few kilograms out of the eight I had lost since I started running, but who's counting when you're having fun?
 

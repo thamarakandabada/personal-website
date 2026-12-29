@@ -16,7 +16,7 @@ const pageTitle = "Web Writers' Collective - Thamara Kandabada";
     <h1>Web Writers' Collective</h1>
     <p>Web Writers’ Collective is a community for people who write on the web. The core group started out as a group chat on Signal, initiated by <a href="https://jamesg.blog" target="_blank">James</a>, and has quickly grown in numbers. We now have our own dedicted resources, and I can recommend them for anyone curious about writing on the web.</p>
     <p>I'm both flattered and privileged to be part of this group of wonderful writers from around the world.</p>
-    <p>Membership is currently through invitation only, as new accounts require admin approval. If you write on the web and would like to be part of this group, please <a href="/hello">reach out to me</a>.</p>
+    <p>Membership is currently through invitation only, as new accounts require admin approval. If you write on the web and would like to be part of this group, please <a href="/hello/">reach out to me</a>.</p>
     <div class="grid">
       <div>
         <h2>The website</h2>
@@ -52,7 +52,7 @@ const pageTitle = "Web Writers' Collective - Thamara Kandabada";
         <p>These are the latest WWC-related blog posts from yours truly.</p>
         <ul class="recent-blogposts-list">
               {posts.map(post => (
-              <li><a href={`/notebook/${post.id}`}>{post.data.title}</a></li>
+              <li><a href={`/notebook/${post.id}/`}>{post.data.title}</a></li>
               ))}
           <li><strong><a href="/notebook/topics/wwc/">All WWC-related posts</a></strong></li>
         </ul>

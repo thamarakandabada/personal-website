@@ -66,7 +66,7 @@ Barrowland was a 15-minute walk from our hotel. I made my way there around 7pm, 
 
 [Ata Kak](https://www.instagram.com/atakakofficial) opened the show with some energetic music that had everyone dancing. I had not heard of him or of his music before this. It was a pleasant surprise.
 
-Big Thief took the stage around 9pm. They performed a mix of new and old tracks, including my favourites _Mary_ (from the album _Capacity_) and _Not_ (from the album _Two Hands_). I posted a video of their performance of _Not_ on my [/Gigs](/gigs) page; it was every bit as powerful as I had hoped it would be. The audience was abuzz with a palpable energy that night; I must say I enjoyed every minute of it.
+Big Thief took the stage around 9pm. They performed a mix of new and old tracks, including my favourites _Mary_ (from the album _Capacity_) and _Not_ (from the album _Two Hands_). I posted a video of their performance of _Not_ on my [/Gigs](/gigs/) page; it was every bit as powerful as I had hoped it would be. The audience was abuzz with a palpable energy that night; I must say I enjoyed every minute of it.
 
 <div class="grid">
 

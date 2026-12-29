@@ -10,7 +10,7 @@ sections: ["Everything Else"]
 topics: ["Writing", "Blogging", "Apps"]
 ---
 
-After a short stint with my [Git-based writing setup](/notebook/2026/06/new-writing-setup), I have returned to the familiar interface of [Bear](https://bear.app/).  The appeal of having a Git-based workflow was the central repository of posts I could access through my computers and my phone. However, SoloMD turned out to be erratic with the pushes and pulls, frequently refusing to update my data due to various errors. It quickly became a chore. What I needed was a distraction-free interface to write in; SoloMD wasn't going to give me that. 
+After a short stint with my [Git-based writing setup](/notebook/2026/06/new-writing-setup/), I have returned to the familiar interface of [Bear](https://bear.app/).  The appeal of having a Git-based workflow was the central repository of posts I could access through my computers and my phone. However, SoloMD turned out to be erratic with the pushes and pulls, frequently refusing to update my data due to various errors. It quickly became a chore. What I needed was a distraction-free interface to write in; SoloMD wasn't going to give me that. 
 
 Bear is a beautifully designed and minimal Markdown writing app. This is what drew me to it in the first place. I can trace my first use of Bear to 2017. I used it as a note-taking app, for everything from grocery lists, to business-planning, to meeting notes, and more. 
 

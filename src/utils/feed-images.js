@@ -35,3 +35,32 @@ export function resolveFeedLinks(html, postUrl) {
     return `href="${new URL(href, postUrl).href}"`;
   });
 }
+
+// Embed players, and how to turn each one's URL into its public page
+const EMBEDS = [
+  [/^https:\/\/www\.youtube\.com\/embed\/([\w-]+).*/, 'https://www.youtube.com/watch?v=$1', 'Watch on YouTube'],
+  [/^https:\/\/widget\.deezer\.com\/widget\/\w+\/(\w+\/\d+).*/, 'https://www.deezer.com/$1', 'Listen on Deezer'],
+  [/^https:\/\/embed\.music\.apple\.com\/([^?]+).*/, 'https://music.apple.com/$1', 'Listen on Apple Music'],
+  [/^https:\/\/open\.spotify\.com\/embed\/([^?]+).*/, 'https://open.spotify.com/$1', 'Listen on Spotify'],
+  [/^https:\/\/creators\.spotify\.com\/(.+?)\/embed\/([^?]+).*/, 'https://creators.spotify.com/$1/$2', 'Listen on Spotify'],
+];
+
+/**
+ * Swap embeds for plain links, as feeds can't include iframes or scripts.
+ * @param {string} html Rendered markdown body
+ */
+export function resolveFeedEmbeds(html) {
+  return html
+    .replace(/<iframe\b([^>]*)>\s*<\/iframe>/g, (match, attributes) => {
+      const src = attributes.match(/\ssrc="([^"]+)"/)?.[1];
+      if (!src) return match;
+      const [pattern, page, label] = EMBEDS.find(([pattern]) => pattern.test(src)) ?? [/$^/, '', 'View embedded content'];
+      // Deezer gives every player the same placeholder title
+      const title = attributes.match(/\stitle="([^"]+)"/)?.[1].replace(/^deezer-widget$/, '');
+      return `<p><a href="${src.replace(pattern, page)}">${label}${title ? `: ${title}` : ''}</a></p>`;
+    })
+    .replace(
+      /<div class="strava-embed-placeholder"[^>]*\sdata-embed-id="(\d+)"[^>]*><\/div>/g,
+      '<p><a href="https://www.strava.com/activities/$1">View activity on Strava</a></p>'
+    );
+}

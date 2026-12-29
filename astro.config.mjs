@@ -5,6 +5,7 @@ import pagefind from "astro-pagefind";
 
 export default defineConfig({
   site: "https://thamara.co.uk",
+  trailingSlash: "always", // matches vercel.json
   adapter: vercel(),
   devToolbar: {
     enabled: false

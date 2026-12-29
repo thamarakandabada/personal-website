@@ -79,4 +79,4 @@ Spicy, please. Although, evidently, my spice tolerance seems to have dropped a b
 
 [Half and half?](https://youtu.be/6ptCTkd1g-Y)
 
-Only joking. Coffee is preferred, and I have several cups a day—no, my [detox](/notebook/2026/09/detoxing) didn't go so well—but some occasions do call for a nice cup of tea. I prefer both my coffee and my tea strong, with no sugar and a dash of milk.
+Only joking. Coffee is preferred, and I have several cups a day—no, my [detox](/notebook/2026/09/detoxing/) didn't go so well—but some occasions do call for a nice cup of tea. I prefer both my coffee and my tea strong, with no sugar and a dash of milk.

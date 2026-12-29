@@ -22,6 +22,6 @@ You can now search this website. There is a search button in the corner of the t
 
 ## Grids everywhere
 
-There are grids now on the homepage. I've also redone my [slashpages directory](/slashpages) as grids. There are three kinds: two-column, three-column, and five-column, all of which neatly resize themselves to fit various screen sizes using media queries. The elements inside these grids, which I've classed `grid-box` for CSS purposes, have uniform styling. My favourite part is the hover effect. If the grid boxes are hyperlinked, they tilt ever so slightly, are painted in a subtle gradient, acquire a `box-shadow`, and the border pops. See an example for yourself on the homepage. Neat, isn't it?
+There are grids now on the homepage. I've also redone my [slashpages directory](/slashpages/) as grids. There are three kinds: two-column, three-column, and five-column, all of which neatly resize themselves to fit various screen sizes using media queries. The elements inside these grids, which I've classed `grid-box` for CSS purposes, have uniform styling. My favourite part is the hover effect. If the grid boxes are hyperlinked, they tilt ever so slightly, are painted in a subtle gradient, acquire a `box-shadow`, and the border pops. See an example for yourself on the homepage. Neat, isn't it?
 
 By my own reckoning, the site doesn't look too "flat" anymore. There is a dynamism to some of the elements, and there is an air of modernity. I like this new look. It has taken many hours. And it has been fun putting it together.

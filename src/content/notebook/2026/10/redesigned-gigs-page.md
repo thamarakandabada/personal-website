@@ -37,7 +37,7 @@ This section includes events I have bought tickets for and am planning to attend
 
 ### Past gigs
 
-Rather than posting a list of events, I am making an effort to record my memories associated with each of them, much like Lynn does. Each tile has an image attached to it—which, in most cases, is a photo that I took at the event. But I've had to use promotional posters for events where photography wasn't allowed—and a description. Clicking the tile takes you to a dedicated page for the event (yes, they all have permalinks! Yay!) on which I include more information, and possibly even photos. You can see this in action on the recent entries for [Holy Holy](/gigs/2026/holy-holy), [Regard 24](/gigs/2026/regard-24), and [The Cure](/gigs/2026/the-cure). I am quite happy with the result.
+Rather than posting a list of events, I am making an effort to record my memories associated with each of them, much like Lynn does. Each tile has an image attached to it—which, in most cases, is a photo that I took at the event. But I've had to use promotional posters for events where photography wasn't allowed—and a description. Clicking the tile takes you to a dedicated page for the event (yes, they all have permalinks! Yay!) on which I include more information, and possibly even photos. You can see this in action on the recent entries for [Holy Holy](/gigs/2026/holy-holy/), [Regard 24](/gigs/2026/regard-24/), and [The Cure](/gigs/2026/the-cure/). I am quite happy with the result.
 
 ## What's next
 

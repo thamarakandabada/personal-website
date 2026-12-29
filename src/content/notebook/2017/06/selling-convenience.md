@@ -18,7 +18,7 @@ I’ve been consistently asked one question over the past several months. My the
 
 <blockquote>But why do you want to sell t-shirts?</blockquote>
 
-I [wrote](/notebook/2017/05/the-joy-of-starting-up-for-yourself) about the fact that I’m starting my own business earlier. But I didn’t tell you what the business was going to be. So, to set the stage, my pitch went something like this:
+I [wrote](/notebook/2017/05/the-joy-of-starting-up-for-yourself/) about the fact that I’m starting my own business earlier. But I didn’t tell you what the business was going to be. So, to set the stage, my pitch went something like this:
 
 <blockquote>I’m starting a new men’s grooming company with a friend. We’re going to sell premium quality men’s clothing on a subscription. You can simply sign up, set up your preferences, and receive the stuff you like right to your doorstep every month. We’re starting with t-shirts.</blockquote>
 

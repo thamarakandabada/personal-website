@@ -10,7 +10,7 @@ sections: ["Everything Else"]
 topics: ["Writing", "Blogging", "The Great Astro Migration of 2026", "Astro"]
 ---
 
-When my [Astro migration](/notebook/topics/the-great-astro-migration-of-2026) is complete, I will have to set used to writing in markdown exclusively. I thought I should get a headstart on it.
+When my [Astro migration](/notebook/topics/the-great-astro-migration-of-2026/) is complete, I will have to set used to writing in markdown exclusively. I thought I should get a headstart on it.
 
 My first instinct was to find a markdown writer that will sync across devices—my two Macs and the iPhone—and ideally have a web interface as well. Turns out, such apps aren’t common. I had used [Bear](https://bear.app/) in the past, and it’s a well-designed app that works except for the web interface part—it doesn’t have one. And there’s one more catch; Bear isn’t free.
 
@@ -20,4 +20,4 @@ On the Mac, I now have [SoloMD](https://solomd.app/) a free and open-source mark
 
 Currently, the files live in their own separate repo, and not in the *notebook* section of my [personal-website](https://github.com/thamarakandabada/personal-website) repo where all the other Astro files are. My plan next is to sync the blog post repo with the *notebook* section using GitHub Actions. I wanted to keep things separate at the start, until I could make sure it was all working the way I intended.
 
-[Follow along to see if they do](/notebook/topics/the-great-astro-migration-of-2026).
+[Follow along to see if they do](/notebook/topics/the-great-astro-migration-of-2026/).

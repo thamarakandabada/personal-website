@@ -14,7 +14,7 @@ topics:
 - IndieWeb
 ---
 
-As [foretold](/notebook/2026/11/streamlet1), change is afoot. The whole thing started as a typography overhaul, but kept growing in scope until I ended up here. I've completely changed the fonts, the colour palette, and some other visual elements of the website. It now has a whole new skin. If you're reading this on your RSS reader, I invite you to leave it for a few minutes and view this post in a browser instead.
+As [foretold](/notebook/2026/11/streamlet1/), change is afoot. The whole thing started as a typography overhaul, but kept growing in scope until I ended up here. I've completely changed the fonts, the colour palette, and some other visual elements of the website. It now has a whole new skin. If you're reading this on your RSS reader, I invite you to leave it for a few minutes and view this post in a browser instead.
 
 Let’s start at the beginning.
 
@@ -88,4 +88,4 @@ The border colour stands in stark contrast to the rest of the palette; this is w
 
 I've tested the results now on both desktop and mobile. Everything looks great to my eyes.
 
-The final step, of course, was updating my [Style](/style) page. If you're interested in finding out more about how each element is styled, I've gone into great detail there. It will serve as the style sheet for this website and possibly any other projects I come up with adjacent to this site—at least until my next big overhaul.
+The final step, of course, was updating my [Style](/style/) page. If you're interested in finding out more about how each element is styled, I've gone into great detail there. It will serve as the style sheet for this website and possibly any other projects I come up with adjacent to this site—at least until my next big overhaul.

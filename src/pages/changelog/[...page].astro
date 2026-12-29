@@ -1,28 +1,30 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import PageLayout from '../../layouts/PageLayout.astro';
+import { fetchCommits } from '../../utils/github.js';
 
 export const getStaticPaths = (async ({paginate}) => {
-  const token = import.meta.env.GITHUB_TOKEN;
-
   async function getCommits(apiPage: number) {
-    const response = await fetch(
-      `https://api.github.com/repos/thamarakandabada/personal-website/commits?per_page=100&page=${apiPage}`,
-      { headers: token ? { Authorization: `Bearer ${token}` } : {} }
-    );
+    const response = await fetchCommits(`per_page=100&page=${apiPage}`);
     if (!response.ok) {
       throw new Error(`GitHub API: ${response.status} ${response.statusText}`);
     }
     return { commits: await response.json(), link: response.headers.get('link') ?? '' };
   }
 
-  // The first response's Link header gives the page count, so the rest can load in parallel
-  const first = await getCommits(1);
-  const lastPage = Number(first.link.match(/[?&]page=(\d+)[^>]*>; rel="last"/)?.[1] ?? 1);
-  const rest = await Promise.all(
-    Array.from({ length: lastPage - 1 }, (_, i) => getCommits(i + 2))
-  );
-  const allCommits = [first, ...rest].flatMap((result) => result.commits);
+  // A failed request leaves the list empty rather than failing the deploy
+  let allCommits: any[] = [];
+  try {
+    // The first response's Link header gives the page count, so the rest can load in parallel
+    const first = await getCommits(1);
+    const lastPage = Number(first.link.match(/[?&]page=(\d+)[^>]*>; rel="last"/)?.[1] ?? 1);
+    const rest = await Promise.all(
+      Array.from({ length: lastPage - 1 }, (_, i) => getCommits(i + 2))
+    );
+    allCommits = [first, ...rest].flatMap((result) => result.commits);
+  } catch (error) {
+    console.error('[changelog] could not load the commits:', error);
+  }
 
   return paginate(allCommits, { pageSize: 99 } );
 }) satisfies GetStaticPaths;
@@ -37,9 +39,12 @@ const pageTitle = "Changelog - Thamara Kandabada";
       <div class="see-also-list">
         <ul>
           <li><strong>See also:</strong></li>
-          <li><a href="/credits#commit-message-conventions">Commit Message Conventions</a></li>
+          <li><a href="/credits/#commit-message-conventions">Commit Message Conventions</a></li>
         </ul>
       </div>
+    {page.data.length === 0 && (
+      <p>The changelog could not be loaded this time. You can <a href="https://github.com/thamarakandabada/personal-website/commits/main/" target="_blank">view the commits on GitHub</a> instead.</p>
+    )}
     <div class="three-column-grid">
       {page.data.map((commit: any) => {
         const date = new Date(commit.commit.author.date).toLocaleDateString('en-GB', { 

@@ -6,7 +6,7 @@ import PodEpisode from '../../../components/PodEpisode.astro';
 
 const pageTitle = "The Bad Take Podcast Archives - Thamara Kandabada";
 const allPosts = await getCollection("podcast");
-const sortedPosts = allPosts.sort((a, b) => Date.parse(b.data.pubDate) - Date.parse(a.data.pubDate));
+const sortedPosts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 <PageLayout title={pageTitle}>
 <div class="h-feed">

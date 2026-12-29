@@ -14,7 +14,7 @@ Two discussions I saw today in online communities I’m part of got me thinking:
 
 The first question is perhaps the easiest to answer. I don’t assume anyone reads my blog. I *know* that some people do, because they have told me so, and I am grateful to have people who are interested in the nonsense pouring out of my head, but I know even they don’t read every post. I sometimes share my posts with friends if I think what I had written may align with their interests, but I don’t expect them to become long-term subscribers.
 
-If I allocate any mental bandwidth to thinking about who is reading my writing, I wouldn’t be able to write much at all. I write as an outlet, not as a means of accreting influence. Of course, this hasn’t always been the case; I have [already documented](/notebook/2017/06/i-write-for-myself-maybe-you-should-too) the origins and evolution of my blog, with [some reflections](/notebook/2026/03/duodecennium) on how things have changed over 12 years.
+If I allocate any mental bandwidth to thinking about who is reading my writing, I wouldn’t be able to write much at all. I write as an outlet, not as a means of accreting influence. Of course, this hasn’t always been the case; I have [already documented](/notebook/2017/06/i-write-for-myself-maybe-you-should-too/) the origins and evolution of my blog, with [some reflections](/notebook/2026/03/duodecennium/) on how things have changed over 12 years.
 
 One thing remains true: I write for myself.
 

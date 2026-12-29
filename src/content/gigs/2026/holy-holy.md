@@ -41,7 +41,7 @@ The band aptly opened with *Five Years* (the first track on *The Rise and Fall o
 19. *Where Are We Now?*
 20. *Rebel Rebel*
 
-Just as I did in Liverpool last year, I found myself getting quite emotional when *Rock 'n' Roll Suicide* came on. It has always been a favourite of mine. For me the definitive live version of the song is [this one](https://youtu.be/YnoyiVZUxUk) from 1990 in Tokyo. Every time David belts out "you're not alone" I can feel goosebumps. I would have given anything to be in that audience, but I was born too far away and too late. But today, with this audience in Belfast, and a year ago in Liverpool, I, along with everyone else in the room, cried my heart out in [collective effervescence](/notebook/2026/09/the-joy-of-live-music), just as that crowd in Tokyo would have all those years ago.
+Just as I did in Liverpool last year, I found myself getting quite emotional when *Rock 'n' Roll Suicide* came on. It has always been a favourite of mine. For me the definitive live version of the song is [this one](https://youtu.be/YnoyiVZUxUk) from 1990 in Tokyo. Every time David belts out "you're not alone" I can feel goosebumps. I would have given anything to be in that audience, but I was born too far away and too late. But today, with this audience in Belfast, and a year ago in Liverpool, I, along with everyone else in the room, cried my heart out in [collective effervescence](/notebook/2026/09/the-joy-of-live-music/), just as that crowd in Tokyo would have all those years ago.
 
 At the end of the gig, Glen, Tony, and Woody hinted at this being their last tour as the Holy Holy band. I hope they change their minds. I wish they would all live forever, as I know David's music will.
 

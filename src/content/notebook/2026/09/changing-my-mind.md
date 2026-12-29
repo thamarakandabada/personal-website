@@ -10,7 +10,7 @@ sections: ["Life"]
 topics: ["Growth", "Opinions", "Disclaimers"]
 ---
 
-The topic of evolving opinions has been on my mind lately. I think [a chat with a friend](/notebook/2026/08/on-the-mics-again) first sparked it. I am not the same person who started this blog 12 years ago writing about international political affairs. I've changed my mind about many things since then, many times over.
+The topic of evolving opinions has been on my mind lately. I think [a chat with a friend](/notebook/2026/08/on-the-mics-again/) first sparked it. I am not the same person who started this blog 12 years ago writing about international political affairs. I've changed my mind about many things since then, many times over.
 
 As such, there is a chance that you may stumble upon older posts which profess views and opinions I no longer hold. So, I added the following disclaimer to my older posts.
 
@@ -44,6 +44,6 @@ And this snippet, which is included in the body of the template, just before the
 
 I'm aware this simple subtraction of years creates an edge case where some posts which are not as old as 2 years may be counted as such. I'm fine with it. The purpose is not to establish the exact chronology.
 
-[Here is an example](https://thamara.co.uk/notebook/2017/01/the-future-of-work-is-not-here-yet) of what the final product looks like. (I picked this post at random; this doesn't necessarily mean that I don't think—at least some of—the same things anymore).
+[Here is an example](https://thamara.co.uk/notebook/2017/01/the-future-of-work-is-not-here-yet/) of what the final product looks like. (I picked this post at random; this doesn't necessarily mean that I don't think—at least some of—the same things anymore).
 
 This is not an attempt to absolve myself of anything offensive or inappropriate I may have said in the past, rather an acknowledgement of the changing nature of my opinions, and an admission of my willingness to do so as often as required.

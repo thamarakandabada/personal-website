@@ -67,6 +67,7 @@
     .site-title, .site-tagline {
         display: flex;
         align-items: baseline;
+        line-height: 1.15;
     }
 }
 

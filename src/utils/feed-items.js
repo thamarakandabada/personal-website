@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import sanitizeHtml from 'sanitize-html';
 import MarkdownIt from 'markdown-it';
-import { resolveFeedImages, resolveFeedLinks } from './feed-images.js';
+import { resolveFeedEmbeds, resolveFeedImages, resolveFeedLinks } from './feed-images.js';
 
 const parser = new MarkdownIt({ html: true });
 
@@ -24,7 +24,7 @@ export const getDesignPosts = async () => newestFirst(await getCollection('desig
 const escapeAttribute = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 const renderBody = (post, postUrl) =>
-  resolveFeedLinks(resolveFeedImages(parser.render(post.body || ''), post, postUrl), postUrl);
+  resolveFeedLinks(resolveFeedImages(resolveFeedEmbeds(parser.render(post.body || '')), post, postUrl), postUrl);
 
 const renderFeaturedImage = ({ imageUrl, imageAlt, imageCaption }, siteUrl) =>
   imageUrl

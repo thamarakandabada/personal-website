@@ -12,14 +12,14 @@ topics: ["Personal Website", "Writing", "Blogging", "Microformats", "The Great A
 
 Making my website IndieWeb friendly has always been the goal. With WordPress, I could simply install a plugin to inject [microformat properties](https://microformats.org/) such as [h-feed](https://microformats.org/wiki/h-feed) to the site, but building everything from scratch in Astro meant I had to do this manually. I spent some time writing the microformat classes into my HTML layouts yesterday, and now the following feeds are fully marked up with h-feed.
 
-1. [Notebook](/notebook): my blog 
+1. [Notebook](/notebook/): my blog 
 
-2. [Design](/design): my poster design collection
+2. [Design](/design/): my poster design collection
 
-3. [Desk](/desk): updates to my desk setup
+3. [Desk](/desk/): updates to my desk setup
 
-4. [Gigs](/gigs): live performances I've been to
+4. [Gigs](/gigs/): live performances I've been to
 
-I have also marked up the [Debas](/projects/debas) and [podcast](/projects/podcast) archive collections.
+I have also marked up the [Debas](/projects/debas/) and [podcast](/projects/podcast/) archive collections.
 
 I want to tackle [webmentions](https://indieweb.org/Webmention) next, although everything I've read online so far makes it seem daunting. 

@@ -40,4 +40,4 @@ For run 3, I chose to listen to the Dream Theater’s [Octavarium](https://music
 
 I’m looking forward to tackling the longer runs of week 7. I start tomorrow.
 
-[Follow my Couch to 5K progress here.](/notebook/topics/couch-to-5k)
+[Follow my Couch to 5K progress here.](/notebook/topics/couch-to-5k/)

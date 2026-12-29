@@ -14,7 +14,7 @@ topics:
 - Manchester
 ---
 
-Having made my way back to the hotel after an excellent evening in Manchester immersed in the [music of The Witcher](/gigs/2026/the-witcher-in-concert) last night, I opened my email client to find a notice from the airline informing me that my return flight to Belfast has been cancelled. Not a worry, they had booked me on a later flight at no charge. I went to bed, comfortable in the knowledge that I could sleep in a bit without scrambling to get to the airport in the morning.
+Having made my way back to the hotel after an excellent evening in Manchester immersed in the [music of The Witcher](/gigs/2026/the-witcher-in-concert/) last night, I opened my email client to find a notice from the airline informing me that my return flight to Belfast has been cancelled. Not a worry, they had booked me on a later flight at no charge. I went to bed, comfortable in the knowledge that I could sleep in a bit without scrambling to get to the airport in the morning.
 
 When I woke up today I checked my emails again. I wanted to download my boarding pass before heading to the airport. This is when it hit me; the new flight is not later today, it is tomorrow! The combination of post-show excitement and the exhaustion of having been battered by the elements all evening must have dulled my faculties; I misread the flight information.
 

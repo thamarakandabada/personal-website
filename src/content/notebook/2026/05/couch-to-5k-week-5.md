@@ -40,4 +40,4 @@ But I just ran it today, and smashed it. According to Strava, I had set personal
 
 The next few weeks don’t scare me anymore. While my legs do feel sore, I’m feeling such an emotional high I could go running again tomorrow if I wanted to. I am not going to, because rest is important. I will do some stretching instead and let my body recover. On Saturday, we fly to Glasgow for the weekend. I will be doing my Saturday run at a completely new location, and I’m excited for it.
 
-Follow my Couch to 5K progress [here](/notebook/topics/couch-to-5k).
+Follow my Couch to 5K progress [here](/notebook/topics/couch-to-5k/).

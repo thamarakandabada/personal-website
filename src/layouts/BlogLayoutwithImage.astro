@@ -5,6 +5,7 @@ import BlogPostNavPrevNext from '../components/BlogPostNavPrevNext.astro';
 import PostReference from '../components/PostReference.astro';
 import Webmentions from '../components/Webmentions.astro';
 import Discuss from '../components/Discuss.astro';
+import { fullYearsSince } from '../utils/post-age.js';
 
 const currentUrl = new URL(Astro.url.pathname, Astro.site || 'https://thamara.co.uk').href;
 const { frontmatter } = Astro.props;
@@ -15,15 +16,13 @@ const isoDate = frontmatter.pubDate
   ? new Date(frontmatter.pubDate).toISOString() 
   : '';
 
-  let DisclaimerThreshold = 2; // years
-  let currentYear = new Date().getFullYear();
-  let postYear = frontmatter.pubDate ? new Date(frontmatter.pubDate).getFullYear() : currentYear;
-  let postAge = currentYear - postYear;
-  let showDisclaimer = postAge > DisclaimerThreshold;
+const DISCLAIMER_THRESHOLD = 2; // years
+const postAge = frontmatter.pubDate ? fullYearsSince(frontmatter.pubDate) : 0;
+const showDisclaimer = postAge >= DISCLAIMER_THRESHOLD;
 ---
 <PageLayout 
   title={`${frontmatter.title} - Notebook - Thamara Kandabada`}
-  description={frontmatter.description} 
+  description={frontmatter.description || (frontmatter.replyTo ? `A reply to "${frontmatter.replyTo}"` : undefined)}
   feeds={[{ title: "Notebook - Thamara Kandabada", href: "/notebook/rss.xml" }]}
 >
 <article class="h-entry">

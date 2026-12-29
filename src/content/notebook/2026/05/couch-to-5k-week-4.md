@@ -30,4 +30,4 @@ The great thing about this is that I always feel good after my post-run stretch.
 
 The third run for week 4 is tomorrow. I’m not dreading it.
 
-Follow my Couch to 5K progress [here](/notebook/topics/couch-to-5k).
+Follow my Couch to 5K progress [here](/notebook/topics/couch-to-5k/).

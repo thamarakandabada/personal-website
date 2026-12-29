@@ -20,7 +20,7 @@ Here are some of the changes/additions I'm thinking of making:
 
 - **Typography:** Use of [Maiola](https://www.type-together.com/maiola-font) throughout, inspired by the [This American Life](https://www.thisamericanlife.org/) website.
 
-- **Colour palette:** Minor tweaks to my [current colour palette](/style#colour-palette).
+- **Colour palette:** Minor tweaks to my [current colour palette](/style/#colour-palette).
 
 - **Archives:** Current archives such as [/gigs](/gigs/), [/desk](/desk/), and [/podroll](/podroll/) to be re-written as a file-based (`.md`) content collections.
 

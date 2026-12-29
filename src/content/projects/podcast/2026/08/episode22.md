@@ -14,7 +14,7 @@ Christopher Nolan’s take on Homer’s ancient epic is all anyone’s talking a
 
 ## Show Notes
 
-1. Thamara's review of _The Odyssey_: https://thamara.co.uk/notebook/2026/08/the-odyssey
+1. Thamara's review of _The Odyssey_: https://thamara.co.uk/notebook/2026/08/the-odyssey/
 
 2. Himal's review of _The Odyssey_: https://himalkk.substack.com/p/nolans-odyssey-audacious-but-ultimately
 

@@ -46,7 +46,7 @@ Many customers shared our knack for intimacy, too.
 
 On some occasions, were quite certain that we did not deserve the praise we received. But it felt rather exhilarating and we weren’t complaining.
 
-![](images/1G5C2EqdoACS734JplsfyXw.webp)
+![A message from a customer who says their order is perfect and that they are planning a second one. They mention that many people at their office thought it was an international brand.](images/1G5C2EqdoACS734JplsfyXw.webp)
 
 Not all these conversations ended at hurling compliments at us. Some have driven very important decisions. For instance, the first batch of t-shirts we made were not the best in terms of dimensions — especially the hight and the neckband — customers told us this. For the next production, we found a better supplier who fixed this problem for us.
 

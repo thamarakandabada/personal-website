@@ -42,6 +42,8 @@ const { title = 'Comments' } = Astro.props;
     new (window as any).DiscussWidget({
       container,
       serverUrl: SERVER,
+      // Comments are stored under the path without its trailing slash
+      postUrl: window.location.pathname.replace(/\/+$/, '') || '/',
       title: container.dataset.title,
     });
   });
