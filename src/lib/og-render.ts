@@ -10,6 +10,7 @@ const BACKDROP_OPACITY = 0.075;
 
 const colours = {
   background: '#16213E', // --bg-primary
+  altBackground: '#161B22', // --bg-secondary
   altAccent: '#533483',  // --alt-accent
   title: '#CBD5E1',      // --text-primary
   muted: '#94A3B8',      // --text-secondary
@@ -55,7 +56,7 @@ export async function renderOgImage({ title, description, year, kicker, photo, b
   const text = el('div', {
     position: 'relative', // keeps the text above the backdrop
     display: 'flex', flexDirection: 'column', justifyContent: 'space-between',
-    flex: 1, padding: 72, borderLeft: `16px solid ${colours.accent}`,
+    flex: 1, padding: 72, borderLeft: `16px solid ${colours.altAccent}`,
   }, [
     el('div', { display: 'flex', fontSize: 30, color: colours.muted }, kicker ?? ' '),
     el('div', { display: 'flex', flexDirection: 'column' }, [
@@ -79,7 +80,7 @@ export async function renderOgImage({ title, description, year, kicker, photo, b
   const svg = await satori(
     el('div', {
       display: 'flex', width: '100%', height: '100%',
-      backgroundImage: `linear-gradient(135deg, ${colours.background} 35%, ${colours.altAccent} 115%)`,
+      backgroundImage: `linear-gradient(135deg, ${colours.altBackground} 25%, ${colours.background} 100%)`,
       fontFamily: 'Plein',
     }, [overlay, text, panel].filter(Boolean)) as any,
     { width: WIDTH, height: HEIGHT, fonts },
