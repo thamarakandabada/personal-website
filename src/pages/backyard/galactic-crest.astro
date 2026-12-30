@@ -1,0 +1,141 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { Code } from 'astro:components';
+
+const pageTitle = "CSS Galactic Empire Flag - Backyard - Thamara Kandabada";
+---
+<PageLayout title={pageTitle}>
+  
+    <h1>CSS Galactic Empire Flag</h1>
+    <p>The flag of <a href="https://en.wikipedia.org/wiki/Galactic_Empire" target="_blank">the Galactic Empire</a> in Star Wars, recreated in HTML and CSS.</p>
+    <div class="empire-flag">
+        <div class="ef-circle">
+            <div class="ef-black-conic">
+                <div class="ef-white-conic">
+                    <div class="ef-white-centre"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Code</h2>
+    <h3>HTML</h3>
+<Code lang="html" code=
+{`<div class="empire-flag">
+    <div class="ef-circle">
+        <div class="ef-black-conic">
+            <div class="ef-white-conic">
+                <div class="ef-white-centre"></div>
+            </div>
+        </div>
+    </div>
+</div>
+`}/>
+
+<h3>CSS</h3>
+<Code lang="css" code=
+{`.empire-flag {
+    background-color: red;
+    width: 100%;
+    aspect-ratio: 5/3;
+    margin: 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ef-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    background:
+        linear-gradient(90deg, transparent 0 48%, black 48% 52%, transparent 52%),
+        linear-gradient(150deg, transparent 0 48.5%, black 48.5% 51.5%, transparent 51.5%),
+        linear-gradient(30deg, transparent 0 48.5%, black 48.5% 51.5%, transparent 51.5%),
+        radial-gradient(circle at center, black, black 53%, white 53% 65%, black 65% 71%, transparent 71%);
+}
+
+.ef-black-conic {
+    width: 80%;
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: conic-gradient(black 15deg, transparent 15deg 45deg, black 45deg 75deg, transparent 75deg 105deg, black 105deg 135deg, transparent 135deg 165deg, black 165deg 195deg, transparent 195deg 225deg, black 225deg 255deg, transparent 255deg 285deg, black 285deg 315deg, transparent 315deg 345deg, black 345deg);
+}
+
+.ef-white-conic {
+    background: conic-gradient(white 7.5deg, transparent 7.5deg 52.5deg, white 52.5deg 67.5deg, transparent 67.5deg 112.5deg, white 112.5deg 127.5deg, transparent 127.5deg 172.5deg, white 172.5deg 187.5deg, transparent 187.5deg 232.5deg, white 232.5deg 247.5deg, transparent 247.5deg 292.5deg, white 292.5deg 307.5deg, transparent 307.5deg 352.5deg, white 352.5deg);
+    width: 75%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ef-white-centre {
+    width: 50%;
+    aspect-ratio: 1;
+    background-color: white;
+    border-radius: 50%;
+}
+`}/>
+</PageLayout>
+
+<style>
+    .empire-flag {
+        background-color: red;
+        width: 100%;
+        aspect-ratio: 5/3;
+        margin: 2rem 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ef-circle {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        border-radius: 50%;
+        aspect-ratio: 1;
+        background:
+            linear-gradient(90deg, transparent 0 48%, black 48% 52%, transparent 52%),
+            linear-gradient(150deg, transparent 0 48.5%, black 48.5% 51.5%, transparent 51.5%),
+            linear-gradient(30deg, transparent 0 48.5%, black 48.5% 51.5%, transparent 51.5%),
+            radial-gradient(circle at center, black, black 53%, white 53% 65%, black 65% 71%, transparent 71%);
+    }
+
+    .ef-black-conic {
+        width: 80%;
+        aspect-ratio: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        background: conic-gradient(black 15deg, transparent 15deg 45deg, black 45deg 75deg, transparent 75deg 105deg, black 105deg 135deg, transparent 135deg 165deg, black 165deg 195deg, transparent 195deg 225deg, black 225deg 255deg, transparent 255deg 285deg, black 285deg 315deg, transparent 315deg 345deg, black 345deg);
+    }
+
+    .ef-white-conic {
+        background: conic-gradient(white 7.5deg, transparent 7.5deg 52.5deg, white 52.5deg 67.5deg, transparent 67.5deg 112.5deg, white 112.5deg 127.5deg, transparent 127.5deg 172.5deg, white 172.5deg 187.5deg, transparent 187.5deg 232.5deg, white 232.5deg 247.5deg, transparent 247.5deg 292.5deg, white 292.5deg 307.5deg, transparent 307.5deg 352.5deg, white 352.5deg);
+        width: 75%;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ef-white-centre {
+        width: 50%;
+        aspect-ratio: 1;
+        background-color: white;
+        border-radius: 50%;
+    }
+</style>
