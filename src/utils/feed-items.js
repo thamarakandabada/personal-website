@@ -48,6 +48,11 @@ const sanitize = (html) =>
     },
   });
 
+const signoffHtml = `<hr /><p>Thank you for reading via RSS. Don't forget to visit my site every now and then to see my constant changes, updates, and new additions.</p>`;
+
+// Every feed item ends with the same sign-off
+const buildContent = (html) => `${sanitize(html)}${signoffHtml}`;
+
 export function notebookItem(post, siteUrl, { showReference = true } = {}) {
   const { title, pubDate, description, topics } = post.data;
   const link = `/notebook/${post.id}/`;
@@ -73,7 +78,7 @@ export function notebookItem(post, siteUrl, { showReference = true } = {}) {
     description,
     link,
     categories: topics,
-    content: sanitize(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}${footerHtml}`),
+    content: buildContent(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}${footerHtml}`),
   };
 }
 
@@ -91,7 +96,7 @@ export function gigItem(post, siteUrl) {
     pubDate: date,
     description,
     link,
-    content: sanitize(`${renderFeaturedImage(post.data, siteUrl)}${metaHtml}${supportHtml}${descriptionHtml}<hr>${renderBody(post, postUrl)}`),
+    content: buildContent(`${renderFeaturedImage(post.data, siteUrl)}${metaHtml}${supportHtml}${descriptionHtml}<hr>${renderBody(post, postUrl)}`),
   };
 }
 
@@ -105,7 +110,7 @@ export function deskItem(post, siteUrl) {
     pubDate: date,
     description,
     link,
-    content: sanitize(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}`),
+    content: buildContent(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}`),
   };
 }
 
@@ -119,6 +124,6 @@ export function designItem(post, siteUrl) {
     pubDate,
     description,
     link,
-    content: sanitize(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}`),
+    content: buildContent(`${renderFeaturedImage(post.data, siteUrl)}${renderSubtitle(description)}${renderBody(post, postUrl)}`),
   };
 }
