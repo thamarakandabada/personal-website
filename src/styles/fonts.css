@@ -46,6 +46,23 @@
   font-style: italic;
 }
 
+/* Paper theme */
+@font-face {
+  font-family: 'Gambetta-Variable';
+  src: url('../fonts/Gambetta-Variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gambetta-VariableItalic';
+  src: url('../fonts/Gambetta-VariableItalic.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+  font-style: italic;
+}
+
 /* Sinhala and Tamil. unicode-range means these only download on pages that use
    the script. U+200C-200D are the joiners needed for conjuncts like ක්‍ර. */
 @font-face {

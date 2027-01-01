@@ -1,0 +1,14 @@
+:root {
+    --paper-bg: #f1f1f1;
+    --paper-text-primary: #333333;
+    --paper-text-secondary: #555555;
+    --paper-accent: #ff5722;
+    --paper-font-family: 'Gambetta-Variable', serif;
+    --paper-font-family-italic: 'Gambetta-VariableItalic', serif;
+}
+
+body, html {
+    background-color: var(--paper-bg);
+    color: var(--paper-text-primary);
+    font-family: var(--paper-font-family);
+}
